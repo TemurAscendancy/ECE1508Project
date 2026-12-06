@@ -117,3 +117,27 @@ The red line is the moving average of the ±1 episode reward. It rises from abou
 Rows are the policy on the learner's side and columns are the opponent. The DQN plays at about MaxBasePower level: well above random, below SimpleHeuristics and BC.
 
 ![Head-to-head win rate](docs/figures/head_to_head_reg_ma_4teams.png)
+
+## 4. Advantage actor-critic
+
+From the project root, use the same unpacked checkpoints and VGC_env as DQN.
+The actor samples legal joint moves during training and uses the most probable
+legal move during evaluation. The critic estimates the discounted return from
+the current state. The model shares the DQN categorical embedding architecture.
+Every 16 completed battles, one on-policy update uses discounted episode returns
+(gamma 0.99), bootstrapping the final value at the turn limit.
+
+```bash
+VGC_env/bin/python src/dqn/actor_critic.py --data "$DATA" --episodes 20000 --seed 0 --run_dir runs/ac0
+VGC_env/bin/python src/dqn/eval_matrix.py --data "$DATA" --episodes 500 \
+    --learners "$DDQN_WEIGHTS" ac:runs/ac0/actor_critic.pth \
+    --label ac:runs/ac0/actor_critic.pth='Actor-critic' --figure runs/ac0/comparison.png
+```
+
+Set DATA to the directory containing the unpacked JSONL and DDQN_WEIGHTS to the
+baseline checkpoint. For a smoke run use 32 training episodes and 10 evaluation
+episodes. Compare each opponent column and the equal-weight mean using the same
+evaluation seeds for both policies. Each seed samples a held-out checkpoint,
+learner side and simulator seed. Some checkpoints can occur more than once.
+Check the skipped battle counts and repeat training with multiple seeds before
+drawing conclusions about performance.

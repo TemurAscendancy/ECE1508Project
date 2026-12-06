@@ -47,7 +47,7 @@ def agent_order(env, name, spec):
     return order
 
 
-def play(dql, learner, spec, n, rng):
+def play(dql, learner, spec, n, rng, actor_critic=None):
     from local_sim import run_sync, simError
     env = dql.env
     agent = dql.agent
@@ -69,6 +69,9 @@ def play(dql, learner, spec, n, rng):
                     mask = info["action_mask"]
                     if learner == "random_policy":
                         action = int(rng.choice(np.flatnonzero(mask)))
+                    elif actor_critic is not None:
+                        # pick the most likely legal joint move for evaluation
+                        action = actor_critic.greedy(dql.feature_representation(state), mask)
                     else:
                         action = agent.greedy(dql.feature_representation(state), mask)
                     state, _, ended, truncated, info = env.step(action)
@@ -221,16 +224,23 @@ if __name__ == '__main__':
 
     for learner in args.learners:
         spec = None
+        actor_critic = None
         if learner in players:
             spec = agent_spec(learner, data)
+        elif learner.startswith("ac:"):
+            # both actor-critic trainers use the same network; strip the ac: prefix to get the weights path
+            from actor_critic import ActorCritic
+            actor_critic = ActorCritic(dql.env).to(dql.agent.device)
+            actor_critic.load_state_dict(torch.load(learner[3:], map_location=dql.agent.device))
+            actor_critic.eval()
         elif learner != "random_policy":
             dql.agent.onlineDQN.load_state_dict(torch.load(learner, map_location=dql.agent.device))
             dql.agent.onlineDQN.eval()
-        name = learner if spec or learner == "random_policy" else os.path.relpath(learner)
+        name = learner if spec or learner == "random_policy" or actor_critic is not None else os.path.relpath(learner)
         for opp in args.opponents:
             dql.env.opponent = agent_spec(opp, data)
             t = time.time()
-            out = play(dql, learner, spec, args.episodes, rng)
+            out = play(dql, learner, spec, args.episodes, rng, actor_critic)
             n = sum(out.values()) - out["error"]
             print(f"RESULT learner={name} opponent={opp} win_rate={out['win'] / n:.3f} "
                   f"{dict(out)} ({time.time() - t:.0f}s)", flush=True)
