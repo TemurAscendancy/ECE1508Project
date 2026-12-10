@@ -46,7 +46,6 @@ Q-network variants (pass the same flag to `--play` and `eval_matrix.py`):
 - default: one output per joint action (625), with illegal actions masked.
 - `--per_mon`: one Q head per Pokémon (2 × 25 outputs).
 - `--qsa`: a q(s, a) network. The action is an input, and only legal actions are scored.
-- `--qsa_content`: `--qsa` plus more desciptive features of the target (target's stats, type effectiveness, STAB).
 
 Other flags: `--double_dqn`, `--hp_shaping λ` for dense reward of hp.
 
