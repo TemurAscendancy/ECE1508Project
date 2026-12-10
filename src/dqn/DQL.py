@@ -24,6 +24,9 @@ class DQL():
     def __init__(self, hyperparameters:Hyperparameters, train_mode):
 
         torch.set_num_threads(1)
+        # network init, epsilon-greedy draws and replay sampling (the env's first reset uses it too)
+        torch.manual_seed(hyperparameters.seed)
+        np.random.seed(hyperparameters.seed)
 
         # Attention: <self.hp> contains all hyperparameters that you need
         # Checkout the Hyperparameter Class
@@ -46,6 +49,7 @@ class DQL():
             hp_shaping=self.hp.hp_shaping,
             ally_targets=self.hp.ally_targets,
         )
+        self.env.action_space.seed(self.hp.seed)  # random legal action in epsilon-greedy
 
         # Initiate the Agent
         self.agent = Agent(env = self.env, hyperparameters = self.hp)

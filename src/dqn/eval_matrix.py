@@ -192,6 +192,7 @@ if __name__ == '__main__':
     p.add_argument("--data", default="~/vgc_endgames_ma")
     p.add_argument("--episodes", type=int, default=500)
     p.add_argument("--per_mon", action="store_true", help="the .pth learners use per-pokemon Q heads")
+    p.add_argument("--qsa", action="store_true", help="the .pth learners are q(s, a) networks")
     p.add_argument("--figure", help="save the win-rate matrix as a heatmap to this path")
     p.add_argument("--from_logs", nargs="+", help="plot RESULT lines from these logs instead of playing")
     p.add_argument("--label", action="append", default=[], metavar="LEARNER=NAME",
@@ -213,7 +214,7 @@ if __name__ == '__main__':
 
     torch.set_num_threads(1)
     hp = Hyperparameters(data_dir=args.data)
-    hp.change(per_mon=args.per_mon)
+    hp.change(per_mon=args.per_mon, qsa=args.qsa)
     dql = DQL(hp, train_mode=False)
     data = dql.env.data
     rng = np.random.default_rng(123)

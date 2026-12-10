@@ -26,7 +26,14 @@ if __name__ == '__main__':
     p.add_argument("--double_dqn", action="store_true", help="use the Double DQN target")
     p.add_argument("--per_mon", action="store_true",
                    help="one Q head per pokemon (2 x 25 actions) instead of the 625 joint actions")
+    p.add_argument("--qsa", action="store_true",
+                   help="q(s, a) network: the action is an input, only the legal actions are scored")
+    p.add_argument("--seed", type=int, help="seed for torch, numpy and the env's first reset (default 0)")
+    p.add_argument("--epsilon_decay", type=float,
+                   help="per-episode epsilon decay (default 0.9997: 0.99 -> 0.01 after ~15k episodes)")
     args = p.parse_args()
+    if args.qsa and args.per_mon:
+        p.error("--qsa and --per_mon can't be combined")
 
     hyperparameters = Hyperparameters(data_dir=args.data)
     # hyperparameters.change(epsilon_decay=.999)
@@ -42,6 +49,12 @@ if __name__ == '__main__':
         hyperparameters.change(double_dqn=True)
     if args.per_mon:
         hyperparameters.change(per_mon=True)
+    if args.qsa:
+        hyperparameters.change(qsa=True)
+    if args.seed is not None:
+        hyperparameters.change(seed=args.seed)
+    if args.epsilon_decay is not None:
+        hyperparameters.change(epsilon_decay=args.epsilon_decay)
     if args.run_dir is not None:
         hyperparameters.change(run_dir=os.path.abspath(args.run_dir))
 
