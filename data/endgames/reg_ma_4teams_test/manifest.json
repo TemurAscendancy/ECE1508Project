@@ -1,0 +1,101 @@
+{
+  "args": {
+    "n_checkpoints": 2000,
+    "num_workers": 2,
+    "pool": {
+      "bc": 0.35,
+      "sh": 0.35,
+      "mbp": 0.2,
+      "random": 0.1
+    },
+    "regs": [
+      "ma"
+    ],
+    "run_id": 1,
+    "num_teams": 4,
+    "take_from_end": false,
+    "allow_mirror": false,
+    "max_turns": 60,
+    "seed": 1,
+    "chunk_size": 25,
+    "out_dir": "/home/asad/vgc_endgames_ma_4teams_test",
+    "save_protocol_log": false,
+    "bc_path": null,
+    "vgc_bench_root": "/mnt/c/Users/asadi/OneDrive/Desktop/UofT/MastersWork/ReinforcementLearning/vgc-bench",
+    "node": "node",
+    "log_level": 40
+  },
+  "bc": {
+    "name": "bc",
+    "file": "/home/asad/.cache/huggingface/hub/models--cameronangliss--vgc-bench-models/snapshots/204c76741829ca0681629e41382043c385850d5c/results/saves_bc/seed1/100.zip",
+    "sha256": "57f5edcab415cf6ccc1b6231923c8b66d3b1b7249b6b2562b97531471e4ca60b",
+    "hf_repo": "cameronangliss/vgc-bench-models",
+    "hf_file": "results/saves_bc/seed1/100.zip"
+  },
+  "vgc_bench_commit": "d79f9532947ac114dce1dda2456a590afcd375b2",
+  "showdown_commit": "913da3602a3aa1db79f9fdc5d5222eaf8d39569d",
+  "record_format": "one JSON object per line; see collect_endgames.py",
+  "next_battle_idx": 6625,
+  "checkpoints": 2002,
+  "elapsed_s": 904.7575392723083,
+  "stats": {
+    "battles": 6625,
+    "checkpoints": 2002,
+    "bytes": 5741344,
+    "status": {
+      "checkpoint": 2002,
+      "ended": 4623
+    },
+    "pair_battles": {
+      "mbp|bc": 483,
+      "random|bc": 225,
+      "sh|sh": 790,
+      "mbp|random": 153,
+      "random|sh": 228,
+      "bc|bc": 807,
+      "bc|sh": 792,
+      "sh|bc": 834,
+      "bc|mbp": 458,
+      "mbp|sh": 472,
+      "sh|mbp": 483,
+      "sh|random": 235,
+      "bc|random": 218,
+      "random|mbp": 140,
+      "mbp|mbp": 236,
+      "random|random": 71
+    },
+    "pair_checkpoints": {
+      "mbp|bc": 157,
+      "sh|sh": 279,
+      "bc|bc": 273,
+      "bc|sh": 296,
+      "random|bc": 23,
+      "sh|mbp": 150,
+      "bc|mbp": 152,
+      "mbp|sh": 149,
+      "mbp|mbp": 71,
+      "sh|bc": 282,
+      "sh|random": 35,
+      "random|random": 25,
+      "bc|random": 25,
+      "random|sh": 31,
+      "mbp|random": 31,
+      "random|mbp": 23
+    },
+    "turns": {
+      "4": 718,
+      "3": 375,
+      "9": 24,
+      "6": 264,
+      "5": 422,
+      "7": 128,
+      "8": 43,
+      "2": 2,
+      "10": 18,
+      "11": 6,
+      "12": 2
+    }
+  },
+  "yield": 0.30218867924528303,
+  "mean_bytes_per_checkpoint": 2867.804195804196
+}
