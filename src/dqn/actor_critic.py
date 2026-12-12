@@ -82,7 +82,9 @@ def main():
     from local_sim import simError
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data", required=True)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--data", help="original checkpoint corpus; use its hashed train split")
+    source.add_argument("--train-data", help="team's preselected training JSONL file or directory; use all its records")
     parser.add_argument("--run_dir", type=Path, required=True)
     parser.add_argument("--episodes", type=int, default=20000)
     parser.add_argument("--batch_episodes", type=int, default=16)
@@ -96,7 +98,8 @@ def main():
     np.random.seed(args.seed)
     torch.manual_seed(args.seed)
     torch.set_num_threads(1)
-    env = EndgameEnv(args.data, split="train")
+    train_split = None if args.train_data else "train"
+    env = EndgameEnv(args.train_data or args.data, split=train_split)
     try:
         model = ActorCritic(env)
         optimizer = torch.optim.Adam(model.parameters(), lr=args.lr)

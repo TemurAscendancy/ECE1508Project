@@ -78,14 +78,14 @@ class Worker:
         return gae_targets(transitions, gamma, lam), outcomes, skipped
 
 
-def init_worker(data, model, seed, stride):
+def init_worker(data, model, seed, stride, train_split="train"):
     from endgame_env import EndgameEnv
 
     torch.set_num_threads(1)
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
-    env = EndgameEnv(data, split="train")
+    env = EndgameEnv(data, split=train_split)
     Finalize(None, env.close, exitpriority=10)
     global worker
     worker = Worker(env, model, seed, stride)
@@ -99,7 +99,9 @@ def main():
     from endgame_env import EndgameEnv
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data", required=True)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--data", help="original checkpoint corpus; use its hashed train split")
+    source.add_argument("--train-data", help="team's preselected training JSONL file or directory; use all its records")
     parser.add_argument("--run_dir", type=Path, required=True)
     parser.add_argument("--episodes", type=int, default=20000)
     parser.add_argument("--workers", type=int, default=4)
@@ -114,7 +116,9 @@ def main():
     torch.set_num_threads(1)
     torch.manual_seed(args.seed)
     # Construct from the same observation/action spaces as the evaluation loader.
-    env = EndgameEnv(args.data, split="train")
+    data = args.train_data or args.data
+    train_split = None if args.train_data else "train"
+    env = EndgameEnv(data, split=train_split)
     try:
         model = ActorCritic(env).share_memory()
     finally:
@@ -132,7 +136,7 @@ def main():
         # each process keeps its own battle simulator and reads the shared policy weights
         pools = [stack.enter_context(ProcessPoolExecutor(
             max_workers=1, mp_context=mp.get_context("spawn"), initializer=init_worker,
-            initargs=(args.data, model, args.seed + i, workers))) for i in range(workers)]
+            initargs=(data, model, args.seed + i, workers, train_split))) for i in range(workers)]
         while any(remaining):
             jobs = [(i, pool.submit(rollout, args.steps, remaining[i], 0.99, args.gae_lambda))
                     for i, pool in enumerate(pools) if remaining[i]]

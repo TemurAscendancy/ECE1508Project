@@ -21,7 +21,7 @@ from local_sim import simError  # noqa: E402
 
 
 class DQL():
-    def __init__(self, hyperparameters:Hyperparameters, train_mode):
+    def __init__(self, hyperparameters:Hyperparameters, train_mode, *, test_data=None):
 
         torch.set_num_threads(1)
 
@@ -32,12 +32,17 @@ class DQL():
 
         # Load the environment
         # train: train split, opponent = the agent that originally played the other side
-        # test:  held-out val split, optionally against a fixed opponent (hp.test_opponent)
+        # eval: validation by default, or the preselected test records from eval_matrix
         if train_mode:
+            if test_data is not None:
+                raise ValueError("test_data is for evaluation only")
             split, opponent = "train", None
         else:
-            split, opponent = "val", self.hp.test_opponent
-        data = EndgameDataset(self.hp.data_dir, split=split, max_records=self.hp.max_records)
+            split = "test" if test_data is not None else "val"
+            opponent = self.hp.test_opponent
+        data = test_data
+        if data is None:
+            data = EndgameDataset(self.hp.data_dir, split=split, max_records=self.hp.max_records)
         print(f"Loaded {len(data)} {split} checkpoints from {data.data_dir}")
         self.env = EndgameEnv(
             data,

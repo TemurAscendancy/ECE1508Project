@@ -141,3 +141,41 @@ evaluation seeds for both policies. Each seed samples a held-out checkpoint,
 learner side and simulator seed. Some checkpoints can occur more than once.
 Check the skipped battle counts and repeat training with multiple seeds before
 drawing conclusions about performance.
+
+### Final test evaluation for actor–critic and A2C
+
+Use validation for choosing hyperparameters and checkpoints. For the final
+comparison, use the same test checkpoints in the same order as the group's
+DQN evaluation. Set `DATA` to the development corpus used for training and
+tuning. Set `TEST_DATA` to the team's exported, uncompressed test JSONL or a
+directory containing only those JSONL shards. The evaluator uses every record
+in the supplied test pool and checks for replay overlap with `DATA`. Two
+independent collections can reuse numeric record IDs.
+
+Existing weights are eligible if the final test battles were held out from
+both training and model selection. If the new partition takes battles from
+the old training pool, supply the team's exact train-only JSONL to each trainer
+with `--train-data "$TRAIN_JSONL"` in place of `--data "$DATA"`, keeping the
+chosen hyperparameters and using fresh run directories. For the overlap check,
+point `--data` at the development records actually used for those models
+(train and validation, in a directory separate from test).
+
+```bash
+# Set AC and A2C to the two .pth paths selected using validation.
+OUT=$(mktemp -d runs/test-XXXXXX)
+VGC_env/bin/python src/dqn/eval_matrix.py --data "$DATA" --test-data "$TEST_DATA" \
+    --episodes 500 --learners "ac:$AC" "ac:$A2C" --opponents bc sh mbp random \
+    --label "ac:$AC=Actor-critic" --label "ac:$A2C=A2C" \
+    --outcomes "$OUT/battles.csv" --figure "$OUT/test.png" | tee "$OUT/test.log"
+```
+
+With the repository's default schedule, reset seeds 1 through 500 sample
+from the ordered test pool with replacement. For a different schedule, add
+`--test-scenarios trials.csv` with one row per battle. For `reset(seed=...)`,
+supply a `seed` column. For explicit index/side overrides, supply
+`seed,record_id,side`, preserve leading zeros in IDs and use `p1` or `p2`.
+The reset mode matters because sampling a side consumes a random draw.
+Omitting `--episodes` uses all rows of that schedule. Compare the seed,
+record ID and side in `battles.csv` with the DQN trials before reporting.
+Each output row records an outcome, including simulator errors. Win rates
+exclude those errors.

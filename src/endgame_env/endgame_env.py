@@ -41,9 +41,14 @@ class EndgameDataset:
     # kept zlib compressed in memory (~0.6 KB each instead of ~3 KB)
     # split: a fixed val_fraction of records goes to "val" (by a hash of the id), the rest to "train"
     def __init__(self, data_dir, split=None, val_fraction=0.05, max_records=None):
+        if split not in (None, "train", "val"):
+            raise ValueError(f"Unknown split {split!r}. For final evaluation pass the team's test checkpoints with --test-data.")
         self.data_dir = Path(data_dir).expanduser().resolve()
         self.blobs = []
-        for path in sorted(self.data_dir.glob("*.jsonl")):
+        paths = [self.data_dir] if self.data_dir.is_file() else sorted(self.data_dir.glob("*.jsonl"))
+        for path in paths:
+            if path.suffix != ".jsonl":
+                raise ValueError(f"Expected an uncompressed .jsonl checkpoint file: {path}")
             with open(path, "rb") as fh:
                 for line in fh:
                     if split is not None:
@@ -71,6 +76,8 @@ class EndgameEnv(gym.Env):
         super().__init__()
         if not isinstance(data, EndgameDataset):
             data = EndgameDataset(data, split)
+        if not len(data):
+            raise ValueError(f"No checkpoint records in {data.data_dir} for split {split!r}")
         self.data = data
         self.learner_side = learner_side
         self.opponent = opponent
