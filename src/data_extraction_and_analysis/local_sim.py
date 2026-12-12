@@ -5,8 +5,10 @@
 # SimBridge basically acts like the server, in a separate node process that talks over pipes
 
 import asyncio
+import copy
 import hashlib
 import json
+import pickle
 import random
 import re
 import subprocess
@@ -80,6 +82,20 @@ class SimBridge:
         return self.call("write", data=data, battle_id=battle_id)
     def close(self, battle_id):
         return self.call("close", battle_id=battle_id)
+    def snapshot(self, battle_id):
+        # save the battle's full sim state in the bridge, under its id (see LocalBattle.fork)
+        return self.call("snapshot", battle_id=battle_id)
+    def fork(self, battle_id, snapshot_id, seed="", override=None):
+        data = f"{snapshot_id}|{seed}"
+        if override:
+            data += "|" + json.dumps(override)
+        return self.call("fork", data=data, battle_id=battle_id)
+
+def copy_battle(battle, method="pickle"):
+    # copy a poke-env battle (pickle round trip, or deepcopy; both keep the logger by reference)
+    if method == "pickle":
+        return pickle.loads(pickle.dumps(battle, protocol=pickle.HIGHEST_PROTOCOL))
+    return copy.deepcopy(battle)
 
 # hardcode specific error msgs
 no_target_err_re = re.compile(r"\[Invalid choice\] Can't move: You can't choose a target for (.+)")
@@ -122,7 +138,7 @@ def repair_choice(choice_line, err):
 
 class LocalBattle:
     # battle between two offline players on simbridge
-    def __init__(self, bridge, players, format, battle_id, auto=None):
+    def __init__(self, bridge, players, format, battle_id, auto=None, create=True):
         self.bridge = bridge
         self.players = players
         #print(self.players)
@@ -152,7 +168,9 @@ class LocalBattle:
             player._format = format # reg-a, since it has the least pokemon
             self._hook(side, player)
             self._set_request_handling(side, self.auto[side])
-        bridge.new(battle_id)
+        self.forked = False
+        if create:
+            bridge.new(battle_id)
 
     def _hook(self, side, player):
         async def capture(message, room="", message_2=None):
@@ -256,6 +274,45 @@ class LocalBattle:
         lb.round_fresh = True
         return lb
     
+    # fork: a copy of this battle (sim state + both players' poke-env battles), with new sim randomness
+    def snapshot(self):
+        # save the sim state now; later forks start from it (call again after the battle moves on)
+        self.bridge.snapshot(self.battle_id)
+
+    async def fork(self, players, battle_id, seed=None, copy_method="pickle", override=None):
+        """
+        Copy of this battle from its last snapshot(), with sim seed <seed>. Call while still at the snapshot.
+        Both sides are manual (submit both orders); pending orders are not copied.
+        override: e.g. {"side": "p2", "evs": {...}, "nature": "Serious"} (overrideSide in sim_bridge.js).
+        Free with close_fork()
+        """
+        lb = type(self)(self.bridge, players, self.format, battle_id, auto={s: False for s in sides}, create=False)
+        lb.forked = True
+        for s in sides:
+            b = copy_battle(self.battle(s), copy_method)
+            b._battle_tag = lb.tag
+            players[s]._battles[lb.tag] = b
+            # poke-env takes one item off this queue when a battle ends (see close())
+            players[s]._battle_count_queue.put_nowait(None)
+            lb._initialized[s] = True
+            lb.last_request[s] = self.last_request[s]
+        events = self.bridge.fork(battle_id, self.battle_id, seed or "", override)
+        await lb._process(events)
+        lb.round_fresh = True
+        return lb
+
+    async def close_fork(self):
+        # free a fork: the sim battle, both players' copies, and the queue item fork() added
+        # (poke-env already took it if the battle ended)
+        try:
+            self.bridge.close(self.battle_id)
+        finally:
+            for side, player in self.players.items():
+                player._battles.pop(self.tag, None)
+                if not self.ended and not player._battle_count_queue.empty():
+                    player._battle_count_queue.get_nowait()
+                    player._battle_count_queue.task_done()
+
     async def _replay_line(self, line):
         # write one line of the input log back into the sim
         # showdown logs some choices in a form it rejects on replay, so try to repair them

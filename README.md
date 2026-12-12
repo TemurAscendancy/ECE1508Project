@@ -42,4 +42,11 @@ DOCUMENTATION TODO
 
 ### e. World model planning
 
-DOCUMENTATION TODO
+Decision-time planning on top of the BCSP policy (behaviour cloning + PPO self-play, section d). The Showdown sim (forked at each decision) and a model of the opponent's policy together form a world model. At each decision the planner takes the prior's top candidate actions, plays each one out to the end of the game in forked sims against the opponent model, and picks the action with the best average return (MPPI-style updates of the prior). The opponent model is either BCSP itself or a Bayesian belief over a mixture of agents that is updated as the opponent plays. Read [docs/world_model_planning.md](docs/world_model_planning.md) for the method, the sim forking, usage and timing.
+
+## 3. Results
+
+The best method is the world-model planner with the mixture opponent model: it wins **73.9%** of held-out test endgames on average against the 4 vgc-bench opponents, against 64.8% for its prior without planning (BCSP, the best policy on validation).
+
+
+![Head-to-head win rate on the test set: planners, best BC approach (BCSP), best DQN, baselines](docs/figures/head_to_head_bcsp_planner_test.png)

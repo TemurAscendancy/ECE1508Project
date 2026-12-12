@@ -1,0 +1,4 @@
+VGC_env/
+__pycache__/
+data/endgames/
+src/dqn/runs/
