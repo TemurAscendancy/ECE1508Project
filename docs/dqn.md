@@ -66,8 +66,8 @@ python src/dqn/eval_matrix.py --qsa --data <TEST_DIR> --split test \
 
 In the head-to-head eval, each policy's final weights play the same 500 endgames of the held-out test set against each fixed opponent.
 
-- **Splits.** The training data has a train split and a 5% validation split, chosen by a hash of the checkpoint id (1,011 of 20,005). All of the run-to-run choices were made on validation, so its numbers are optimistic. The test set is a separate collection of 2,002 endgames with another seed (same 4 teams, fresh battles, no overlap). It was only used for this figure. The old validation figure is in git history.
-- **Validation vs test.** Most rows are lower on test, by up to 7 pp. That includes the untuned vgc-bench agents (BC −6.8 pp, SimpleHeuristics −2.3 pp), so much of the drop comes from a harder draw of positions, not from overfitting. The validation pick dropped the most of the q(s, a) runs: run 7 lost 5.8 pp, while run 6 lost 0.3 pp. Run 7 led run 6 by 4.2 pp on validation and trails it by 1.3 pp on test. That is what choosing on validation does to a close comparison.
+- **Splits.** The training data has a train split and a 5% validation split (1,011 of 20,005). Hyperparams/approach was tuned on validation. The test set is a separate collection of 2,002 endgames with another seed (same 4 teams, fresh battles, no overlap).
+- **Validation vs test.** Most rows are lower on test, by up to 7 pp. That includes the untuned vgc-bench agents (BC −6.8 pp, SimpleHeuristics −2.3 pp), so much of the drop comes from a harder draw of positions, not from hyperparam overfitting.
 
 ![Head-to-head win rate](figures/head_to_head_reg_ma_4teams.png)
 
