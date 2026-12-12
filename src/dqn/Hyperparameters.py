@@ -27,6 +27,7 @@ class Hyperparameters():
         self.max_turns = 30                  # truncate the episode after this many turns
         self.ally_targets = True              # 625 joint actions (False: 289)
         self.test_opponent = None             # e.g. {"name": "sh"}; None = record's original agent
+        self.eval_split = "val"               # split loaded when train_mode=False: "val", or "test" for a held-out test folder
         self.max_records = None               # cap on checkpoints loaded (None = all)
         self.checkpoint_every = 1000          # save ckpt_<episode>.pth every N episodes
         self.seed = 0

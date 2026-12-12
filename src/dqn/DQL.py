@@ -35,11 +35,12 @@ class DQL():
 
         # Load the environment
         # train: train split, opponent = the agent that originally played the other side
-        # test:  held-out val split, optionally against a fixed opponent (hp.test_opponent)
+        # test:  hp.eval_split ("val", or "test" for a held-out test folder), optionally against a
+        #        fixed opponent (hp.test_opponent)
         if train_mode:
             split, opponent = "train", None
         else:
-            split, opponent = "val", self.hp.test_opponent
+            split, opponent = self.hp.eval_split, self.hp.test_opponent
         data = EndgameDataset(self.hp.data_dir, split=split, max_records=self.hp.max_records)
         print(f"Loaded {len(data)} {split} checkpoints from {data.data_dir}")
         self.env = EndgameEnv(

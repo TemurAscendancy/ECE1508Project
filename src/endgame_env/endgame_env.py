@@ -35,6 +35,7 @@ from vgc_bench_agents import make_agent, resolve_spec
 
 other_side = {"p1": "p2", "p2": "p1"}
 env_ids = itertools.count()  # unique battle ids if there are a few envs in one process
+test_marker = "TEST_SET"  # marker file of a held-out test folder, see EndgameDataset
 
 class EndgameDataset:
     # checkpoint records from the *.jsonl files in a folder
@@ -42,11 +43,18 @@ class EndgameDataset:
     # split: a fixed val_fraction of records goes to "val" (by a hash of the id), the rest to "train"
     def __init__(self, data_dir, split=None, val_fraction=0.05, max_records=None):
         self.data_dir = Path(data_dir).expanduser().resolve()
+        if split not in (None, "train", "val", "test"):
+            raise ValueError(f"unknown split {split!r} (train, val, test or None)")
+        is_test_dir = (self.data_dir / test_marker).exists()
+        if split == "test" and not is_test_dir:
+            raise ValueError(f"split='test' needs a held-out test folder; {self.data_dir} has no {test_marker} file")
+        if split in ("train", "val") and is_test_dir:
+            raise ValueError(f"{self.data_dir} is a held-out test set ({test_marker}); use split='test'")
         self.blobs = []
         for path in sorted(self.data_dir.glob("*.jsonl")):
             with open(path, "rb") as fh:
                 for line in fh:
-                    if split is not None:
+                    if split in ("train", "val"):
                         rec_id = json.loads(line)["id"]
                         h = int(hashlib.sha1(rec_id.encode()).hexdigest()[:8], 16) / 2**32
                         if (split == "val") != (h < val_fraction):
@@ -98,7 +106,8 @@ class EndgameEnv(gym.Env):
         self.lb = None
 
     def get_opponent(self, side, spec, fmt):
-        key = (side, spec["name"])
+        # (side, name, deterministic): the same key as net_player.opponent_key
+        key = (side, spec["name"], bool(spec.get("deterministic", False)))
         if key not in self.opponents:
             spec = resolve_spec(spec)
             player = make_agent(spec, side, fmt, self.loop, shared_policy=self.bc_policy)

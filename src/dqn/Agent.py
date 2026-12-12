@@ -172,6 +172,39 @@ class QSA_DQN(DQN):
         return self.head(h).squeeze(-1)
 
 
+def policy_logits(net, x, masks, chunk=None):
+    if not isinstance(net, QSA_DQN):
+        return net(x).masked_fill(~masks, -1e9)
+    if chunk is not None and x.shape[0] > chunk:
+        parts = []
+        for start in range(0, x.shape[0], chunk):
+            end = start + chunk
+            part = policy_logits(net, x[start:end], masks[start:end])
+            parts.append(part)
+        return torch.cat(parts)
+    rows, actions = masks.nonzero(as_tuple=True)
+    scores = net(x, rows, actions)
+    dense = torch.full(masks.shape, -1e9, dtype=scores.dtype, device=scores.device)
+    return dense.index_put((rows, actions), scores)
+
+
+def is_qsa_state(state_dict):
+    return "state_layer.weight" in state_dict
+
+
+def make_policy_net(state_dict, spec, feature_size):
+
+    #Build the network a saved policy needs 
+    #and load the weights into it
+
+    if not is_qsa_state(state_dict):
+        network = DQN(spec.n_actions, feature_size)
+    else:
+        network = QSA_DQN(spec, feature_size)
+    network.load_state_dict(state_dict)
+    return network
+
+
 class Agent:
     """
     Implementing Agent DQL Algorithm
