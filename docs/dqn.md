@@ -75,13 +75,13 @@ In the head-to-head eval, each policy's final weights play the same 500 endgames
 
 - The q(s,a) network improved it (0.52–0.53 on test vs 0.45–0.50 for the joint-action DQNs), as the model can now see the move as an embedding and does not need to waste capacity learning how to map the move to an arbitrary index from 0-625. It is above MaxBasePower but still about 5 pp below SimpleHeuristics and BC.
 
-### Run 7 (the validation pick): training curves
+### Best validation pick: training curves
 
 The moving-average reward rises from about −0.5 to about 0 and levels off after about 13k episodes. TD loss stays small throughout.
 
-![Run 7 reward vs episode](figures/dqn_reg_ma_4teams_ddqn_qsa_seed1_eps/Reward_vs_Episode.png)
+![reward vs episode](figures/dqn_reg_ma_4teams_ddqn_qsa_seed1_eps/Reward_vs_Episode.png)
 
-![Run 7 loss](figures/dqn_reg_ma_4teams_ddqn_qsa_seed1_eps/Learning_Curve.png)
+![loss](figures/dqn_reg_ma_4teams_ddqn_qsa_seed1_eps/Learning_Curve.png)
 
 ## AI / Assignment Usage:
 
