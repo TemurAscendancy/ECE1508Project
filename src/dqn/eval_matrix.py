@@ -189,8 +189,8 @@ def save_figure(results, path, labels, episodes, split="val"):
     fig.suptitle("Head-to-head win rate on the same endgames", x=0.02, ha="left",
                  fontsize=12, color=ink, fontweight="bold")
     fig.text(0.02, 0.005,
-             f"Win rate of the learner-side policy, {episodes} identical {split} endgames per cell "
-             f"(±~2.2 pp). Italic = mirror match. Blue = wins more than half, red = loses more.",
+             f"Win rate of the learner-side policy, {episodes} identical {split} endgames per cell"
+             f". Italic = mirror match. Blue = wins more than half, red = loses more.",
              fontsize=7.5, color=muted, ha="left", va="bottom")
     cbar = fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap=cmap), ax=ax, fraction=0.035, pad=0.02)
     cbar.set_ticks([0.15, 0.3, 0.5, 0.7, 0.85])
