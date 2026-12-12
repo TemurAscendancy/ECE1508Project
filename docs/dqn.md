@@ -2,7 +2,7 @@
 
 We train a DQN online in the [endgame env](endgame_env.md), against the agent that originally played the other side of each checkpoint.
 
-**Best model:** q(s, a) Double DQN. On the held-out test set, run 7 (slower ε decay, picked on validation) wins **51.5%** head-to-head across the 4 vgc-bench opponents and run 6 wins 52.8%, a tie within noise. Both are above MaxBasePower (48.7%), but below SimpleHeuristics (57.4%) and BC (56.9%).
+**Best model:** q(s, a) Double DQN. On the held-out test set, run 7 (slower ε decay, picked on validation) wins **51.5%** head-to-head across the 4 vgc-bench opponents, above MaxBasePower (48.7%), but below SimpleHeuristics (57.4%) and BC (56.9%).
 
 ## Method
 
@@ -22,7 +22,7 @@ The input is the state from the [endgame env](endgame_env.md).
 
 ### Hyperparameters
 
-Defaults in `src/dqn/Hyperparameters.py`. The best model (run 7, tuned on validation set) has:
+Defaults in `src/dqn/Hyperparameters.py`. The best model has:
 
 | hyperparameter | value |
 |---|---|
@@ -33,11 +33,11 @@ Defaults in `src/dqn/Hyperparameters.py`. The best model (run 7, tuned on valida
 | replay buffer | 20,000 transitions |
 | learning starts | after 1,000 transitions, then one SGD step per env step |
 | target network sync | every 500 env steps |
-| ε-greedy | starts at 0.99, × 0.9997 per episode (run 7: 0.99977), floor 0.01 |
+| ε-greedy | 0.99977 |
 | gradient clipping | max norm 2.0 |
 | reward | +1 win, −1 loss (sparse) |
 | embedding dim | 16 |
-| seed | 0 (run 7: 1) |
+| seed | 1 |
 
 ## How to run
 
