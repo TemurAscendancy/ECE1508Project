@@ -80,6 +80,7 @@ python src/planning/plan_eval.py --data <DATA_DIR> --prior <BCSP>.pth --budget 9
     --episodes 1 200 --workers 3 --out <OUT_DIR>/plan_b96.npz
 #   --mixture bcsp bc sh mbp random      adaptive opponent model (default: the prior, a self-model)
 #   --select mppi                        the final choice also weighs the prior
+#   --opponents bc sh mbp random bcsp    also play the prior itself (BCSP, greedy) as the opponent
 ```
 
 - The npz holds, for each opponent, the games (ep, greedy win, planner win) and one row per planner decision (`dec_<opp>`, columns in `dec_cols`):
@@ -113,10 +114,12 @@ Table 1: Win rate on the 500 test pairs per opponent (2000 in total)
 | SH | 0.594 | 0.652 | 0.716 | +0.064 |
 | MBP | 0.662 | 0.708 | 0.764 | +0.056 |
 | Random | 0.802 | 0.816 | 0.834 | +0.018 |
-| **Mean** | **0.647** | **0.694** | **0.739** | **+0.046** |
+| **Mean** (4 vgc-bench opponents) | **0.647** | **0.694** | **0.739** | **+0.046** |
+| BCSP (the greedy prior as the opponent) | 0.488 | 0.642 | 0.600 | −0.042 |
 
 - The self-model planner gains +4.7 points over greedy.
-- The mixture planner gains +9.3 points over greedy (0.647 → 0.739), and is the best policy on the test set.
+- The mixture planner gains +9.3 points over greedy (0.647 → 0.739), and is the best policy on the test set vs the vgc-bench agents.
+- However, the mixture does worse than the self-model against BCSP itself (0.600 vs 0.642, −4.2 points; −4.0 on validation). This makes sense: against BCSP, the self-model's assumption is exactly right, while the mixture no longer assumes BCSP purely as the prior (it starts at 0.2 weight).
 - The planners override the prior's argmax in 17% (self-model) and 18% (mixture) of the ~4,670 test decisions.
 
 ## AI usage:
