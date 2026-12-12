@@ -30,7 +30,7 @@ DQN variants trained on the endgames, from a plain joint-action DQN to a q(s, a)
 
 ### b. Actor-critic
 
-DOCUMENTATION TODO
+On the held-out 2v2 test set, synchronous A2C won **54.85%** of its games across four opponents and episodic actor-critic won **50.95%**. Both scored above 50% against MaxBasePower and Random. See the [actor-critic results and training commands](docs/actor_critic.md).
 
 ### c. Behaviour cloning
 
