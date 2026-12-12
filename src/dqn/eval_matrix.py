@@ -25,7 +25,7 @@ player_names = {
     "random": "Random (poke-env)",
     "random_policy": "Random legal action",
 }
-RESULT_RE = re.compile(r"^RESULT learner=(.+?) opponent=(\S+) win_rate=([0-9.]+)")
+RESULT_RE = re.compile(r"^RESULT learner=(.+?) opponent=(.+?) win_rate=([0-9.]+)")
 EVAL_META = re.compile(r"\bsplit=(val|test) attempts=(\d+)(?: protocol=([0-9a-f]+))?")
 
 
@@ -41,6 +41,24 @@ def agent_spec(name, data, fallback=None):
                 if spec["name"] == "bc":
                     return spec
     raise ValueError("no bc spec found in the dataset")
+
+
+def net_opponent(env, path):
+    # a .pth policy as a greedy opponent (joint or q(s, a) network, read from the saved weights),
+    # registered in the env's opponent cache once; see endgame_env/net_player.py
+    import torch
+    from Agent import make_policy_net
+    from encoding import observation_length
+    from net_player import add_net_opponent, opponent_key
+
+    opponents = env.opponents
+    actions = env.actions
+    name = f"net:{os.path.abspath(path)}"
+    if opponent_key("p1", name) not in opponents:
+        net = make_policy_net(torch.load(path, map_location="cpu"), actions, observation_length)
+        net.eval()
+        add_net_opponent(env, name, net, greedy=True)
+    return {"name": name}
 
 
 def agent_order(env, name, spec):
@@ -149,6 +167,7 @@ def save_figure(results, path, labels, episodes, split="val"):
 
     learners = list(dict.fromkeys(l for l, _ in results))
     opponents = [o for o in players if any(oo == o for _, oo in results)]
+    opponents += [o for o in dict.fromkeys(oo for _, oo in results) if o not in players]  # .pth opponents
     grid = np.array([[results.get((l, o), np.nan) for o in opponents] for l in learners])
     means = np.nanmean(grid, axis=1)
     order = np.argsort(-means)
@@ -183,7 +202,7 @@ def save_figure(results, path, labels, episodes, split="val"):
     ax.set_xlim(0, n_cols + 1.25)
     ax.set_ylim(n_rows, 0)
     ax.set_xticks([j + 0.5 for j in range(n_cols)] + [n_cols + 0.75])
-    ax.set_xticklabels([player_names[o] for o in opponents] + ["Mean"], fontsize=9, color=ink2)
+    ax.set_xticklabels([player_names.get(o) or display_name(o, labels) for o in opponents] + ["Mean"], fontsize=9, color=ink2)
     ax.xaxis.tick_top()
     ax.set_yticks([i + 0.5 for i in range(n_rows)])
     ax.set_yticklabels([display_name(l, labels) for l in learners], fontsize=9, color=ink2)
@@ -219,11 +238,13 @@ if __name__ == '__main__':
     p.add_argument("--learners", nargs="+")
     p.add_argument("--opponents", nargs="+", default=list(players))
     p.add_argument("--data", default="~/vgc_endgames_ma")
+    p.add_argument("--split", choices=("val", "test"), help="default val; use test with the team's marked test folder")
     p.add_argument("--test-data", help="preselected test checkpoints (.jsonl file or directory); --data is the development corpus")
     p.add_argument("--test-scenarios", help="official schedule CSV: seed for seeded resets, or seed,record_id,side for fixed trials")
     p.add_argument("--outcomes", help="write each attempted battle, its starting scenario and outcome to a new CSV")
     p.add_argument("--episodes", type=int, help="default 500, or the number of rows in --test-scenarios")
     p.add_argument("--per_mon", action="store_true", help="the .pth learners use per-pokemon Q heads")
+    p.add_argument("--qsa", action="store_true", help="the .pth learners are q(s, a) networks")
     p.add_argument("--figure", help="save the win-rate matrix as a heatmap to this path")
     p.add_argument("--from_logs", nargs="+", help="plot RESULT lines from these logs instead of playing")
     p.add_argument("--label", action="append", default=[], metavar="LEARNER=NAME",
@@ -232,16 +253,22 @@ if __name__ == '__main__':
     labels = dict(kv.split("=", 1) for kv in args.label)
     if args.episodes is not None and args.episodes < 1:
         p.error("--episodes must be positive")
-    if args.test_scenarios and not args.test_data:
-        p.error("--test-scenarios requires --test-data")
+    if args.test_data and args.split == "val":
+        p.error("--test-data selects the test split")
+    if args.test_scenarios and not (args.test_data or args.split == "test"):
+        p.error("--test-scenarios requires --split test or --test-data")
     attempts = args.episodes or 500
 
     if args.from_logs:
         if not args.figure:
             p.error("--from_logs needs --figure")
-        if args.test_data or args.outcomes:
+        if args.test_data or args.test_scenarios or args.outcomes:
             p.error("--from_logs uses the split recorded in each log")
         results, split, attempts = read_logs(args.from_logs, legacy_episodes=attempts, with_metadata=True)
+        if args.split:
+            if split not in ("unspecified", args.split):
+                p.error("--split conflicts with the split recorded in the logs")
+            split = args.split
         save_figure(results, args.figure, labels, attempts, split)
         raise SystemExit
     if not args.learners:
@@ -253,15 +280,17 @@ if __name__ == '__main__':
 
     torch.set_num_threads(1)
     hp = Hyperparameters(data_dir=args.data)
-    hp.change(per_mon=args.per_mon)
+    split = "test" if args.test_data else (args.split or "val")
+    hp.change(per_mon=args.per_mon, qsa=args.qsa, eval_split=split)
     test = development = scenarios = None
-    split = "val"
-    metadata = f"split=val attempts={attempts}"
-    if args.test_data:
+    metadata = f"split={split} attempts={attempts}"
+    if split == "test":
         from heldout import check_test_pool, read_schedule
-        split = "test"
-        test = EndgameDataset(args.test_data)
-        development = EndgameDataset(args.data)
+        if args.test_data:
+            test = EndgameDataset(args.test_data)
+            development = EndgameDataset(args.data)
+        else:
+            test = EndgameDataset(args.data, split="test")
         pool_hash = check_test_pool(test, development)
         if args.test_scenarios:
             scenarios = read_schedule(args.test_scenarios, test)
@@ -284,8 +313,8 @@ if __name__ == '__main__':
         data = dql.env.data
         rng = np.random.default_rng(123)
         results = {}
-        agent_names = set(args.opponents) | set(players).intersection(args.learners)
-        specs = {name: agent_spec(name, data, development) for name in agent_names}
+        specs = {name: agent_spec(name, data, development) for name in players
+                 if name in args.learners or name in args.opponents}
         for learner in args.learners:
             spec = None
             actor_critic = None
@@ -302,14 +331,19 @@ if __name__ == '__main__':
                 dql.agent.onlineDQN.eval()
             name = learner if spec or learner == "random_policy" or actor_critic is not None else os.path.relpath(learner)
             for opp in args.opponents:
-                dql.env.opponent = specs[opp]
+                if opp in players:
+                    dql.env.opponent = specs[opp]
+                    opp_name = opp
+                else:
+                    dql.env.opponent = net_opponent(dql.env, opp)
+                    opp_name = os.path.relpath(opp)
                 t = time.time()
                 out = play(dql, learner, spec, attempts, rng, actor_critic, scenarios=scenarios, audit=audit)
                 n = sum(out.values()) - out["error"]
                 if n == 0:
                     raise RuntimeError(f"All {attempts} battles failed for {name} against {opp}")
-                print(f"RESULT learner={name} opponent={opp} win_rate={out['win'] / n:.3f} "
+                print(f"RESULT learner={name} opponent={opp_name} win_rate={out['win'] / n:.3f} "
                       f"{dict(out)} ({time.time() - t:.0f}s) {metadata}", flush=True)
-                results[(name, opp)] = out["win"] / n
+                results[(name, opp_name)] = out["win"] / n
     if args.figure:
         save_figure(results, args.figure, labels, attempts, split)

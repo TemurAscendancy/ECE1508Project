@@ -15,9 +15,9 @@ def replay_key(record):
     return hashlib.sha256(replay.encode()).digest()
 
 
-def check_test_pool(test, development):
-    if not len(test) or not len(development):
-        raise ValueError("Both --test-data and --data must contain uncompressed checkpoint JSONL records.")
+def check_test_pool(test, development=None):
+    if not len(test) or (development is not None and not len(development)):
+        raise ValueError("Each supplied dataset must contain uncompressed checkpoint JSONL records.")
     digest = hashlib.sha256()
     test_replays = set()
     for record in test:
@@ -25,7 +25,7 @@ def check_test_pool(test, development):
         test_replays.add(key)
         # Order matters: seeded resets draw a checkpoint by its index in this pool.
         digest.update(json.dumps(record["id"]).encode() + b"\n" + key)
-    for record in development:
+    for record in development or ():
         if replay_key(record) in test_replays:
             raise ValueError(f"Test/development overlap at development checkpoint {record['id']!r}. "
                              "Check the training and tuning data used for these weights.")

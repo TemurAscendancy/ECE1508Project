@@ -24,6 +24,9 @@ class DQL():
     def __init__(self, hyperparameters:Hyperparameters, train_mode, *, test_data=None):
 
         torch.set_num_threads(1)
+        # network init, epsilon-greedy draws and replay sampling (the env's first reset uses it too)
+        torch.manual_seed(hyperparameters.seed)
+        np.random.seed(hyperparameters.seed)
 
         # Attention: <self.hp> contains all hyperparameters that you need
         # Checkout the Hyperparameter Class
@@ -32,13 +35,13 @@ class DQL():
 
         # Load the environment
         # train: train split, opponent = the agent that originally played the other side
-        # eval: validation by default, or the preselected test records from eval_matrix
+        # eval: hp.eval_split selects the folder split unless eval_matrix already loaded the test records
         if train_mode:
             if test_data is not None:
                 raise ValueError("test_data is for evaluation only")
             split, opponent = "train", None
         else:
-            split = "test" if test_data is not None else "val"
+            split = "test" if test_data is not None else self.hp.eval_split
             opponent = self.hp.test_opponent
         data = test_data
         if data is None:
@@ -51,6 +54,7 @@ class DQL():
             hp_shaping=self.hp.hp_shaping,
             ally_targets=self.hp.ally_targets,
         )
+        self.env.action_space.seed(self.hp.seed)  # random legal action in epsilon-greedy
 
         # Initiate the Agent
         self.agent = Agent(env = self.env, hyperparameters = self.hp)
