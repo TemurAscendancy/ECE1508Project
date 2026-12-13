@@ -34,11 +34,11 @@ DOCUMENTATION TODO
 
 ### c. Behaviour cloning
 
-DOCUMENTATION TODO
+A classifier with the same network as the DQN, trained to copy the moves of a vgc-bench expert (BC or SimpleHeuristics) on the train endgames. The best clone (of BC, won episodes only) is better than both experts and far better than every DQN. Starting a Double DQN from the clone does not improve on it. Read [docs/behaviour_cloning.md](docs/behaviour_cloning.md) for the demo collection, training and evaluation commands, and the clone → DQN experiments.
 
 ### d. Behaviour cloning + PPO self-play
 
-DOCUMENTATION TODO
+BCSP: the BC clone is fine-tuned with PPO against itself, older snapshots of itself and the vgc-bench agents. It is the first method that improves on the clone (+6–7 pp), and its q(s, a) version is the prior of the world-model planner (section e). Read [docs/bc_selfplay.md](docs/bc_selfplay.md) for the method, commands, results, and an estimate of the best possible win rate on these endgames.
 
 ### e. World model planning
 

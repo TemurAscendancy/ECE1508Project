@@ -32,6 +32,14 @@ class Hyperparameters():
         self.checkpoint_every = 1000          # save ckpt_<episode>.pth every N episodes
         self.seed = 0
 
+        # Warm start from behaviour cloning (see src/bc and docs/behaviour_cloning.md)
+        self.init_weights = None              # .pth loaded into the online and target DQN (e.g. a BC clone)
+        self.epsilon_start = 0.99
+        self.demo_dir = None                  # demo shards from src/bc/collect_demos.py, for the margin loss
+        self.demo_label_weights = None        # .pth whose greedy action is the demo label (the BC clone)
+        self.demo_lambda = 0.0                # weight of the DQfD large-margin loss on the demos (0 = off)
+        self.demo_margin = 0.1                # margin l(a_E, a) for a != a_E
+
     def change(self, **kwargs):
         '''
         Change any hyperparameter by name, e.g.

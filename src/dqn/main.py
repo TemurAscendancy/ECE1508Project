@@ -29,11 +29,23 @@ if __name__ == '__main__':
     p.add_argument("--qsa", action="store_true",
                    help="q(s, a) network: the action is an input, only the legal actions are scored")
     p.add_argument("--seed", type=int, help="seed for torch, numpy and the env's first reset (default 0)")
+    # Warm start from behaviour cloning (see docs/behaviour_cloning.md)
+    p.add_argument("--init_weights", help="start the online and target DQN from this .pth (e.g. a BC clone)")
+    p.add_argument("--learning_rate", type=float)
+    p.add_argument("--epsilon_start", type=float)
     p.add_argument("--epsilon_decay", type=float,
                    help="per-episode epsilon decay (default 0.9997: 0.99 -> 0.01 after ~15k episodes)")
+    p.add_argument("--demo_dir", help="demo shards for the DQfD margin loss")
+    p.add_argument("--demo_label_weights", help=".pth whose greedy action labels the demo states")
+    p.add_argument("--demo_lambda", type=float, help="weight of the margin loss (0 = off)")
+    p.add_argument("--demo_margin", type=float)
     args = p.parse_args()
     if args.qsa and args.per_mon:
         p.error("--qsa and --per_mon can't be combined")
+    if args.demo_lambda and not (args.demo_dir and args.demo_label_weights):
+        p.error("--demo_lambda needs --demo_dir and --demo_label_weights")
+    if args.demo_lambda and args.qsa:
+        p.error("the demo margin loss works with the joint 625-output network only, not with --qsa")
 
     hyperparameters = Hyperparameters(data_dir=args.data)
     # hyperparameters.change(epsilon_decay=.999)
@@ -57,6 +69,20 @@ if __name__ == '__main__':
         hyperparameters.change(epsilon_decay=args.epsilon_decay)
     if args.run_dir is not None:
         hyperparameters.change(run_dir=os.path.abspath(args.run_dir))
+    if args.init_weights is not None:
+        hyperparameters.change(init_weights=args.init_weights)
+    if args.learning_rate is not None:
+        hyperparameters.change(learning_rate=args.learning_rate)
+    if args.epsilon_start is not None:
+        hyperparameters.change(epsilon_start=args.epsilon_start)
+    if args.demo_dir is not None:
+        hyperparameters.change(demo_dir=args.demo_dir)
+    if args.demo_label_weights is not None:
+        hyperparameters.change(demo_label_weights=args.demo_label_weights)
+    if args.demo_lambda is not None:
+        hyperparameters.change(demo_lambda=args.demo_lambda)
+    if args.demo_margin is not None:
+        hyperparameters.change(demo_margin=args.demo_margin)
 
     train = not args.play
 

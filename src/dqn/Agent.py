@@ -10,6 +10,7 @@ from collections import deque
 from Hyperparameters import Hyperparameters
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "endgame_env"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "bc"))
 from encoding import categorical_idx, observation_length, vocab
 
 
@@ -172,6 +173,22 @@ class QSA_DQN(DQN):
         return self.head(h).squeeze(-1)
 
 
+class QSAValue(QSA_DQN):
+    """
+    V(s) for PPO from a q(s, a) clone: the clone's embeddings, state_layer and first head layer
+    (512 -> 256), with a new 256 -> 1 output instead of the action input. Load a QSA_DQN state dict
+    with strict=False (head.3, the clone's output layer, is not used)
+    """
+
+    def __init__(self, spec, feature_size, embed_dim = 16):
+        super().__init__(spec, feature_size, embed_dim)
+        self.value_out = nn.Linear(256, 1)
+
+    def forward(self, x):
+        h = self.state_layer(self.state_features(x))
+        return self.value_out(self.head[:3](h))      # ReLU, Linear(512, 256), ReLU
+
+
 def policy_logits(net, x, masks, chunk=None):
     if not isinstance(net, QSA_DQN):
         return net(x).masked_fill(~masks, -1e9)
@@ -228,7 +245,7 @@ class Agent:
         self.hp = hyperparameters
 
 
-        self.epsilon = 0.99
+        self.epsilon = self.hp.epsilon_start
         self.loss_list = []
         self.current_loss = 0
         self.episode_counts = 0
@@ -254,12 +271,46 @@ class Agent:
         self.onlineDQN.to(self.device)
         self.targetDQN = make_net()
         self.targetDQN.to(self.device)
+        if self.hp.init_weights:
+            # Warm start, e.g. from a BC clone or a Q-calibrated clone (src/bc)
+            self.onlineDQN.load_state_dict(torch.load(self.hp.init_weights, map_location=self.device))
+            print(f"online and target DQN start from {self.hp.init_weights}")
         self.targetDQN.load_state_dict(self.onlineDQN.state_dict())
 
         self.loss_function = nn.MSELoss()
 
+        # Optional DQfD margin loss on expert demos: keeps the greedy action near the demo labels
+        self.demos = None
+        if self.hp.demo_lambda > 0:
+            self.load_demo_labels(feature_size, num_actions)
+
         # set the optimizer to Adam and call it <self.optimizer>, i.e., self.optimizer = optim.Adam()
         self.optimizer = torch.optim.Adam(self.onlineDQN.parameters(), lr=self.hp.learning_rate)
+
+
+    def load_demo_labels(self, feature_size, num_actions):
+        """
+        Load the demo states and label each one with the greedy action of hp.demo_label_weights
+        """
+        from bc_utils import greedy_labels, load_demos
+
+        demos = load_demos(self.hp.demo_dir)
+        label_net = DQN(num_actions = num_actions, feature_size = feature_size).to(self.device)
+        label_net.load_state_dict(torch.load(self.hp.demo_label_weights, map_location=self.device))
+        labels = greedy_labels(label_net, demos["obs"], demos["masks"], self.device)
+        self.demos = (torch.as_tensor(demos["obs"], dtype=torch.float32, device=self.device), torch.as_tensor(labels, device=self.device), torch.as_tensor(demos["masks"], dtype=torch.bool, device=self.device))
+        print(f"margin loss on {len(labels)} demo states from {self.hp.demo_dir} (lambda {self.hp.demo_lambda}, margin {self.hp.demo_margin})")
+
+    def demo_loss(self):
+        """
+        DQfD large-margin loss on one batch of demo states
+        """
+        from bc_utils import margin_loss
+
+        obs, labels, masks = self.demos
+        idx = torch.randint(len(labels), (self.hp.batch_size,), device=self.device)
+        q = self.joint_q(self.onlineDQN(obs[idx]))
+        return margin_loss(q, labels[idx], masks[idx], self.hp.demo_margin)
 
 
     def joint_q(self, output):
@@ -383,6 +434,10 @@ class Agent:
             self.loss_list.append(episode_loss)
             self.current_loss = 0
             self.episode_counts = 0
+
+        if self.demos is not None:
+            # The logged loss above stays the TD loss only
+            loss = loss + self.hp.demo_lambda * self.demo_loss()
 
         # Apply backpropagation
         self.optimizer.zero_grad()

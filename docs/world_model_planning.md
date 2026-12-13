@@ -98,7 +98,7 @@ python src/planning/plan_eval.py --data <DATA_DIR> --prior <BCSP>.pth --budget 9
 
 The planner is evaluated with `plan_eval.py` on the held-out test set (2,002 endgames held out, 500 vs each of the 4 vgc bench opponents).
 
-- **Prior:** the q(s, a) BCSP (`sp_pool_qsa`, checkpoint 200k).
+- **Prior:** the q(s, a) BCSP (`sp_pool_qsa`, checkpoint 200k, see [bc_selfplay.md](bc_selfplay.md)).
 - **Opponent models:**
     - **Self-model:** the opponent is assumed to play like the prior (BCSP).
     - **Mixture** (`--mixture bcsp bc sh mbp random`): uniform start (0.2 each), ε = 0.05, reset at the start of each endgame.
