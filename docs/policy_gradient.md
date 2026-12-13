@@ -2,7 +2,7 @@
 
 We train REINFORCE with a learned baseline and synchronous Advantage Actor-Critic (A2C) from scratch in the [endgame env](endgame_env.md). Each episode starts from a [saved 2v2 position](data_extraction.md). The learner plays one side against the agent that originally played the other.
 
-**A2C had the higher held-out win rate** across the 4 vgc-bench opponents, **54.85%** compared with **50.95%** for REINFORCE. On validation, REINFORCE led by 1.65 percentage points.
+**A2C won 54.85% of its held-out games** across the 4 vgc-bench opponents, compared with **50.95%** for REINFORCE. The [head-to-head heatmap](#results) compares both policies with 5 baselines on the same test positions.
 
 ## Method
 
@@ -103,14 +103,14 @@ python "$PG" --stage train --run_dir "$RUN" --episodes 20000 --workers 4 --seed 
 # Compare both policies and the five baselines on validation
 python "$PG" --stage val --run_dir "$RUN" --eval-episodes 500
 
-# Once the settings are final, evaluate the two frozen policies on the held-out set
-python "$PG" --stage test --run_dir "$RUN" --eval-episodes 500 --models-only
+# Once the settings are final, run all 7 learners against 4 opponents on the held-out set
+python "$PG" --stage test --run_dir "$RUN" --eval-episodes 500
 ```
 
 - [`run_experiment.py`](../src/policy_gradient/run_experiment.py) uses a fresh run directory to protect earlier results. Keep the printed `RUN` path if you change terminals. Omit `--stage` to train both methods and run validation in one command.
 - Each trainer saves `config.json` and `training.csv` next to its weights. A2C also saves `episodes.csv`. Reducing `--workers` saves memory and reduces the A2C batch size.
-- Open `$RUN/val/head_to_head.png` or `$RUN/test/head_to_head.png` for the heatmap. Each folder also contains `outcomes.csv` with one row per attempted battle. In WSL, `explorer.exe "$(wslpath -w "$RUN/val")"` opens the validation folder.
-- [`evaluate.py`](../src/policy_gradient/evaluate.py) uses the [shared battle loop and heatmap](../src/dqn/eval_matrix.py). The full comparison runs 7 learners × 4 opponents × 500 games. `--models-only` keeps both trained policies and all 4 opponents (4,000 games).
+- Open `$RUN/test/head_to_head.png` for the full held-out heatmap. The same folder contains `outcomes.csv` with one row per attempted battle. In WSL, `explorer.exe "$(wslpath -w "$RUN/test")"` opens the test folder. Validation results stay in `$RUN/val/`.
+- [`evaluate.py`](../src/policy_gradient/evaluate.py) uses the [shared battle loop and heatmap](../src/dqn/eval_matrix.py). The full comparison runs 7 learners × 4 opponents × 500 games. For a shorter comparison of REINFORCE and A2C (4,000 games), add `--models-only`.
 
 <details>
 <summary>Train individual policies or reuse saved weights</summary>
@@ -134,9 +134,9 @@ A2C="$RUN/a2c/a2c.pth"
 python src/dqn/main.py --algorithm reinforce --play --data "$DATA" --split val --episodes 500 \
     --weights "$REINFORCE" "$A2C"
 
-# Compare against all four opponents in a fresh output directory
+# Generate the full held-out heatmap in a fresh output directory
 COMPARE=$(mktemp -d runs/pg-compare-XXXXXX)
-python "$PG" --stage val --run_dir "$COMPARE" --eval-episodes 500 \
+python "$PG" --stage test --run_dir "$COMPARE" --eval-episodes 500 \
     --reinforce-weights "$REINFORCE" --a2c-weights "$A2C"
 ```
 
@@ -162,33 +162,28 @@ python src/policy_gradient/evaluate.py --data "$DATA" --split val --episodes 500
 </details>
 
 <details>
-<summary>Redraw the figures from saved outcomes</summary>
+<summary>Redraw the full test heatmap from saved outcomes</summary>
 
-[`plot_results.py`](../src/policy_gradient/plot_results.py) checks that the learners faced the same trial schedule. The first command uses the [4,000 saved games](results/policy_gradient_test.csv) in the repository. With the project environment active and `VGC_BENCH_ROOT` set, you can run it without unpacking the datasets, training models or playing battles.
+[`plot_results.py`](../src/policy_gradient/plot_results.py) checks that the learners faced the same trial schedule. The first command uses the [14,000 held-out games](results/policy_gradient_test.csv) saved in the repository. With the project environment active and `VGC_BENCH_ROOT` set, you can run it without unpacking the datasets, training models or playing battles.
 
 ```bash
 python src/policy_gradient/plot_results.py --split test --outcomes docs/results/policy_gradient_test.csv \
     --figure runs/policy_gradient_test.png
 
-# Redraw the validation figure from your own run
-python src/policy_gradient/plot_results.py --split val --outcomes "$RUN/val/outcomes.csv" \
-    --figure "$RUN/val/redrawn.png"
+# Redraw the test figure from your own run
+python src/policy_gradient/plot_results.py --split test --outcomes "$RUN/test/outcomes.csv" \
+    --figure "$RUN/test/redrawn.png"
 ```
 
 </details>
 
 ## Results
 
-Each policy plays the same 500 starting positions and sides per opponent on each split. The mean averages the 4 opponent win rates. Ties and turn-limit truncations count as non-wins. The evaluator excludes simulator errors.
+The heatmap compares **7 policies on the held-out test set**. Rows show the policy on the learner's side. Columns show the 4 vgc-bench opponents. Each cell reports the win rate over the same 500 trials, and **Mean** averages the 4 win rates.
 
-| Policy | Validation wins | Validation win rate | Held-out wins | Held-out win rate |
-|---|---:|---:|---:|---:|
-| REINFORCE with baseline | 1,109/2,000 | **55.45%** | 1,019/2,000 | 50.95% |
-| A2C | 1,076/2,000 | 53.80% | 1,097/2,000 | **54.85%** |
+![Held-out win rates for REINFORCE, A2C and five baselines against four vgc-bench opponents](figures/policy_gradient_test.png)
 
-![Validation win rates for REINFORCE, A2C and the five baselines](figures/policy_gradient_val.png)
-
-The validation heatmap also shows the 4 vgc-bench agents and a policy that samples uniformly from legal actions. BC here is the vgc-bench expert. A [BC clone](behaviour_cloning.md) needs its own weights.
+The 5 baseline rows are the 4 vgc-bench agents and a policy that samples uniformly from legal joint actions. **BC** is the vgc-bench expert. The [BC clone](behaviour_cloning.md) has separate weights.
 
 | Held-out opponent | REINFORCE with baseline | A2C |
 |---|---:|---:|
@@ -196,18 +191,19 @@ The validation heatmap also shows the 4 vgc-bench agents and a policy that sampl
 | SimpleHeuristics | 209/500 (41.8%) | 220/500 (44.0%) |
 | MaxBasePower | 262/500 (52.4%) | 272/500 (54.4%) |
 | Random | 355/500 (71.0%) | 385/500 (77.0%) |
+| **All four** | **1,019/2,000 (50.95%)** | **1,097/2,000 (54.85%)** |
 
-![Held-out win rates for REINFORCE and A2C](figures/policy_gradient_test.png)
-
-- **A2C won 78 more held-out games** (+3.90 percentage points). Its largest gains were against Random (+6.0 points) and BC (+5.4 points).
+- **A2C ranked third and REINFORCE fourth** in this evaluation. Both finished behind BC (58.15%) and SimpleHeuristics (58.05%) and ahead of MaxBasePower (49.35%).
+- **A2C won 78 more held-out games than REINFORCE** (+3.90 percentage points). Its largest gains were against Random (+6.0 points) and BC (+5.4 points).
 - Both policies won fewer than half their games against BC and SimpleHeuristics.
-- The ranking reversed between validation and the held-out set. We evaluated one checkpoint per method, so the results do not establish which method performs better across training seeds.
+- On validation, REINFORCE led A2C (55.45% vs 53.80%). The ranking reversed on the held-out set. We evaluated one checkpoint per method, so the results do not establish which method performs better across training seeds.
 
 <details>
 <summary>Held-out positions, checkpoints and uncertainty</summary>
 
 - The 2,002 held-out positions came from fresh battles with the same 4 teams. We found no overlap with the 20,005 development records when comparing replay logs and saved-state hashes.
-- Reset seeds 1–500 sampled 447 distinct positions with replacement. Every pairing used the same position and side for each seed. All [4,000 games](results/policy_gradient_test.csv) ended in a win or loss, and every restored starting state matched its saved checksum.
+- Reset seeds 1–500 sampled 447 distinct positions with replacement. Every pairing used the same position and learner side for each seed. The evaluator counts ties and turn-limit truncations as non-wins and excludes simulator errors.
+- We kept the 4,000 recorded games for the two trained policies and ran 10,000 games for the 5 baselines on the same test schedule. All [14,000 games](results/policy_gradient_test.csv) ended in a win or loss. Each restored starting state matched its saved checksum.
 - The paired bootstrap gave a 95% interval of +1.3 to +6.5 percentage points for A2C's advantage over REINFORCE. We resampled the 447 record IDs with replacement 20,000 times (NumPy seed 2026), keeping all trials of each position together across learners and opponents.
 - The SHA-256 prefixes of the evaluated checkpoints are `9cba43af41f8` (REINFORCE) and `86596f81ecbd` (A2C). Retraining and stochastic opponent decisions can change the scores.
 
