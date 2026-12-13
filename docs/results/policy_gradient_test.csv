@@ -1,0 +1,4001 @@
+learner,opponent,seed,record_id,side,reset_mode,outcome
+REINFORCE + baseline,bc,1,000006343,p2,seeded,win
+REINFORCE + baseline,bc,2,000004397,p1,seeded,loss
+REINFORCE + baseline,bc,3,000004081,p1,seeded,win
+REINFORCE + baseline,bc,4,000003028,p2,seeded,loss
+REINFORCE + baseline,bc,5,000002328,p2,seeded,loss
+REINFORCE + baseline,bc,6,000005887,p2,seeded,loss
+REINFORCE + baseline,bc,7,000005918,p2,seeded,win
+REINFORCE + baseline,bc,8,000002942,p1,seeded,loss
+REINFORCE + baseline,bc,9,000005579,p2,seeded,loss
+REINFORCE + baseline,bc,10,000003646,p2,seeded,loss
+REINFORCE + baseline,bc,11,000001616,p1,seeded,loss
+REINFORCE + baseline,bc,12,000001549,p1,seeded,loss
+REINFORCE + baseline,bc,13,000005256,p2,seeded,win
+REINFORCE + baseline,bc,14,000001822,p2,seeded,loss
+REINFORCE + baseline,bc,15,000005771,p2,seeded,loss
+REINFORCE + baseline,bc,16,000000617,p2,seeded,loss
+REINFORCE + baseline,bc,17,000003178,p2,seeded,loss
+REINFORCE + baseline,bc,18,000005212,p1,seeded,win
+REINFORCE + baseline,bc,19,000001239,p1,seeded,loss
+REINFORCE + baseline,bc,20,000005206,p1,seeded,loss
+REINFORCE + baseline,bc,21,000003896,p2,seeded,win
+REINFORCE + baseline,bc,22,000003598,p1,seeded,loss
+REINFORCE + baseline,bc,23,000000431,p2,seeded,win
+REINFORCE + baseline,bc,24,000004999,p1,seeded,win
+REINFORCE + baseline,bc,25,000000168,p1,seeded,loss
+REINFORCE + baseline,bc,26,000004771,p1,seeded,loss
+REINFORCE + baseline,bc,27,000000015,p2,seeded,loss
+REINFORCE + baseline,bc,28,000002241,p2,seeded,win
+REINFORCE + baseline,bc,29,000005815,p1,seeded,win
+REINFORCE + baseline,bc,30,000001270,p1,seeded,loss
+REINFORCE + baseline,bc,31,000000776,p2,seeded,loss
+REINFORCE + baseline,bc,32,000005007,p1,seeded,win
+REINFORCE + baseline,bc,33,000005014,p1,seeded,loss
+REINFORCE + baseline,bc,34,000000772,p1,seeded,win
+REINFORCE + baseline,bc,35,000001218,p1,seeded,win
+REINFORCE + baseline,bc,36,000005025,p1,seeded,win
+REINFORCE + baseline,bc,37,000001962,p2,seeded,loss
+REINFORCE + baseline,bc,38,000003301,p1,seeded,loss
+REINFORCE + baseline,bc,39,000006320,p2,seeded,loss
+REINFORCE + baseline,bc,40,000000857,p2,seeded,loss
+REINFORCE + baseline,bc,41,000002231,p2,seeded,loss
+REINFORCE + baseline,bc,42,000001052,p2,seeded,loss
+REINFORCE + baseline,bc,43,000000170,p2,seeded,win
+REINFORCE + baseline,bc,44,000002247,p1,seeded,loss
+REINFORCE + baseline,bc,45,000005667,p2,seeded,loss
+REINFORCE + baseline,bc,46,000000163,p2,seeded,loss
+REINFORCE + baseline,bc,47,000001121,p2,seeded,loss
+REINFORCE + baseline,bc,48,000001603,p1,seeded,loss
+REINFORCE + baseline,bc,49,000000533,p1,seeded,loss
+REINFORCE + baseline,bc,50,000003720,p2,seeded,loss
+REINFORCE + baseline,bc,51,000005036,p2,seeded,win
+REINFORCE + baseline,bc,52,000006158,p2,seeded,win
+REINFORCE + baseline,bc,53,000003378,p1,seeded,loss
+REINFORCE + baseline,bc,54,000004064,p1,seeded,win
+REINFORCE + baseline,bc,55,000006150,p2,seeded,loss
+REINFORCE + baseline,bc,56,000004826,p2,seeded,loss
+REINFORCE + baseline,bc,57,000000830,p2,seeded,loss
+REINFORCE + baseline,bc,58,000000250,p1,seeded,loss
+REINFORCE + baseline,bc,59,000003860,p2,seeded,loss
+REINFORCE + baseline,bc,60,000002164,p1,seeded,win
+REINFORCE + baseline,bc,61,000005584,p1,seeded,win
+REINFORCE + baseline,bc,62,000005932,p2,seeded,loss
+REINFORCE + baseline,bc,63,000006043,p2,seeded,loss
+REINFORCE + baseline,bc,64,000000250,p2,seeded,loss
+REINFORCE + baseline,bc,65,000002200,p1,seeded,win
+REINFORCE + baseline,bc,66,000005905,p2,seeded,loss
+REINFORCE + baseline,bc,67,000003763,p1,seeded,win
+REINFORCE + baseline,bc,68,000006576,p1,seeded,loss
+REINFORCE + baseline,bc,69,000000679,p2,seeded,win
+REINFORCE + baseline,bc,70,000001989,p1,seeded,loss
+REINFORCE + baseline,bc,71,000006012,p1,seeded,loss
+REINFORCE + baseline,bc,72,000006012,p2,seeded,win
+REINFORCE + baseline,bc,73,000004145,p1,seeded,loss
+REINFORCE + baseline,bc,74,000002522,p2,seeded,loss
+REINFORCE + baseline,bc,75,000002231,p1,seeded,loss
+REINFORCE + baseline,bc,76,000000929,p2,seeded,loss
+REINFORCE + baseline,bc,77,000000740,p2,seeded,win
+REINFORCE + baseline,bc,78,000003089,p1,seeded,loss
+REINFORCE + baseline,bc,79,000001303,p2,seeded,loss
+REINFORCE + baseline,bc,80,000005474,p2,seeded,loss
+REINFORCE + baseline,bc,81,000000732,p1,seeded,win
+REINFORCE + baseline,bc,82,000002925,p2,seeded,win
+REINFORCE + baseline,bc,83,000003226,p1,seeded,win
+REINFORCE + baseline,bc,84,000002092,p2,seeded,loss
+REINFORCE + baseline,bc,85,000002843,p1,seeded,win
+REINFORCE + baseline,bc,86,000006054,p2,seeded,win
+REINFORCE + baseline,bc,87,000001583,p2,seeded,loss
+REINFORCE + baseline,bc,88,000000147,p1,seeded,loss
+REINFORCE + baseline,bc,89,000004720,p2,seeded,loss
+REINFORCE + baseline,bc,90,000002097,p1,seeded,win
+REINFORCE + baseline,bc,91,000003095,p1,seeded,loss
+REINFORCE + baseline,bc,92,000005939,p2,seeded,win
+REINFORCE + baseline,bc,93,000006050,p2,seeded,loss
+REINFORCE + baseline,bc,94,000000546,p1,seeded,loss
+REINFORCE + baseline,bc,95,000005943,p2,seeded,loss
+REINFORCE + baseline,bc,96,000004247,p2,seeded,loss
+REINFORCE + baseline,bc,97,000001663,p2,seeded,win
+REINFORCE + baseline,bc,98,000004415,p2,seeded,loss
+REINFORCE + baseline,bc,99,000006058,p2,seeded,loss
+REINFORCE + baseline,bc,100,000003539,p2,seeded,loss
+REINFORCE + baseline,bc,101,000004064,p2,seeded,loss
+REINFORCE + baseline,bc,102,000005847,p1,seeded,win
+REINFORCE + baseline,bc,103,000000800,p1,seeded,loss
+REINFORCE + baseline,bc,104,000002749,p2,seeded,win
+REINFORCE + baseline,bc,105,000003624,p2,seeded,win
+REINFORCE + baseline,bc,106,000000780,p2,seeded,loss
+REINFORCE + baseline,bc,107,000001270,p2,seeded,win
+REINFORCE + baseline,bc,108,000000078,p2,seeded,win
+REINFORCE + baseline,bc,109,000000810,p2,seeded,win
+REINFORCE + baseline,bc,110,000001392,p2,seeded,win
+REINFORCE + baseline,bc,111,000006376,p1,seeded,win
+REINFORCE + baseline,bc,112,000002424,p1,seeded,loss
+REINFORCE + baseline,bc,113,000003748,p1,seeded,loss
+REINFORCE + baseline,bc,114,000001968,p2,seeded,loss
+REINFORCE + baseline,bc,115,000001740,p2,seeded,loss
+REINFORCE + baseline,bc,116,000003116,p1,seeded,loss
+REINFORCE + baseline,bc,117,000001614,p2,seeded,loss
+REINFORCE + baseline,bc,118,000005139,p2,seeded,loss
+REINFORCE + baseline,bc,119,000005644,p2,seeded,win
+REINFORCE + baseline,bc,120,000004306,p2,seeded,loss
+REINFORCE + baseline,bc,121,000003564,p2,seeded,win
+REINFORCE + baseline,bc,122,000004814,p2,seeded,win
+REINFORCE + baseline,bc,123,000000195,p2,seeded,loss
+REINFORCE + baseline,bc,124,000005015,p2,seeded,win
+REINFORCE + baseline,bc,125,000005948,p2,seeded,loss
+REINFORCE + baseline,bc,126,000003927,p1,seeded,loss
+REINFORCE + baseline,bc,127,000000212,p1,seeded,win
+REINFORCE + baseline,bc,128,000002826,p2,seeded,loss
+REINFORCE + baseline,bc,129,000000808,p1,seeded,win
+REINFORCE + baseline,bc,130,000002995,p1,seeded,win
+REINFORCE + baseline,bc,131,000006181,p2,seeded,win
+REINFORCE + baseline,bc,132,000004666,p1,seeded,win
+REINFORCE + baseline,bc,133,000000408,p2,seeded,win
+REINFORCE + baseline,bc,134,000003763,p2,seeded,loss
+REINFORCE + baseline,bc,135,000006395,p2,seeded,win
+REINFORCE + baseline,bc,136,000006486,p1,seeded,loss
+REINFORCE + baseline,bc,137,000000028,p2,seeded,win
+REINFORCE + baseline,bc,138,000001975,p2,seeded,win
+REINFORCE + baseline,bc,139,000005847,p1,seeded,loss
+REINFORCE + baseline,bc,140,000001732,p2,seeded,loss
+REINFORCE + baseline,bc,141,000005139,p2,seeded,loss
+REINFORCE + baseline,bc,142,000000225,p1,seeded,loss
+REINFORCE + baseline,bc,143,000005666,p1,seeded,loss
+REINFORCE + baseline,bc,144,000004112,p2,seeded,loss
+REINFORCE + baseline,bc,145,000000411,p2,seeded,win
+REINFORCE + baseline,bc,146,000004924,p2,seeded,loss
+REINFORCE + baseline,bc,147,000000725,p2,seeded,win
+REINFORCE + baseline,bc,148,000001114,p2,seeded,loss
+REINFORCE + baseline,bc,149,000004056,p1,seeded,win
+REINFORCE + baseline,bc,150,000000408,p1,seeded,loss
+REINFORCE + baseline,bc,151,000003035,p1,seeded,win
+REINFORCE + baseline,bc,152,000002531,p1,seeded,win
+REINFORCE + baseline,bc,153,000002687,p2,seeded,win
+REINFORCE + baseline,bc,154,000003933,p2,seeded,win
+REINFORCE + baseline,bc,155,000001404,p1,seeded,loss
+REINFORCE + baseline,bc,156,000006312,p1,seeded,win
+REINFORCE + baseline,bc,157,000000481,p1,seeded,loss
+REINFORCE + baseline,bc,158,000005537,p2,seeded,win
+REINFORCE + baseline,bc,159,000005008,p2,seeded,loss
+REINFORCE + baseline,bc,160,000000762,p2,seeded,loss
+REINFORCE + baseline,bc,161,000006495,p1,seeded,loss
+REINFORCE + baseline,bc,162,000000516,p1,seeded,win
+REINFORCE + baseline,bc,163,000005929,p2,seeded,loss
+REINFORCE + baseline,bc,164,000000823,p1,seeded,loss
+REINFORCE + baseline,bc,165,000001193,p1,seeded,win
+REINFORCE + baseline,bc,166,000005718,p2,seeded,win
+REINFORCE + baseline,bc,167,000003539,p1,seeded,loss
+REINFORCE + baseline,bc,168,000005125,p1,seeded,win
+REINFORCE + baseline,bc,169,000005372,p1,seeded,loss
+REINFORCE + baseline,bc,170,000003957,p2,seeded,loss
+REINFORCE + baseline,bc,171,000003964,p1,seeded,win
+REINFORCE + baseline,bc,172,000004414,p1,seeded,loss
+REINFORCE + baseline,bc,173,000004375,p1,seeded,loss
+REINFORCE + baseline,bc,174,000004639,p2,seeded,loss
+REINFORCE + baseline,bc,175,000003240,p2,seeded,win
+REINFORCE + baseline,bc,176,000002918,p2,seeded,loss
+REINFORCE + baseline,bc,177,000002587,p1,seeded,loss
+REINFORCE + baseline,bc,178,000000857,p2,seeded,loss
+REINFORCE + baseline,bc,179,000006370,p2,seeded,win
+REINFORCE + baseline,bc,180,000003166,p2,seeded,loss
+REINFORCE + baseline,bc,181,000002682,p2,seeded,loss
+REINFORCE + baseline,bc,182,000003812,p1,seeded,loss
+REINFORCE + baseline,bc,183,000006251,p2,seeded,loss
+REINFORCE + baseline,bc,184,000004737,p1,seeded,loss
+REINFORCE + baseline,bc,185,000003690,p1,seeded,loss
+REINFORCE + baseline,bc,186,000000105,p2,seeded,loss
+REINFORCE + baseline,bc,187,000000994,p1,seeded,win
+REINFORCE + baseline,bc,188,000005642,p1,seeded,loss
+REINFORCE + baseline,bc,189,000005245,p1,seeded,loss
+REINFORCE + baseline,bc,190,000003896,p2,seeded,loss
+REINFORCE + baseline,bc,191,000001273,p2,seeded,win
+REINFORCE + baseline,bc,192,000004228,p2,seeded,loss
+REINFORCE + baseline,bc,193,000001836,p2,seeded,loss
+REINFORCE + baseline,bc,194,000005852,p2,seeded,loss
+REINFORCE + baseline,bc,195,000003452,p1,seeded,loss
+REINFORCE + baseline,bc,196,000003362,p2,seeded,loss
+REINFORCE + baseline,bc,197,000005816,p2,seeded,win
+REINFORCE + baseline,bc,198,000005275,p2,seeded,loss
+REINFORCE + baseline,bc,199,000005595,p2,seeded,win
+REINFORCE + baseline,bc,200,000000483,p2,seeded,loss
+REINFORCE + baseline,bc,201,000003887,p2,seeded,loss
+REINFORCE + baseline,bc,202,000002360,p1,seeded,win
+REINFORCE + baseline,bc,203,000004213,p2,seeded,loss
+REINFORCE + baseline,bc,204,000003180,p2,seeded,loss
+REINFORCE + baseline,bc,205,000000618,p2,seeded,loss
+REINFORCE + baseline,bc,206,000000593,p2,seeded,win
+REINFORCE + baseline,bc,207,000001300,p1,seeded,loss
+REINFORCE + baseline,bc,208,000005164,p2,seeded,loss
+REINFORCE + baseline,bc,209,000002739,p1,seeded,loss
+REINFORCE + baseline,bc,210,000003554,p2,seeded,win
+REINFORCE + baseline,bc,211,000001960,p1,seeded,win
+REINFORCE + baseline,bc,212,000000080,p2,seeded,win
+REINFORCE + baseline,bc,213,000002164,p2,seeded,loss
+REINFORCE + baseline,bc,214,000000011,p1,seeded,loss
+REINFORCE + baseline,bc,215,000004859,p2,seeded,loss
+REINFORCE + baseline,bc,216,000006357,p2,seeded,loss
+REINFORCE + baseline,bc,217,000003145,p2,seeded,loss
+REINFORCE + baseline,bc,218,000001192,p2,seeded,win
+REINFORCE + baseline,bc,219,000001818,p2,seeded,loss
+REINFORCE + baseline,bc,220,000003861,p2,seeded,win
+REINFORCE + baseline,bc,221,000004686,p1,seeded,loss
+REINFORCE + baseline,bc,222,000005347,p1,seeded,loss
+REINFORCE + baseline,bc,223,000004472,p2,seeded,win
+REINFORCE + baseline,bc,224,000004249,p2,seeded,loss
+REINFORCE + baseline,bc,225,000004766,p2,seeded,loss
+REINFORCE + baseline,bc,226,000005208,p2,seeded,win
+REINFORCE + baseline,bc,227,000005339,p1,seeded,win
+REINFORCE + baseline,bc,228,000002140,p2,seeded,loss
+REINFORCE + baseline,bc,229,000000603,p2,seeded,loss
+REINFORCE + baseline,bc,230,000001297,p1,seeded,win
+REINFORCE + baseline,bc,231,000002615,p2,seeded,loss
+REINFORCE + baseline,bc,232,000002045,p2,seeded,loss
+REINFORCE + baseline,bc,233,000001157,p1,seeded,loss
+REINFORCE + baseline,bc,234,000006026,p2,seeded,loss
+REINFORCE + baseline,bc,235,000002384,p1,seeded,win
+REINFORCE + baseline,bc,236,000000595,p2,seeded,loss
+REINFORCE + baseline,bc,237,000003769,p1,seeded,loss
+REINFORCE + baseline,bc,238,000002048,p1,seeded,loss
+REINFORCE + baseline,bc,239,000004330,p1,seeded,win
+REINFORCE + baseline,bc,240,000005156,p2,seeded,win
+REINFORCE + baseline,bc,241,000005939,p1,seeded,loss
+REINFORCE + baseline,bc,242,000003136,p1,seeded,loss
+REINFORCE + baseline,bc,243,000005316,p1,seeded,loss
+REINFORCE + baseline,bc,244,000006370,p1,seeded,loss
+REINFORCE + baseline,bc,245,000006475,p1,seeded,loss
+REINFORCE + baseline,bc,246,000002834,p1,seeded,win
+REINFORCE + baseline,bc,247,000004071,p2,seeded,win
+REINFORCE + baseline,bc,248,000000423,p2,seeded,loss
+REINFORCE + baseline,bc,249,000002792,p2,seeded,loss
+REINFORCE + baseline,bc,250,000005241,p1,seeded,loss
+REINFORCE + baseline,bc,251,000001121,p2,seeded,loss
+REINFORCE + baseline,bc,252,000004543,p2,seeded,loss
+REINFORCE + baseline,bc,253,000001198,p1,seeded,loss
+REINFORCE + baseline,bc,254,000003784,p1,seeded,loss
+REINFORCE + baseline,bc,255,000002215,p2,seeded,loss
+REINFORCE + baseline,bc,256,000005843,p2,seeded,win
+REINFORCE + baseline,bc,257,000003343,p2,seeded,win
+REINFORCE + baseline,bc,258,000000167,p1,seeded,win
+REINFORCE + baseline,bc,259,000002572,p2,seeded,loss
+REINFORCE + baseline,bc,260,000005924,p2,seeded,loss
+REINFORCE + baseline,bc,261,000006423,p1,seeded,win
+REINFORCE + baseline,bc,262,000003227,p2,seeded,win
+REINFORCE + baseline,bc,263,000004437,p1,seeded,win
+REINFORCE + baseline,bc,264,000001408,p1,seeded,loss
+REINFORCE + baseline,bc,265,000003236,p1,seeded,loss
+REINFORCE + baseline,bc,266,000005247,p1,seeded,loss
+REINFORCE + baseline,bc,267,000000989,p2,seeded,loss
+REINFORCE + baseline,bc,268,000002336,p2,seeded,loss
+REINFORCE + baseline,bc,269,000005724,p1,seeded,win
+REINFORCE + baseline,bc,270,000001078,p1,seeded,loss
+REINFORCE + baseline,bc,271,000006439,p2,seeded,loss
+REINFORCE + baseline,bc,272,000001261,p1,seeded,win
+REINFORCE + baseline,bc,273,000001672,p1,seeded,loss
+REINFORCE + baseline,bc,274,000000413,p2,seeded,loss
+REINFORCE + baseline,bc,275,000002869,p2,seeded,win
+REINFORCE + baseline,bc,276,000001935,p2,seeded,loss
+REINFORCE + baseline,bc,277,000001317,p2,seeded,win
+REINFORCE + baseline,bc,278,000000451,p2,seeded,loss
+REINFORCE + baseline,bc,279,000000999,p1,seeded,loss
+REINFORCE + baseline,bc,280,000005128,p2,seeded,loss
+REINFORCE + baseline,bc,281,000000209,p1,seeded,win
+REINFORCE + baseline,bc,282,000003597,p2,seeded,win
+REINFORCE + baseline,bc,283,000001661,p2,seeded,win
+REINFORCE + baseline,bc,284,000003213,p2,seeded,win
+REINFORCE + baseline,bc,285,000003143,p1,seeded,loss
+REINFORCE + baseline,bc,286,000003943,p1,seeded,loss
+REINFORCE + baseline,bc,287,000005708,p2,seeded,loss
+REINFORCE + baseline,bc,288,000002963,p2,seeded,win
+REINFORCE + baseline,bc,289,000002238,p2,seeded,loss
+REINFORCE + baseline,bc,290,000003502,p1,seeded,win
+REINFORCE + baseline,bc,291,000000631,p1,seeded,win
+REINFORCE + baseline,bc,292,000006552,p2,seeded,loss
+REINFORCE + baseline,bc,293,000001162,p2,seeded,loss
+REINFORCE + baseline,bc,294,000001400,p2,seeded,loss
+REINFORCE + baseline,bc,295,000002219,p1,seeded,loss
+REINFORCE + baseline,bc,296,000001015,p2,seeded,loss
+REINFORCE + baseline,bc,297,000002457,p1,seeded,loss
+REINFORCE + baseline,bc,298,000006526,p2,seeded,loss
+REINFORCE + baseline,bc,299,000004084,p2,seeded,win
+REINFORCE + baseline,bc,300,000000567,p2,seeded,loss
+REINFORCE + baseline,bc,301,000003123,p1,seeded,loss
+REINFORCE + baseline,bc,302,000003973,p2,seeded,loss
+REINFORCE + baseline,bc,303,000005433,p1,seeded,loss
+REINFORCE + baseline,bc,304,000003534,p2,seeded,win
+REINFORCE + baseline,bc,305,000004213,p2,seeded,win
+REINFORCE + baseline,bc,306,000004099,p1,seeded,win
+REINFORCE + baseline,bc,307,000006220,p2,seeded,win
+REINFORCE + baseline,bc,308,000001729,p2,seeded,loss
+REINFORCE + baseline,bc,309,000001278,p1,seeded,win
+REINFORCE + baseline,bc,310,000001616,p2,seeded,win
+REINFORCE + baseline,bc,311,000004574,p1,seeded,loss
+REINFORCE + baseline,bc,312,000000195,p2,seeded,loss
+REINFORCE + baseline,bc,313,000004153,p2,seeded,loss
+REINFORCE + baseline,bc,314,000006140,p2,seeded,loss
+REINFORCE + baseline,bc,315,000001890,p2,seeded,loss
+REINFORCE + baseline,bc,316,000000110,p2,seeded,win
+REINFORCE + baseline,bc,317,000002569,p2,seeded,loss
+REINFORCE + baseline,bc,318,000001408,p2,seeded,loss
+REINFORCE + baseline,bc,319,000005413,p1,seeded,loss
+REINFORCE + baseline,bc,320,000003886,p2,seeded,win
+REINFORCE + baseline,bc,321,000004990,p2,seeded,loss
+REINFORCE + baseline,bc,322,000001155,p1,seeded,loss
+REINFORCE + baseline,bc,323,000004199,p1,seeded,win
+REINFORCE + baseline,bc,324,000006416,p1,seeded,win
+REINFORCE + baseline,bc,325,000000180,p1,seeded,loss
+REINFORCE + baseline,bc,326,000002864,p1,seeded,loss
+REINFORCE + baseline,bc,327,000005127,p2,seeded,win
+REINFORCE + baseline,bc,328,000003610,p2,seeded,loss
+REINFORCE + baseline,bc,329,000002396,p1,seeded,loss
+REINFORCE + baseline,bc,330,000000262,p2,seeded,loss
+REINFORCE + baseline,bc,331,000001209,p1,seeded,win
+REINFORCE + baseline,bc,332,000005590,p1,seeded,win
+REINFORCE + baseline,bc,333,000003891,p2,seeded,win
+REINFORCE + baseline,bc,334,000001741,p1,seeded,loss
+REINFORCE + baseline,bc,335,000001522,p1,seeded,win
+REINFORCE + baseline,bc,336,000004996,p2,seeded,win
+REINFORCE + baseline,bc,337,000004306,p1,seeded,win
+REINFORCE + baseline,bc,338,000000593,p2,seeded,win
+REINFORCE + baseline,bc,339,000000297,p1,seeded,loss
+REINFORCE + baseline,bc,340,000000687,p2,seeded,win
+REINFORCE + baseline,bc,341,000005918,p2,seeded,win
+REINFORCE + baseline,bc,342,000003769,p2,seeded,loss
+REINFORCE + baseline,bc,343,000000277,p2,seeded,loss
+REINFORCE + baseline,bc,344,000002261,p2,seeded,win
+REINFORCE + baseline,bc,345,000003849,p2,seeded,loss
+REINFORCE + baseline,bc,346,000000776,p1,seeded,loss
+REINFORCE + baseline,bc,347,000002532,p1,seeded,loss
+REINFORCE + baseline,bc,348,000003263,p1,seeded,loss
+REINFORCE + baseline,bc,349,000003646,p1,seeded,win
+REINFORCE + baseline,bc,350,000004462,p2,seeded,win
+REINFORCE + baseline,bc,351,000001297,p2,seeded,win
+REINFORCE + baseline,bc,352,000003524,p1,seeded,loss
+REINFORCE + baseline,bc,353,000001900,p2,seeded,win
+REINFORCE + baseline,bc,354,000002843,p2,seeded,win
+REINFORCE + baseline,bc,355,000006546,p1,seeded,loss
+REINFORCE + baseline,bc,356,000000292,p1,seeded,loss
+REINFORCE + baseline,bc,357,000001698,p1,seeded,loss
+REINFORCE + baseline,bc,358,000003195,p2,seeded,loss
+REINFORCE + baseline,bc,359,000000135,p1,seeded,loss
+REINFORCE + baseline,bc,360,000005124,p2,seeded,loss
+REINFORCE + baseline,bc,361,000002936,p1,seeded,loss
+REINFORCE + baseline,bc,362,000003238,p1,seeded,loss
+REINFORCE + baseline,bc,363,000001018,p2,seeded,win
+REINFORCE + baseline,bc,364,000000814,p1,seeded,loss
+REINFORCE + baseline,bc,365,000001116,p2,seeded,loss
+REINFORCE + baseline,bc,366,000000384,p1,seeded,loss
+REINFORCE + baseline,bc,367,000003143,p1,seeded,win
+REINFORCE + baseline,bc,368,000006515,p1,seeded,win
+REINFORCE + baseline,bc,369,000003543,p2,seeded,win
+REINFORCE + baseline,bc,370,000004562,p2,seeded,win
+REINFORCE + baseline,bc,371,000005903,p1,seeded,win
+REINFORCE + baseline,bc,372,000001392,p2,seeded,win
+REINFORCE + baseline,bc,373,000001099,p2,seeded,win
+REINFORCE + baseline,bc,374,000003343,p1,seeded,loss
+REINFORCE + baseline,bc,375,000003693,p2,seeded,win
+REINFORCE + baseline,bc,376,000004825,p1,seeded,loss
+REINFORCE + baseline,bc,377,000004018,p1,seeded,win
+REINFORCE + baseline,bc,378,000002125,p2,seeded,loss
+REINFORCE + baseline,bc,379,000002547,p2,seeded,loss
+REINFORCE + baseline,bc,380,000000811,p1,seeded,loss
+REINFORCE + baseline,bc,381,000003766,p2,seeded,loss
+REINFORCE + baseline,bc,382,000000297,p1,seeded,win
+REINFORCE + baseline,bc,383,000003556,p1,seeded,loss
+REINFORCE + baseline,bc,384,000002062,p1,seeded,win
+REINFORCE + baseline,bc,385,000005774,p1,seeded,win
+REINFORCE + baseline,bc,386,000004450,p1,seeded,loss
+REINFORCE + baseline,bc,387,000004780,p1,seeded,loss
+REINFORCE + baseline,bc,388,000000073,p1,seeded,win
+REINFORCE + baseline,bc,389,000002152,p1,seeded,win
+REINFORCE + baseline,bc,390,000001931,p2,seeded,loss
+REINFORCE + baseline,bc,391,000002154,p1,seeded,win
+REINFORCE + baseline,bc,392,000005621,p1,seeded,loss
+REINFORCE + baseline,bc,393,000002526,p1,seeded,win
+REINFORCE + baseline,bc,394,000003557,p2,seeded,win
+REINFORCE + baseline,bc,395,000006037,p1,seeded,win
+REINFORCE + baseline,bc,396,000001847,p1,seeded,loss
+REINFORCE + baseline,bc,397,000005571,p1,seeded,loss
+REINFORCE + baseline,bc,398,000005524,p2,seeded,win
+REINFORCE + baseline,bc,399,000006082,p2,seeded,loss
+REINFORCE + baseline,bc,400,000003872,p1,seeded,loss
+REINFORCE + baseline,bc,401,000005684,p2,seeded,win
+REINFORCE + baseline,bc,402,000002978,p1,seeded,win
+REINFORCE + baseline,bc,403,000002191,p1,seeded,loss
+REINFORCE + baseline,bc,404,000005664,p1,seeded,win
+REINFORCE + baseline,bc,405,000004600,p2,seeded,loss
+REINFORCE + baseline,bc,406,000004137,p1,seeded,loss
+REINFORCE + baseline,bc,407,000002301,p1,seeded,loss
+REINFORCE + baseline,bc,408,000004626,p2,seeded,win
+REINFORCE + baseline,bc,409,000001612,p1,seeded,loss
+REINFORCE + baseline,bc,410,000004780,p1,seeded,loss
+REINFORCE + baseline,bc,411,000002755,p1,seeded,loss
+REINFORCE + baseline,bc,412,000004774,p2,seeded,win
+REINFORCE + baseline,bc,413,000003653,p1,seeded,win
+REINFORCE + baseline,bc,414,000006486,p1,seeded,loss
+REINFORCE + baseline,bc,415,000004679,p2,seeded,win
+REINFORCE + baseline,bc,416,000001840,p1,seeded,win
+REINFORCE + baseline,bc,417,000002106,p2,seeded,loss
+REINFORCE + baseline,bc,418,000000504,p1,seeded,win
+REINFORCE + baseline,bc,419,000003638,p2,seeded,loss
+REINFORCE + baseline,bc,420,000001629,p2,seeded,loss
+REINFORCE + baseline,bc,421,000001756,p1,seeded,win
+REINFORCE + baseline,bc,422,000003356,p2,seeded,loss
+REINFORCE + baseline,bc,423,000000266,p2,seeded,loss
+REINFORCE + baseline,bc,424,000004216,p2,seeded,loss
+REINFORCE + baseline,bc,425,000002862,p1,seeded,loss
+REINFORCE + baseline,bc,426,000000952,p2,seeded,win
+REINFORCE + baseline,bc,427,000006573,p2,seeded,loss
+REINFORCE + baseline,bc,428,000003653,p2,seeded,loss
+REINFORCE + baseline,bc,429,000001059,p2,seeded,win
+REINFORCE + baseline,bc,430,000001452,p2,seeded,loss
+REINFORCE + baseline,bc,431,000003635,p1,seeded,loss
+REINFORCE + baseline,bc,432,000003341,p2,seeded,loss
+REINFORCE + baseline,bc,433,000003563,p1,seeded,win
+REINFORCE + baseline,bc,434,000005103,p1,seeded,win
+REINFORCE + baseline,bc,435,000002233,p2,seeded,win
+REINFORCE + baseline,bc,436,000004082,p1,seeded,loss
+REINFORCE + baseline,bc,437,000001026,p1,seeded,win
+REINFORCE + baseline,bc,438,000005700,p2,seeded,loss
+REINFORCE + baseline,bc,439,000006048,p2,seeded,win
+REINFORCE + baseline,bc,440,000001605,p2,seeded,win
+REINFORCE + baseline,bc,441,000001279,p1,seeded,win
+REINFORCE + baseline,bc,442,000000670,p1,seeded,loss
+REINFORCE + baseline,bc,443,000002154,p1,seeded,win
+REINFORCE + baseline,bc,444,000002547,p2,seeded,win
+REINFORCE + baseline,bc,445,000002550,p2,seeded,loss
+REINFORCE + baseline,bc,446,000000890,p2,seeded,loss
+REINFORCE + baseline,bc,447,000006463,p2,seeded,win
+REINFORCE + baseline,bc,448,000003294,p1,seeded,loss
+REINFORCE + baseline,bc,449,000004666,p2,seeded,loss
+REINFORCE + baseline,bc,450,000000292,p1,seeded,loss
+REINFORCE + baseline,bc,451,000003238,p1,seeded,loss
+REINFORCE + baseline,bc,452,000001583,p2,seeded,loss
+REINFORCE + baseline,bc,453,000003046,p1,seeded,win
+REINFORCE + baseline,bc,454,000005241,p1,seeded,loss
+REINFORCE + baseline,bc,455,000003035,p1,seeded,loss
+REINFORCE + baseline,bc,456,000004620,p1,seeded,loss
+REINFORCE + baseline,bc,457,000003653,p1,seeded,win
+REINFORCE + baseline,bc,458,000003692,p2,seeded,win
+REINFORCE + baseline,bc,459,000004977,p2,seeded,loss
+REINFORCE + baseline,bc,460,000002710,p1,seeded,win
+REINFORCE + baseline,bc,461,000006508,p2,seeded,loss
+REINFORCE + baseline,bc,462,000002132,p2,seeded,win
+REINFORCE + baseline,bc,463,000002825,p2,seeded,win
+REINFORCE + baseline,bc,464,000001771,p2,seeded,loss
+REINFORCE + baseline,bc,465,000003323,p2,seeded,win
+REINFORCE + baseline,bc,466,000000154,p1,seeded,win
+REINFORCE + baseline,bc,467,000002457,p2,seeded,loss
+REINFORCE + baseline,bc,468,000000901,p2,seeded,loss
+REINFORCE + baseline,bc,469,000000023,p2,seeded,win
+REINFORCE + baseline,bc,470,000004865,p1,seeded,loss
+REINFORCE + baseline,bc,471,000003674,p1,seeded,loss
+REINFORCE + baseline,bc,472,000003653,p2,seeded,loss
+REINFORCE + baseline,bc,473,000004306,p2,seeded,loss
+REINFORCE + baseline,bc,474,000003422,p2,seeded,loss
+REINFORCE + baseline,bc,475,000005595,p1,seeded,loss
+REINFORCE + baseline,bc,476,000003639,p1,seeded,win
+REINFORCE + baseline,bc,477,000001688,p2,seeded,win
+REINFORCE + baseline,bc,478,000002804,p1,seeded,win
+REINFORCE + baseline,bc,479,000002777,p1,seeded,loss
+REINFORCE + baseline,bc,480,000003709,p2,seeded,loss
+REINFORCE + baseline,bc,481,000000818,p2,seeded,win
+REINFORCE + baseline,bc,482,000000297,p2,seeded,loss
+REINFORCE + baseline,bc,483,000002419,p1,seeded,loss
+REINFORCE + baseline,bc,484,000006090,p1,seeded,win
+REINFORCE + baseline,bc,485,000005802,p2,seeded,win
+REINFORCE + baseline,bc,486,000004693,p2,seeded,loss
+REINFORCE + baseline,bc,487,000001133,p2,seeded,loss
+REINFORCE + baseline,bc,488,000005867,p1,seeded,loss
+REINFORCE + baseline,bc,489,000006164,p2,seeded,win
+REINFORCE + baseline,bc,490,000000168,p1,seeded,loss
+REINFORCE + baseline,bc,491,000004628,p2,seeded,loss
+REINFORCE + baseline,bc,492,000006352,p2,seeded,loss
+REINFORCE + baseline,bc,493,000006150,p2,seeded,loss
+REINFORCE + baseline,bc,494,000001046,p2,seeded,loss
+REINFORCE + baseline,bc,495,000000231,p2,seeded,loss
+REINFORCE + baseline,bc,496,000002065,p2,seeded,loss
+REINFORCE + baseline,bc,497,000002360,p1,seeded,loss
+REINFORCE + baseline,bc,498,000006281,p2,seeded,loss
+REINFORCE + baseline,bc,499,000003860,p2,seeded,loss
+REINFORCE + baseline,bc,500,000002178,p2,seeded,win
+REINFORCE + baseline,sh,1,000006343,p2,seeded,win
+REINFORCE + baseline,sh,2,000004397,p1,seeded,loss
+REINFORCE + baseline,sh,3,000004081,p1,seeded,win
+REINFORCE + baseline,sh,4,000003028,p2,seeded,loss
+REINFORCE + baseline,sh,5,000002328,p2,seeded,loss
+REINFORCE + baseline,sh,6,000005887,p2,seeded,win
+REINFORCE + baseline,sh,7,000005918,p2,seeded,win
+REINFORCE + baseline,sh,8,000002942,p1,seeded,win
+REINFORCE + baseline,sh,9,000005579,p2,seeded,loss
+REINFORCE + baseline,sh,10,000003646,p2,seeded,loss
+REINFORCE + baseline,sh,11,000001616,p1,seeded,loss
+REINFORCE + baseline,sh,12,000001549,p1,seeded,loss
+REINFORCE + baseline,sh,13,000005256,p2,seeded,win
+REINFORCE + baseline,sh,14,000001822,p2,seeded,loss
+REINFORCE + baseline,sh,15,000005771,p2,seeded,loss
+REINFORCE + baseline,sh,16,000000617,p2,seeded,loss
+REINFORCE + baseline,sh,17,000003178,p2,seeded,win
+REINFORCE + baseline,sh,18,000005212,p1,seeded,win
+REINFORCE + baseline,sh,19,000001239,p1,seeded,loss
+REINFORCE + baseline,sh,20,000005206,p1,seeded,loss
+REINFORCE + baseline,sh,21,000003896,p2,seeded,loss
+REINFORCE + baseline,sh,22,000003598,p1,seeded,loss
+REINFORCE + baseline,sh,23,000000431,p2,seeded,win
+REINFORCE + baseline,sh,24,000004999,p1,seeded,win
+REINFORCE + baseline,sh,25,000000168,p1,seeded,win
+REINFORCE + baseline,sh,26,000004771,p1,seeded,loss
+REINFORCE + baseline,sh,27,000000015,p2,seeded,loss
+REINFORCE + baseline,sh,28,000002241,p2,seeded,win
+REINFORCE + baseline,sh,29,000005815,p1,seeded,win
+REINFORCE + baseline,sh,30,000001270,p1,seeded,loss
+REINFORCE + baseline,sh,31,000000776,p2,seeded,loss
+REINFORCE + baseline,sh,32,000005007,p1,seeded,loss
+REINFORCE + baseline,sh,33,000005014,p1,seeded,loss
+REINFORCE + baseline,sh,34,000000772,p1,seeded,win
+REINFORCE + baseline,sh,35,000001218,p1,seeded,win
+REINFORCE + baseline,sh,36,000005025,p1,seeded,loss
+REINFORCE + baseline,sh,37,000001962,p2,seeded,loss
+REINFORCE + baseline,sh,38,000003301,p1,seeded,loss
+REINFORCE + baseline,sh,39,000006320,p2,seeded,loss
+REINFORCE + baseline,sh,40,000000857,p2,seeded,win
+REINFORCE + baseline,sh,41,000002231,p2,seeded,win
+REINFORCE + baseline,sh,42,000001052,p2,seeded,loss
+REINFORCE + baseline,sh,43,000000170,p2,seeded,win
+REINFORCE + baseline,sh,44,000002247,p1,seeded,win
+REINFORCE + baseline,sh,45,000005667,p2,seeded,loss
+REINFORCE + baseline,sh,46,000000163,p2,seeded,win
+REINFORCE + baseline,sh,47,000001121,p2,seeded,loss
+REINFORCE + baseline,sh,48,000001603,p1,seeded,loss
+REINFORCE + baseline,sh,49,000000533,p1,seeded,loss
+REINFORCE + baseline,sh,50,000003720,p2,seeded,loss
+REINFORCE + baseline,sh,51,000005036,p2,seeded,win
+REINFORCE + baseline,sh,52,000006158,p2,seeded,win
+REINFORCE + baseline,sh,53,000003378,p1,seeded,loss
+REINFORCE + baseline,sh,54,000004064,p1,seeded,win
+REINFORCE + baseline,sh,55,000006150,p2,seeded,loss
+REINFORCE + baseline,sh,56,000004826,p2,seeded,loss
+REINFORCE + baseline,sh,57,000000830,p2,seeded,loss
+REINFORCE + baseline,sh,58,000000250,p1,seeded,loss
+REINFORCE + baseline,sh,59,000003860,p2,seeded,win
+REINFORCE + baseline,sh,60,000002164,p1,seeded,win
+REINFORCE + baseline,sh,61,000005584,p1,seeded,loss
+REINFORCE + baseline,sh,62,000005932,p2,seeded,loss
+REINFORCE + baseline,sh,63,000006043,p2,seeded,win
+REINFORCE + baseline,sh,64,000000250,p2,seeded,loss
+REINFORCE + baseline,sh,65,000002200,p1,seeded,win
+REINFORCE + baseline,sh,66,000005905,p2,seeded,loss
+REINFORCE + baseline,sh,67,000003763,p1,seeded,win
+REINFORCE + baseline,sh,68,000006576,p1,seeded,win
+REINFORCE + baseline,sh,69,000000679,p2,seeded,win
+REINFORCE + baseline,sh,70,000001989,p1,seeded,loss
+REINFORCE + baseline,sh,71,000006012,p1,seeded,loss
+REINFORCE + baseline,sh,72,000006012,p2,seeded,win
+REINFORCE + baseline,sh,73,000004145,p1,seeded,win
+REINFORCE + baseline,sh,74,000002522,p2,seeded,loss
+REINFORCE + baseline,sh,75,000002231,p1,seeded,loss
+REINFORCE + baseline,sh,76,000000929,p2,seeded,win
+REINFORCE + baseline,sh,77,000000740,p2,seeded,win
+REINFORCE + baseline,sh,78,000003089,p1,seeded,loss
+REINFORCE + baseline,sh,79,000001303,p2,seeded,loss
+REINFORCE + baseline,sh,80,000005474,p2,seeded,win
+REINFORCE + baseline,sh,81,000000732,p1,seeded,loss
+REINFORCE + baseline,sh,82,000002925,p2,seeded,win
+REINFORCE + baseline,sh,83,000003226,p1,seeded,win
+REINFORCE + baseline,sh,84,000002092,p2,seeded,loss
+REINFORCE + baseline,sh,85,000002843,p1,seeded,loss
+REINFORCE + baseline,sh,86,000006054,p2,seeded,win
+REINFORCE + baseline,sh,87,000001583,p2,seeded,loss
+REINFORCE + baseline,sh,88,000000147,p1,seeded,loss
+REINFORCE + baseline,sh,89,000004720,p2,seeded,win
+REINFORCE + baseline,sh,90,000002097,p1,seeded,win
+REINFORCE + baseline,sh,91,000003095,p1,seeded,loss
+REINFORCE + baseline,sh,92,000005939,p2,seeded,win
+REINFORCE + baseline,sh,93,000006050,p2,seeded,loss
+REINFORCE + baseline,sh,94,000000546,p1,seeded,loss
+REINFORCE + baseline,sh,95,000005943,p2,seeded,loss
+REINFORCE + baseline,sh,96,000004247,p2,seeded,win
+REINFORCE + baseline,sh,97,000001663,p2,seeded,win
+REINFORCE + baseline,sh,98,000004415,p2,seeded,loss
+REINFORCE + baseline,sh,99,000006058,p2,seeded,loss
+REINFORCE + baseline,sh,100,000003539,p2,seeded,loss
+REINFORCE + baseline,sh,101,000004064,p2,seeded,loss
+REINFORCE + baseline,sh,102,000005847,p1,seeded,loss
+REINFORCE + baseline,sh,103,000000800,p1,seeded,loss
+REINFORCE + baseline,sh,104,000002749,p2,seeded,win
+REINFORCE + baseline,sh,105,000003624,p2,seeded,win
+REINFORCE + baseline,sh,106,000000780,p2,seeded,loss
+REINFORCE + baseline,sh,107,000001270,p2,seeded,win
+REINFORCE + baseline,sh,108,000000078,p2,seeded,win
+REINFORCE + baseline,sh,109,000000810,p2,seeded,win
+REINFORCE + baseline,sh,110,000001392,p2,seeded,win
+REINFORCE + baseline,sh,111,000006376,p1,seeded,win
+REINFORCE + baseline,sh,112,000002424,p1,seeded,loss
+REINFORCE + baseline,sh,113,000003748,p1,seeded,loss
+REINFORCE + baseline,sh,114,000001968,p2,seeded,loss
+REINFORCE + baseline,sh,115,000001740,p2,seeded,loss
+REINFORCE + baseline,sh,116,000003116,p1,seeded,loss
+REINFORCE + baseline,sh,117,000001614,p2,seeded,loss
+REINFORCE + baseline,sh,118,000005139,p2,seeded,loss
+REINFORCE + baseline,sh,119,000005644,p2,seeded,loss
+REINFORCE + baseline,sh,120,000004306,p2,seeded,loss
+REINFORCE + baseline,sh,121,000003564,p2,seeded,win
+REINFORCE + baseline,sh,122,000004814,p2,seeded,loss
+REINFORCE + baseline,sh,123,000000195,p2,seeded,loss
+REINFORCE + baseline,sh,124,000005015,p2,seeded,loss
+REINFORCE + baseline,sh,125,000005948,p2,seeded,loss
+REINFORCE + baseline,sh,126,000003927,p1,seeded,loss
+REINFORCE + baseline,sh,127,000000212,p1,seeded,win
+REINFORCE + baseline,sh,128,000002826,p2,seeded,loss
+REINFORCE + baseline,sh,129,000000808,p1,seeded,win
+REINFORCE + baseline,sh,130,000002995,p1,seeded,win
+REINFORCE + baseline,sh,131,000006181,p2,seeded,win
+REINFORCE + baseline,sh,132,000004666,p1,seeded,win
+REINFORCE + baseline,sh,133,000000408,p2,seeded,win
+REINFORCE + baseline,sh,134,000003763,p2,seeded,win
+REINFORCE + baseline,sh,135,000006395,p2,seeded,loss
+REINFORCE + baseline,sh,136,000006486,p1,seeded,loss
+REINFORCE + baseline,sh,137,000000028,p2,seeded,win
+REINFORCE + baseline,sh,138,000001975,p2,seeded,win
+REINFORCE + baseline,sh,139,000005847,p1,seeded,loss
+REINFORCE + baseline,sh,140,000001732,p2,seeded,loss
+REINFORCE + baseline,sh,141,000005139,p2,seeded,loss
+REINFORCE + baseline,sh,142,000000225,p1,seeded,win
+REINFORCE + baseline,sh,143,000005666,p1,seeded,loss
+REINFORCE + baseline,sh,144,000004112,p2,seeded,loss
+REINFORCE + baseline,sh,145,000000411,p2,seeded,win
+REINFORCE + baseline,sh,146,000004924,p2,seeded,win
+REINFORCE + baseline,sh,147,000000725,p2,seeded,win
+REINFORCE + baseline,sh,148,000001114,p2,seeded,win
+REINFORCE + baseline,sh,149,000004056,p1,seeded,win
+REINFORCE + baseline,sh,150,000000408,p1,seeded,loss
+REINFORCE + baseline,sh,151,000003035,p1,seeded,loss
+REINFORCE + baseline,sh,152,000002531,p1,seeded,loss
+REINFORCE + baseline,sh,153,000002687,p2,seeded,win
+REINFORCE + baseline,sh,154,000003933,p2,seeded,loss
+REINFORCE + baseline,sh,155,000001404,p1,seeded,loss
+REINFORCE + baseline,sh,156,000006312,p1,seeded,win
+REINFORCE + baseline,sh,157,000000481,p1,seeded,loss
+REINFORCE + baseline,sh,158,000005537,p2,seeded,win
+REINFORCE + baseline,sh,159,000005008,p2,seeded,loss
+REINFORCE + baseline,sh,160,000000762,p2,seeded,loss
+REINFORCE + baseline,sh,161,000006495,p1,seeded,win
+REINFORCE + baseline,sh,162,000000516,p1,seeded,loss
+REINFORCE + baseline,sh,163,000005929,p2,seeded,loss
+REINFORCE + baseline,sh,164,000000823,p1,seeded,loss
+REINFORCE + baseline,sh,165,000001193,p1,seeded,loss
+REINFORCE + baseline,sh,166,000005718,p2,seeded,win
+REINFORCE + baseline,sh,167,000003539,p1,seeded,loss
+REINFORCE + baseline,sh,168,000005125,p1,seeded,win
+REINFORCE + baseline,sh,169,000005372,p1,seeded,loss
+REINFORCE + baseline,sh,170,000003957,p2,seeded,loss
+REINFORCE + baseline,sh,171,000003964,p1,seeded,win
+REINFORCE + baseline,sh,172,000004414,p1,seeded,loss
+REINFORCE + baseline,sh,173,000004375,p1,seeded,win
+REINFORCE + baseline,sh,174,000004639,p2,seeded,loss
+REINFORCE + baseline,sh,175,000003240,p2,seeded,win
+REINFORCE + baseline,sh,176,000002918,p2,seeded,loss
+REINFORCE + baseline,sh,177,000002587,p1,seeded,win
+REINFORCE + baseline,sh,178,000000857,p2,seeded,win
+REINFORCE + baseline,sh,179,000006370,p2,seeded,win
+REINFORCE + baseline,sh,180,000003166,p2,seeded,loss
+REINFORCE + baseline,sh,181,000002682,p2,seeded,loss
+REINFORCE + baseline,sh,182,000003812,p1,seeded,loss
+REINFORCE + baseline,sh,183,000006251,p2,seeded,loss
+REINFORCE + baseline,sh,184,000004737,p1,seeded,loss
+REINFORCE + baseline,sh,185,000003690,p1,seeded,win
+REINFORCE + baseline,sh,186,000000105,p2,seeded,win
+REINFORCE + baseline,sh,187,000000994,p1,seeded,loss
+REINFORCE + baseline,sh,188,000005642,p1,seeded,loss
+REINFORCE + baseline,sh,189,000005245,p1,seeded,loss
+REINFORCE + baseline,sh,190,000003896,p2,seeded,loss
+REINFORCE + baseline,sh,191,000001273,p2,seeded,loss
+REINFORCE + baseline,sh,192,000004228,p2,seeded,loss
+REINFORCE + baseline,sh,193,000001836,p2,seeded,loss
+REINFORCE + baseline,sh,194,000005852,p2,seeded,win
+REINFORCE + baseline,sh,195,000003452,p1,seeded,loss
+REINFORCE + baseline,sh,196,000003362,p2,seeded,loss
+REINFORCE + baseline,sh,197,000005816,p2,seeded,loss
+REINFORCE + baseline,sh,198,000005275,p2,seeded,loss
+REINFORCE + baseline,sh,199,000005595,p2,seeded,win
+REINFORCE + baseline,sh,200,000000483,p2,seeded,loss
+REINFORCE + baseline,sh,201,000003887,p2,seeded,win
+REINFORCE + baseline,sh,202,000002360,p1,seeded,loss
+REINFORCE + baseline,sh,203,000004213,p2,seeded,loss
+REINFORCE + baseline,sh,204,000003180,p2,seeded,loss
+REINFORCE + baseline,sh,205,000000618,p2,seeded,loss
+REINFORCE + baseline,sh,206,000000593,p2,seeded,win
+REINFORCE + baseline,sh,207,000001300,p1,seeded,win
+REINFORCE + baseline,sh,208,000005164,p2,seeded,loss
+REINFORCE + baseline,sh,209,000002739,p1,seeded,loss
+REINFORCE + baseline,sh,210,000003554,p2,seeded,win
+REINFORCE + baseline,sh,211,000001960,p1,seeded,loss
+REINFORCE + baseline,sh,212,000000080,p2,seeded,win
+REINFORCE + baseline,sh,213,000002164,p2,seeded,loss
+REINFORCE + baseline,sh,214,000000011,p1,seeded,loss
+REINFORCE + baseline,sh,215,000004859,p2,seeded,win
+REINFORCE + baseline,sh,216,000006357,p2,seeded,win
+REINFORCE + baseline,sh,217,000003145,p2,seeded,loss
+REINFORCE + baseline,sh,218,000001192,p2,seeded,win
+REINFORCE + baseline,sh,219,000001818,p2,seeded,loss
+REINFORCE + baseline,sh,220,000003861,p2,seeded,win
+REINFORCE + baseline,sh,221,000004686,p1,seeded,win
+REINFORCE + baseline,sh,222,000005347,p1,seeded,loss
+REINFORCE + baseline,sh,223,000004472,p2,seeded,win
+REINFORCE + baseline,sh,224,000004249,p2,seeded,win
+REINFORCE + baseline,sh,225,000004766,p2,seeded,loss
+REINFORCE + baseline,sh,226,000005208,p2,seeded,win
+REINFORCE + baseline,sh,227,000005339,p1,seeded,win
+REINFORCE + baseline,sh,228,000002140,p2,seeded,win
+REINFORCE + baseline,sh,229,000000603,p2,seeded,loss
+REINFORCE + baseline,sh,230,000001297,p1,seeded,win
+REINFORCE + baseline,sh,231,000002615,p2,seeded,loss
+REINFORCE + baseline,sh,232,000002045,p2,seeded,loss
+REINFORCE + baseline,sh,233,000001157,p1,seeded,loss
+REINFORCE + baseline,sh,234,000006026,p2,seeded,loss
+REINFORCE + baseline,sh,235,000002384,p1,seeded,win
+REINFORCE + baseline,sh,236,000000595,p2,seeded,loss
+REINFORCE + baseline,sh,237,000003769,p1,seeded,win
+REINFORCE + baseline,sh,238,000002048,p1,seeded,loss
+REINFORCE + baseline,sh,239,000004330,p1,seeded,win
+REINFORCE + baseline,sh,240,000005156,p2,seeded,win
+REINFORCE + baseline,sh,241,000005939,p1,seeded,loss
+REINFORCE + baseline,sh,242,000003136,p1,seeded,loss
+REINFORCE + baseline,sh,243,000005316,p1,seeded,loss
+REINFORCE + baseline,sh,244,000006370,p1,seeded,loss
+REINFORCE + baseline,sh,245,000006475,p1,seeded,loss
+REINFORCE + baseline,sh,246,000002834,p1,seeded,win
+REINFORCE + baseline,sh,247,000004071,p2,seeded,win
+REINFORCE + baseline,sh,248,000000423,p2,seeded,win
+REINFORCE + baseline,sh,249,000002792,p2,seeded,loss
+REINFORCE + baseline,sh,250,000005241,p1,seeded,loss
+REINFORCE + baseline,sh,251,000001121,p2,seeded,loss
+REINFORCE + baseline,sh,252,000004543,p2,seeded,loss
+REINFORCE + baseline,sh,253,000001198,p1,seeded,loss
+REINFORCE + baseline,sh,254,000003784,p1,seeded,loss
+REINFORCE + baseline,sh,255,000002215,p2,seeded,loss
+REINFORCE + baseline,sh,256,000005843,p2,seeded,win
+REINFORCE + baseline,sh,257,000003343,p2,seeded,win
+REINFORCE + baseline,sh,258,000000167,p1,seeded,win
+REINFORCE + baseline,sh,259,000002572,p2,seeded,loss
+REINFORCE + baseline,sh,260,000005924,p2,seeded,loss
+REINFORCE + baseline,sh,261,000006423,p1,seeded,win
+REINFORCE + baseline,sh,262,000003227,p2,seeded,win
+REINFORCE + baseline,sh,263,000004437,p1,seeded,win
+REINFORCE + baseline,sh,264,000001408,p1,seeded,loss
+REINFORCE + baseline,sh,265,000003236,p1,seeded,loss
+REINFORCE + baseline,sh,266,000005247,p1,seeded,loss
+REINFORCE + baseline,sh,267,000000989,p2,seeded,loss
+REINFORCE + baseline,sh,268,000002336,p2,seeded,loss
+REINFORCE + baseline,sh,269,000005724,p1,seeded,win
+REINFORCE + baseline,sh,270,000001078,p1,seeded,loss
+REINFORCE + baseline,sh,271,000006439,p2,seeded,loss
+REINFORCE + baseline,sh,272,000001261,p1,seeded,win
+REINFORCE + baseline,sh,273,000001672,p1,seeded,loss
+REINFORCE + baseline,sh,274,000000413,p2,seeded,loss
+REINFORCE + baseline,sh,275,000002869,p2,seeded,win
+REINFORCE + baseline,sh,276,000001935,p2,seeded,loss
+REINFORCE + baseline,sh,277,000001317,p2,seeded,win
+REINFORCE + baseline,sh,278,000000451,p2,seeded,win
+REINFORCE + baseline,sh,279,000000999,p1,seeded,loss
+REINFORCE + baseline,sh,280,000005128,p2,seeded,loss
+REINFORCE + baseline,sh,281,000000209,p1,seeded,win
+REINFORCE + baseline,sh,282,000003597,p2,seeded,win
+REINFORCE + baseline,sh,283,000001661,p2,seeded,win
+REINFORCE + baseline,sh,284,000003213,p2,seeded,win
+REINFORCE + baseline,sh,285,000003143,p1,seeded,loss
+REINFORCE + baseline,sh,286,000003943,p1,seeded,loss
+REINFORCE + baseline,sh,287,000005708,p2,seeded,loss
+REINFORCE + baseline,sh,288,000002963,p2,seeded,win
+REINFORCE + baseline,sh,289,000002238,p2,seeded,loss
+REINFORCE + baseline,sh,290,000003502,p1,seeded,loss
+REINFORCE + baseline,sh,291,000000631,p1,seeded,win
+REINFORCE + baseline,sh,292,000006552,p2,seeded,loss
+REINFORCE + baseline,sh,293,000001162,p2,seeded,loss
+REINFORCE + baseline,sh,294,000001400,p2,seeded,loss
+REINFORCE + baseline,sh,295,000002219,p1,seeded,loss
+REINFORCE + baseline,sh,296,000001015,p2,seeded,loss
+REINFORCE + baseline,sh,297,000002457,p1,seeded,loss
+REINFORCE + baseline,sh,298,000006526,p2,seeded,loss
+REINFORCE + baseline,sh,299,000004084,p2,seeded,loss
+REINFORCE + baseline,sh,300,000000567,p2,seeded,win
+REINFORCE + baseline,sh,301,000003123,p1,seeded,loss
+REINFORCE + baseline,sh,302,000003973,p2,seeded,loss
+REINFORCE + baseline,sh,303,000005433,p1,seeded,loss
+REINFORCE + baseline,sh,304,000003534,p2,seeded,win
+REINFORCE + baseline,sh,305,000004213,p2,seeded,loss
+REINFORCE + baseline,sh,306,000004099,p1,seeded,win
+REINFORCE + baseline,sh,307,000006220,p2,seeded,win
+REINFORCE + baseline,sh,308,000001729,p2,seeded,loss
+REINFORCE + baseline,sh,309,000001278,p1,seeded,loss
+REINFORCE + baseline,sh,310,000001616,p2,seeded,win
+REINFORCE + baseline,sh,311,000004574,p1,seeded,loss
+REINFORCE + baseline,sh,312,000000195,p2,seeded,loss
+REINFORCE + baseline,sh,313,000004153,p2,seeded,loss
+REINFORCE + baseline,sh,314,000006140,p2,seeded,win
+REINFORCE + baseline,sh,315,000001890,p2,seeded,loss
+REINFORCE + baseline,sh,316,000000110,p2,seeded,win
+REINFORCE + baseline,sh,317,000002569,p2,seeded,loss
+REINFORCE + baseline,sh,318,000001408,p2,seeded,loss
+REINFORCE + baseline,sh,319,000005413,p1,seeded,loss
+REINFORCE + baseline,sh,320,000003886,p2,seeded,loss
+REINFORCE + baseline,sh,321,000004990,p2,seeded,loss
+REINFORCE + baseline,sh,322,000001155,p1,seeded,win
+REINFORCE + baseline,sh,323,000004199,p1,seeded,loss
+REINFORCE + baseline,sh,324,000006416,p1,seeded,win
+REINFORCE + baseline,sh,325,000000180,p1,seeded,loss
+REINFORCE + baseline,sh,326,000002864,p1,seeded,loss
+REINFORCE + baseline,sh,327,000005127,p2,seeded,win
+REINFORCE + baseline,sh,328,000003610,p2,seeded,win
+REINFORCE + baseline,sh,329,000002396,p1,seeded,loss
+REINFORCE + baseline,sh,330,000000262,p2,seeded,win
+REINFORCE + baseline,sh,331,000001209,p1,seeded,win
+REINFORCE + baseline,sh,332,000005590,p1,seeded,win
+REINFORCE + baseline,sh,333,000003891,p2,seeded,win
+REINFORCE + baseline,sh,334,000001741,p1,seeded,loss
+REINFORCE + baseline,sh,335,000001522,p1,seeded,win
+REINFORCE + baseline,sh,336,000004996,p2,seeded,win
+REINFORCE + baseline,sh,337,000004306,p1,seeded,win
+REINFORCE + baseline,sh,338,000000593,p2,seeded,win
+REINFORCE + baseline,sh,339,000000297,p1,seeded,win
+REINFORCE + baseline,sh,340,000000687,p2,seeded,loss
+REINFORCE + baseline,sh,341,000005918,p2,seeded,win
+REINFORCE + baseline,sh,342,000003769,p2,seeded,loss
+REINFORCE + baseline,sh,343,000000277,p2,seeded,loss
+REINFORCE + baseline,sh,344,000002261,p2,seeded,loss
+REINFORCE + baseline,sh,345,000003849,p2,seeded,loss
+REINFORCE + baseline,sh,346,000000776,p1,seeded,loss
+REINFORCE + baseline,sh,347,000002532,p1,seeded,win
+REINFORCE + baseline,sh,348,000003263,p1,seeded,loss
+REINFORCE + baseline,sh,349,000003646,p1,seeded,win
+REINFORCE + baseline,sh,350,000004462,p2,seeded,win
+REINFORCE + baseline,sh,351,000001297,p2,seeded,loss
+REINFORCE + baseline,sh,352,000003524,p1,seeded,loss
+REINFORCE + baseline,sh,353,000001900,p2,seeded,win
+REINFORCE + baseline,sh,354,000002843,p2,seeded,loss
+REINFORCE + baseline,sh,355,000006546,p1,seeded,loss
+REINFORCE + baseline,sh,356,000000292,p1,seeded,loss
+REINFORCE + baseline,sh,357,000001698,p1,seeded,loss
+REINFORCE + baseline,sh,358,000003195,p2,seeded,loss
+REINFORCE + baseline,sh,359,000000135,p1,seeded,loss
+REINFORCE + baseline,sh,360,000005124,p2,seeded,win
+REINFORCE + baseline,sh,361,000002936,p1,seeded,win
+REINFORCE + baseline,sh,362,000003238,p1,seeded,loss
+REINFORCE + baseline,sh,363,000001018,p2,seeded,win
+REINFORCE + baseline,sh,364,000000814,p1,seeded,win
+REINFORCE + baseline,sh,365,000001116,p2,seeded,loss
+REINFORCE + baseline,sh,366,000000384,p1,seeded,loss
+REINFORCE + baseline,sh,367,000003143,p1,seeded,loss
+REINFORCE + baseline,sh,368,000006515,p1,seeded,win
+REINFORCE + baseline,sh,369,000003543,p2,seeded,win
+REINFORCE + baseline,sh,370,000004562,p2,seeded,win
+REINFORCE + baseline,sh,371,000005903,p1,seeded,win
+REINFORCE + baseline,sh,372,000001392,p2,seeded,win
+REINFORCE + baseline,sh,373,000001099,p2,seeded,loss
+REINFORCE + baseline,sh,374,000003343,p1,seeded,loss
+REINFORCE + baseline,sh,375,000003693,p2,seeded,win
+REINFORCE + baseline,sh,376,000004825,p1,seeded,loss
+REINFORCE + baseline,sh,377,000004018,p1,seeded,win
+REINFORCE + baseline,sh,378,000002125,p2,seeded,loss
+REINFORCE + baseline,sh,379,000002547,p2,seeded,win
+REINFORCE + baseline,sh,380,000000811,p1,seeded,loss
+REINFORCE + baseline,sh,381,000003766,p2,seeded,loss
+REINFORCE + baseline,sh,382,000000297,p1,seeded,win
+REINFORCE + baseline,sh,383,000003556,p1,seeded,loss
+REINFORCE + baseline,sh,384,000002062,p1,seeded,win
+REINFORCE + baseline,sh,385,000005774,p1,seeded,loss
+REINFORCE + baseline,sh,386,000004450,p1,seeded,loss
+REINFORCE + baseline,sh,387,000004780,p1,seeded,loss
+REINFORCE + baseline,sh,388,000000073,p1,seeded,loss
+REINFORCE + baseline,sh,389,000002152,p1,seeded,win
+REINFORCE + baseline,sh,390,000001931,p2,seeded,loss
+REINFORCE + baseline,sh,391,000002154,p1,seeded,win
+REINFORCE + baseline,sh,392,000005621,p1,seeded,loss
+REINFORCE + baseline,sh,393,000002526,p1,seeded,win
+REINFORCE + baseline,sh,394,000003557,p2,seeded,win
+REINFORCE + baseline,sh,395,000006037,p1,seeded,win
+REINFORCE + baseline,sh,396,000001847,p1,seeded,loss
+REINFORCE + baseline,sh,397,000005571,p1,seeded,loss
+REINFORCE + baseline,sh,398,000005524,p2,seeded,win
+REINFORCE + baseline,sh,399,000006082,p2,seeded,win
+REINFORCE + baseline,sh,400,000003872,p1,seeded,loss
+REINFORCE + baseline,sh,401,000005684,p2,seeded,win
+REINFORCE + baseline,sh,402,000002978,p1,seeded,win
+REINFORCE + baseline,sh,403,000002191,p1,seeded,loss
+REINFORCE + baseline,sh,404,000005664,p1,seeded,win
+REINFORCE + baseline,sh,405,000004600,p2,seeded,loss
+REINFORCE + baseline,sh,406,000004137,p1,seeded,loss
+REINFORCE + baseline,sh,407,000002301,p1,seeded,loss
+REINFORCE + baseline,sh,408,000004626,p2,seeded,win
+REINFORCE + baseline,sh,409,000001612,p1,seeded,loss
+REINFORCE + baseline,sh,410,000004780,p1,seeded,loss
+REINFORCE + baseline,sh,411,000002755,p1,seeded,loss
+REINFORCE + baseline,sh,412,000004774,p2,seeded,loss
+REINFORCE + baseline,sh,413,000003653,p1,seeded,win
+REINFORCE + baseline,sh,414,000006486,p1,seeded,loss
+REINFORCE + baseline,sh,415,000004679,p2,seeded,win
+REINFORCE + baseline,sh,416,000001840,p1,seeded,loss
+REINFORCE + baseline,sh,417,000002106,p2,seeded,loss
+REINFORCE + baseline,sh,418,000000504,p1,seeded,win
+REINFORCE + baseline,sh,419,000003638,p2,seeded,loss
+REINFORCE + baseline,sh,420,000001629,p2,seeded,loss
+REINFORCE + baseline,sh,421,000001756,p1,seeded,win
+REINFORCE + baseline,sh,422,000003356,p2,seeded,win
+REINFORCE + baseline,sh,423,000000266,p2,seeded,loss
+REINFORCE + baseline,sh,424,000004216,p2,seeded,win
+REINFORCE + baseline,sh,425,000002862,p1,seeded,loss
+REINFORCE + baseline,sh,426,000000952,p2,seeded,win
+REINFORCE + baseline,sh,427,000006573,p2,seeded,loss
+REINFORCE + baseline,sh,428,000003653,p2,seeded,loss
+REINFORCE + baseline,sh,429,000001059,p2,seeded,win
+REINFORCE + baseline,sh,430,000001452,p2,seeded,loss
+REINFORCE + baseline,sh,431,000003635,p1,seeded,loss
+REINFORCE + baseline,sh,432,000003341,p2,seeded,win
+REINFORCE + baseline,sh,433,000003563,p1,seeded,win
+REINFORCE + baseline,sh,434,000005103,p1,seeded,win
+REINFORCE + baseline,sh,435,000002233,p2,seeded,win
+REINFORCE + baseline,sh,436,000004082,p1,seeded,loss
+REINFORCE + baseline,sh,437,000001026,p1,seeded,win
+REINFORCE + baseline,sh,438,000005700,p2,seeded,loss
+REINFORCE + baseline,sh,439,000006048,p2,seeded,win
+REINFORCE + baseline,sh,440,000001605,p2,seeded,win
+REINFORCE + baseline,sh,441,000001279,p1,seeded,loss
+REINFORCE + baseline,sh,442,000000670,p1,seeded,loss
+REINFORCE + baseline,sh,443,000002154,p1,seeded,win
+REINFORCE + baseline,sh,444,000002547,p2,seeded,win
+REINFORCE + baseline,sh,445,000002550,p2,seeded,loss
+REINFORCE + baseline,sh,446,000000890,p2,seeded,loss
+REINFORCE + baseline,sh,447,000006463,p2,seeded,win
+REINFORCE + baseline,sh,448,000003294,p1,seeded,loss
+REINFORCE + baseline,sh,449,000004666,p2,seeded,loss
+REINFORCE + baseline,sh,450,000000292,p1,seeded,loss
+REINFORCE + baseline,sh,451,000003238,p1,seeded,loss
+REINFORCE + baseline,sh,452,000001583,p2,seeded,loss
+REINFORCE + baseline,sh,453,000003046,p1,seeded,win
+REINFORCE + baseline,sh,454,000005241,p1,seeded,loss
+REINFORCE + baseline,sh,455,000003035,p1,seeded,loss
+REINFORCE + baseline,sh,456,000004620,p1,seeded,loss
+REINFORCE + baseline,sh,457,000003653,p1,seeded,win
+REINFORCE + baseline,sh,458,000003692,p2,seeded,win
+REINFORCE + baseline,sh,459,000004977,p2,seeded,loss
+REINFORCE + baseline,sh,460,000002710,p1,seeded,win
+REINFORCE + baseline,sh,461,000006508,p2,seeded,loss
+REINFORCE + baseline,sh,462,000002132,p2,seeded,win
+REINFORCE + baseline,sh,463,000002825,p2,seeded,win
+REINFORCE + baseline,sh,464,000001771,p2,seeded,loss
+REINFORCE + baseline,sh,465,000003323,p2,seeded,win
+REINFORCE + baseline,sh,466,000000154,p1,seeded,win
+REINFORCE + baseline,sh,467,000002457,p2,seeded,win
+REINFORCE + baseline,sh,468,000000901,p2,seeded,loss
+REINFORCE + baseline,sh,469,000000023,p2,seeded,win
+REINFORCE + baseline,sh,470,000004865,p1,seeded,loss
+REINFORCE + baseline,sh,471,000003674,p1,seeded,win
+REINFORCE + baseline,sh,472,000003653,p2,seeded,loss
+REINFORCE + baseline,sh,473,000004306,p2,seeded,loss
+REINFORCE + baseline,sh,474,000003422,p2,seeded,loss
+REINFORCE + baseline,sh,475,000005595,p1,seeded,loss
+REINFORCE + baseline,sh,476,000003639,p1,seeded,win
+REINFORCE + baseline,sh,477,000001688,p2,seeded,loss
+REINFORCE + baseline,sh,478,000002804,p1,seeded,win
+REINFORCE + baseline,sh,479,000002777,p1,seeded,loss
+REINFORCE + baseline,sh,480,000003709,p2,seeded,loss
+REINFORCE + baseline,sh,481,000000818,p2,seeded,win
+REINFORCE + baseline,sh,482,000000297,p2,seeded,loss
+REINFORCE + baseline,sh,483,000002419,p1,seeded,win
+REINFORCE + baseline,sh,484,000006090,p1,seeded,loss
+REINFORCE + baseline,sh,485,000005802,p2,seeded,win
+REINFORCE + baseline,sh,486,000004693,p2,seeded,loss
+REINFORCE + baseline,sh,487,000001133,p2,seeded,loss
+REINFORCE + baseline,sh,488,000005867,p1,seeded,loss
+REINFORCE + baseline,sh,489,000006164,p2,seeded,win
+REINFORCE + baseline,sh,490,000000168,p1,seeded,loss
+REINFORCE + baseline,sh,491,000004628,p2,seeded,loss
+REINFORCE + baseline,sh,492,000006352,p2,seeded,loss
+REINFORCE + baseline,sh,493,000006150,p2,seeded,loss
+REINFORCE + baseline,sh,494,000001046,p2,seeded,loss
+REINFORCE + baseline,sh,495,000000231,p2,seeded,loss
+REINFORCE + baseline,sh,496,000002065,p2,seeded,win
+REINFORCE + baseline,sh,497,000002360,p1,seeded,loss
+REINFORCE + baseline,sh,498,000006281,p2,seeded,loss
+REINFORCE + baseline,sh,499,000003860,p2,seeded,win
+REINFORCE + baseline,sh,500,000002178,p2,seeded,loss
+REINFORCE + baseline,mbp,1,000006343,p2,seeded,win
+REINFORCE + baseline,mbp,2,000004397,p1,seeded,win
+REINFORCE + baseline,mbp,3,000004081,p1,seeded,win
+REINFORCE + baseline,mbp,4,000003028,p2,seeded,loss
+REINFORCE + baseline,mbp,5,000002328,p2,seeded,loss
+REINFORCE + baseline,mbp,6,000005887,p2,seeded,win
+REINFORCE + baseline,mbp,7,000005918,p2,seeded,win
+REINFORCE + baseline,mbp,8,000002942,p1,seeded,win
+REINFORCE + baseline,mbp,9,000005579,p2,seeded,loss
+REINFORCE + baseline,mbp,10,000003646,p2,seeded,loss
+REINFORCE + baseline,mbp,11,000001616,p1,seeded,loss
+REINFORCE + baseline,mbp,12,000001549,p1,seeded,win
+REINFORCE + baseline,mbp,13,000005256,p2,seeded,win
+REINFORCE + baseline,mbp,14,000001822,p2,seeded,loss
+REINFORCE + baseline,mbp,15,000005771,p2,seeded,loss
+REINFORCE + baseline,mbp,16,000000617,p2,seeded,win
+REINFORCE + baseline,mbp,17,000003178,p2,seeded,loss
+REINFORCE + baseline,mbp,18,000005212,p1,seeded,win
+REINFORCE + baseline,mbp,19,000001239,p1,seeded,loss
+REINFORCE + baseline,mbp,20,000005206,p1,seeded,loss
+REINFORCE + baseline,mbp,21,000003896,p2,seeded,loss
+REINFORCE + baseline,mbp,22,000003598,p1,seeded,loss
+REINFORCE + baseline,mbp,23,000000431,p2,seeded,win
+REINFORCE + baseline,mbp,24,000004999,p1,seeded,win
+REINFORCE + baseline,mbp,25,000000168,p1,seeded,win
+REINFORCE + baseline,mbp,26,000004771,p1,seeded,loss
+REINFORCE + baseline,mbp,27,000000015,p2,seeded,loss
+REINFORCE + baseline,mbp,28,000002241,p2,seeded,win
+REINFORCE + baseline,mbp,29,000005815,p1,seeded,win
+REINFORCE + baseline,mbp,30,000001270,p1,seeded,loss
+REINFORCE + baseline,mbp,31,000000776,p2,seeded,loss
+REINFORCE + baseline,mbp,32,000005007,p1,seeded,win
+REINFORCE + baseline,mbp,33,000005014,p1,seeded,win
+REINFORCE + baseline,mbp,34,000000772,p1,seeded,win
+REINFORCE + baseline,mbp,35,000001218,p1,seeded,win
+REINFORCE + baseline,mbp,36,000005025,p1,seeded,loss
+REINFORCE + baseline,mbp,37,000001962,p2,seeded,loss
+REINFORCE + baseline,mbp,38,000003301,p1,seeded,loss
+REINFORCE + baseline,mbp,39,000006320,p2,seeded,loss
+REINFORCE + baseline,mbp,40,000000857,p2,seeded,loss
+REINFORCE + baseline,mbp,41,000002231,p2,seeded,win
+REINFORCE + baseline,mbp,42,000001052,p2,seeded,loss
+REINFORCE + baseline,mbp,43,000000170,p2,seeded,win
+REINFORCE + baseline,mbp,44,000002247,p1,seeded,loss
+REINFORCE + baseline,mbp,45,000005667,p2,seeded,loss
+REINFORCE + baseline,mbp,46,000000163,p2,seeded,win
+REINFORCE + baseline,mbp,47,000001121,p2,seeded,loss
+REINFORCE + baseline,mbp,48,000001603,p1,seeded,loss
+REINFORCE + baseline,mbp,49,000000533,p1,seeded,loss
+REINFORCE + baseline,mbp,50,000003720,p2,seeded,loss
+REINFORCE + baseline,mbp,51,000005036,p2,seeded,win
+REINFORCE + baseline,mbp,52,000006158,p2,seeded,win
+REINFORCE + baseline,mbp,53,000003378,p1,seeded,loss
+REINFORCE + baseline,mbp,54,000004064,p1,seeded,win
+REINFORCE + baseline,mbp,55,000006150,p2,seeded,loss
+REINFORCE + baseline,mbp,56,000004826,p2,seeded,loss
+REINFORCE + baseline,mbp,57,000000830,p2,seeded,loss
+REINFORCE + baseline,mbp,58,000000250,p1,seeded,win
+REINFORCE + baseline,mbp,59,000003860,p2,seeded,win
+REINFORCE + baseline,mbp,60,000002164,p1,seeded,win
+REINFORCE + baseline,mbp,61,000005584,p1,seeded,loss
+REINFORCE + baseline,mbp,62,000005932,p2,seeded,loss
+REINFORCE + baseline,mbp,63,000006043,p2,seeded,win
+REINFORCE + baseline,mbp,64,000000250,p2,seeded,loss
+REINFORCE + baseline,mbp,65,000002200,p1,seeded,win
+REINFORCE + baseline,mbp,66,000005905,p2,seeded,loss
+REINFORCE + baseline,mbp,67,000003763,p1,seeded,win
+REINFORCE + baseline,mbp,68,000006576,p1,seeded,win
+REINFORCE + baseline,mbp,69,000000679,p2,seeded,win
+REINFORCE + baseline,mbp,70,000001989,p1,seeded,win
+REINFORCE + baseline,mbp,71,000006012,p1,seeded,loss
+REINFORCE + baseline,mbp,72,000006012,p2,seeded,win
+REINFORCE + baseline,mbp,73,000004145,p1,seeded,win
+REINFORCE + baseline,mbp,74,000002522,p2,seeded,loss
+REINFORCE + baseline,mbp,75,000002231,p1,seeded,win
+REINFORCE + baseline,mbp,76,000000929,p2,seeded,win
+REINFORCE + baseline,mbp,77,000000740,p2,seeded,win
+REINFORCE + baseline,mbp,78,000003089,p1,seeded,win
+REINFORCE + baseline,mbp,79,000001303,p2,seeded,loss
+REINFORCE + baseline,mbp,80,000005474,p2,seeded,win
+REINFORCE + baseline,mbp,81,000000732,p1,seeded,win
+REINFORCE + baseline,mbp,82,000002925,p2,seeded,win
+REINFORCE + baseline,mbp,83,000003226,p1,seeded,loss
+REINFORCE + baseline,mbp,84,000002092,p2,seeded,loss
+REINFORCE + baseline,mbp,85,000002843,p1,seeded,win
+REINFORCE + baseline,mbp,86,000006054,p2,seeded,win
+REINFORCE + baseline,mbp,87,000001583,p2,seeded,loss
+REINFORCE + baseline,mbp,88,000000147,p1,seeded,loss
+REINFORCE + baseline,mbp,89,000004720,p2,seeded,win
+REINFORCE + baseline,mbp,90,000002097,p1,seeded,win
+REINFORCE + baseline,mbp,91,000003095,p1,seeded,loss
+REINFORCE + baseline,mbp,92,000005939,p2,seeded,win
+REINFORCE + baseline,mbp,93,000006050,p2,seeded,loss
+REINFORCE + baseline,mbp,94,000000546,p1,seeded,loss
+REINFORCE + baseline,mbp,95,000005943,p2,seeded,loss
+REINFORCE + baseline,mbp,96,000004247,p2,seeded,loss
+REINFORCE + baseline,mbp,97,000001663,p2,seeded,win
+REINFORCE + baseline,mbp,98,000004415,p2,seeded,loss
+REINFORCE + baseline,mbp,99,000006058,p2,seeded,loss
+REINFORCE + baseline,mbp,100,000003539,p2,seeded,loss
+REINFORCE + baseline,mbp,101,000004064,p2,seeded,loss
+REINFORCE + baseline,mbp,102,000005847,p1,seeded,loss
+REINFORCE + baseline,mbp,103,000000800,p1,seeded,loss
+REINFORCE + baseline,mbp,104,000002749,p2,seeded,win
+REINFORCE + baseline,mbp,105,000003624,p2,seeded,win
+REINFORCE + baseline,mbp,106,000000780,p2,seeded,loss
+REINFORCE + baseline,mbp,107,000001270,p2,seeded,win
+REINFORCE + baseline,mbp,108,000000078,p2,seeded,win
+REINFORCE + baseline,mbp,109,000000810,p2,seeded,win
+REINFORCE + baseline,mbp,110,000001392,p2,seeded,win
+REINFORCE + baseline,mbp,111,000006376,p1,seeded,win
+REINFORCE + baseline,mbp,112,000002424,p1,seeded,loss
+REINFORCE + baseline,mbp,113,000003748,p1,seeded,loss
+REINFORCE + baseline,mbp,114,000001968,p2,seeded,loss
+REINFORCE + baseline,mbp,115,000001740,p2,seeded,loss
+REINFORCE + baseline,mbp,116,000003116,p1,seeded,loss
+REINFORCE + baseline,mbp,117,000001614,p2,seeded,win
+REINFORCE + baseline,mbp,118,000005139,p2,seeded,loss
+REINFORCE + baseline,mbp,119,000005644,p2,seeded,win
+REINFORCE + baseline,mbp,120,000004306,p2,seeded,loss
+REINFORCE + baseline,mbp,121,000003564,p2,seeded,win
+REINFORCE + baseline,mbp,122,000004814,p2,seeded,win
+REINFORCE + baseline,mbp,123,000000195,p2,seeded,loss
+REINFORCE + baseline,mbp,124,000005015,p2,seeded,win
+REINFORCE + baseline,mbp,125,000005948,p2,seeded,loss
+REINFORCE + baseline,mbp,126,000003927,p1,seeded,loss
+REINFORCE + baseline,mbp,127,000000212,p1,seeded,win
+REINFORCE + baseline,mbp,128,000002826,p2,seeded,loss
+REINFORCE + baseline,mbp,129,000000808,p1,seeded,win
+REINFORCE + baseline,mbp,130,000002995,p1,seeded,win
+REINFORCE + baseline,mbp,131,000006181,p2,seeded,win
+REINFORCE + baseline,mbp,132,000004666,p1,seeded,win
+REINFORCE + baseline,mbp,133,000000408,p2,seeded,win
+REINFORCE + baseline,mbp,134,000003763,p2,seeded,win
+REINFORCE + baseline,mbp,135,000006395,p2,seeded,win
+REINFORCE + baseline,mbp,136,000006486,p1,seeded,loss
+REINFORCE + baseline,mbp,137,000000028,p2,seeded,win
+REINFORCE + baseline,mbp,138,000001975,p2,seeded,win
+REINFORCE + baseline,mbp,139,000005847,p1,seeded,loss
+REINFORCE + baseline,mbp,140,000001732,p2,seeded,loss
+REINFORCE + baseline,mbp,141,000005139,p2,seeded,loss
+REINFORCE + baseline,mbp,142,000000225,p1,seeded,win
+REINFORCE + baseline,mbp,143,000005666,p1,seeded,loss
+REINFORCE + baseline,mbp,144,000004112,p2,seeded,loss
+REINFORCE + baseline,mbp,145,000000411,p2,seeded,win
+REINFORCE + baseline,mbp,146,000004924,p2,seeded,win
+REINFORCE + baseline,mbp,147,000000725,p2,seeded,win
+REINFORCE + baseline,mbp,148,000001114,p2,seeded,loss
+REINFORCE + baseline,mbp,149,000004056,p1,seeded,win
+REINFORCE + baseline,mbp,150,000000408,p1,seeded,loss
+REINFORCE + baseline,mbp,151,000003035,p1,seeded,loss
+REINFORCE + baseline,mbp,152,000002531,p1,seeded,win
+REINFORCE + baseline,mbp,153,000002687,p2,seeded,win
+REINFORCE + baseline,mbp,154,000003933,p2,seeded,win
+REINFORCE + baseline,mbp,155,000001404,p1,seeded,loss
+REINFORCE + baseline,mbp,156,000006312,p1,seeded,win
+REINFORCE + baseline,mbp,157,000000481,p1,seeded,loss
+REINFORCE + baseline,mbp,158,000005537,p2,seeded,win
+REINFORCE + baseline,mbp,159,000005008,p2,seeded,loss
+REINFORCE + baseline,mbp,160,000000762,p2,seeded,loss
+REINFORCE + baseline,mbp,161,000006495,p1,seeded,loss
+REINFORCE + baseline,mbp,162,000000516,p1,seeded,win
+REINFORCE + baseline,mbp,163,000005929,p2,seeded,loss
+REINFORCE + baseline,mbp,164,000000823,p1,seeded,loss
+REINFORCE + baseline,mbp,165,000001193,p1,seeded,loss
+REINFORCE + baseline,mbp,166,000005718,p2,seeded,win
+REINFORCE + baseline,mbp,167,000003539,p1,seeded,loss
+REINFORCE + baseline,mbp,168,000005125,p1,seeded,win
+REINFORCE + baseline,mbp,169,000005372,p1,seeded,loss
+REINFORCE + baseline,mbp,170,000003957,p2,seeded,loss
+REINFORCE + baseline,mbp,171,000003964,p1,seeded,win
+REINFORCE + baseline,mbp,172,000004414,p1,seeded,loss
+REINFORCE + baseline,mbp,173,000004375,p1,seeded,loss
+REINFORCE + baseline,mbp,174,000004639,p2,seeded,loss
+REINFORCE + baseline,mbp,175,000003240,p2,seeded,win
+REINFORCE + baseline,mbp,176,000002918,p2,seeded,loss
+REINFORCE + baseline,mbp,177,000002587,p1,seeded,loss
+REINFORCE + baseline,mbp,178,000000857,p2,seeded,win
+REINFORCE + baseline,mbp,179,000006370,p2,seeded,win
+REINFORCE + baseline,mbp,180,000003166,p2,seeded,loss
+REINFORCE + baseline,mbp,181,000002682,p2,seeded,loss
+REINFORCE + baseline,mbp,182,000003812,p1,seeded,loss
+REINFORCE + baseline,mbp,183,000006251,p2,seeded,loss
+REINFORCE + baseline,mbp,184,000004737,p1,seeded,loss
+REINFORCE + baseline,mbp,185,000003690,p1,seeded,win
+REINFORCE + baseline,mbp,186,000000105,p2,seeded,loss
+REINFORCE + baseline,mbp,187,000000994,p1,seeded,loss
+REINFORCE + baseline,mbp,188,000005642,p1,seeded,loss
+REINFORCE + baseline,mbp,189,000005245,p1,seeded,loss
+REINFORCE + baseline,mbp,190,000003896,p2,seeded,win
+REINFORCE + baseline,mbp,191,000001273,p2,seeded,loss
+REINFORCE + baseline,mbp,192,000004228,p2,seeded,win
+REINFORCE + baseline,mbp,193,000001836,p2,seeded,loss
+REINFORCE + baseline,mbp,194,000005852,p2,seeded,win
+REINFORCE + baseline,mbp,195,000003452,p1,seeded,loss
+REINFORCE + baseline,mbp,196,000003362,p2,seeded,loss
+REINFORCE + baseline,mbp,197,000005816,p2,seeded,win
+REINFORCE + baseline,mbp,198,000005275,p2,seeded,loss
+REINFORCE + baseline,mbp,199,000005595,p2,seeded,loss
+REINFORCE + baseline,mbp,200,000000483,p2,seeded,loss
+REINFORCE + baseline,mbp,201,000003887,p2,seeded,win
+REINFORCE + baseline,mbp,202,000002360,p1,seeded,win
+REINFORCE + baseline,mbp,203,000004213,p2,seeded,loss
+REINFORCE + baseline,mbp,204,000003180,p2,seeded,win
+REINFORCE + baseline,mbp,205,000000618,p2,seeded,loss
+REINFORCE + baseline,mbp,206,000000593,p2,seeded,win
+REINFORCE + baseline,mbp,207,000001300,p1,seeded,win
+REINFORCE + baseline,mbp,208,000005164,p2,seeded,loss
+REINFORCE + baseline,mbp,209,000002739,p1,seeded,win
+REINFORCE + baseline,mbp,210,000003554,p2,seeded,win
+REINFORCE + baseline,mbp,211,000001960,p1,seeded,win
+REINFORCE + baseline,mbp,212,000000080,p2,seeded,win
+REINFORCE + baseline,mbp,213,000002164,p2,seeded,loss
+REINFORCE + baseline,mbp,214,000000011,p1,seeded,win
+REINFORCE + baseline,mbp,215,000004859,p2,seeded,win
+REINFORCE + baseline,mbp,216,000006357,p2,seeded,win
+REINFORCE + baseline,mbp,217,000003145,p2,seeded,loss
+REINFORCE + baseline,mbp,218,000001192,p2,seeded,win
+REINFORCE + baseline,mbp,219,000001818,p2,seeded,loss
+REINFORCE + baseline,mbp,220,000003861,p2,seeded,win
+REINFORCE + baseline,mbp,221,000004686,p1,seeded,loss
+REINFORCE + baseline,mbp,222,000005347,p1,seeded,loss
+REINFORCE + baseline,mbp,223,000004472,p2,seeded,win
+REINFORCE + baseline,mbp,224,000004249,p2,seeded,loss
+REINFORCE + baseline,mbp,225,000004766,p2,seeded,loss
+REINFORCE + baseline,mbp,226,000005208,p2,seeded,win
+REINFORCE + baseline,mbp,227,000005339,p1,seeded,win
+REINFORCE + baseline,mbp,228,000002140,p2,seeded,win
+REINFORCE + baseline,mbp,229,000000603,p2,seeded,loss
+REINFORCE + baseline,mbp,230,000001297,p1,seeded,win
+REINFORCE + baseline,mbp,231,000002615,p2,seeded,loss
+REINFORCE + baseline,mbp,232,000002045,p2,seeded,loss
+REINFORCE + baseline,mbp,233,000001157,p1,seeded,loss
+REINFORCE + baseline,mbp,234,000006026,p2,seeded,loss
+REINFORCE + baseline,mbp,235,000002384,p1,seeded,win
+REINFORCE + baseline,mbp,236,000000595,p2,seeded,loss
+REINFORCE + baseline,mbp,237,000003769,p1,seeded,win
+REINFORCE + baseline,mbp,238,000002048,p1,seeded,loss
+REINFORCE + baseline,mbp,239,000004330,p1,seeded,win
+REINFORCE + baseline,mbp,240,000005156,p2,seeded,win
+REINFORCE + baseline,mbp,241,000005939,p1,seeded,loss
+REINFORCE + baseline,mbp,242,000003136,p1,seeded,loss
+REINFORCE + baseline,mbp,243,000005316,p1,seeded,loss
+REINFORCE + baseline,mbp,244,000006370,p1,seeded,loss
+REINFORCE + baseline,mbp,245,000006475,p1,seeded,loss
+REINFORCE + baseline,mbp,246,000002834,p1,seeded,win
+REINFORCE + baseline,mbp,247,000004071,p2,seeded,loss
+REINFORCE + baseline,mbp,248,000000423,p2,seeded,win
+REINFORCE + baseline,mbp,249,000002792,p2,seeded,loss
+REINFORCE + baseline,mbp,250,000005241,p1,seeded,win
+REINFORCE + baseline,mbp,251,000001121,p2,seeded,loss
+REINFORCE + baseline,mbp,252,000004543,p2,seeded,loss
+REINFORCE + baseline,mbp,253,000001198,p1,seeded,loss
+REINFORCE + baseline,mbp,254,000003784,p1,seeded,loss
+REINFORCE + baseline,mbp,255,000002215,p2,seeded,loss
+REINFORCE + baseline,mbp,256,000005843,p2,seeded,win
+REINFORCE + baseline,mbp,257,000003343,p2,seeded,win
+REINFORCE + baseline,mbp,258,000000167,p1,seeded,win
+REINFORCE + baseline,mbp,259,000002572,p2,seeded,loss
+REINFORCE + baseline,mbp,260,000005924,p2,seeded,loss
+REINFORCE + baseline,mbp,261,000006423,p1,seeded,win
+REINFORCE + baseline,mbp,262,000003227,p2,seeded,win
+REINFORCE + baseline,mbp,263,000004437,p1,seeded,loss
+REINFORCE + baseline,mbp,264,000001408,p1,seeded,loss
+REINFORCE + baseline,mbp,265,000003236,p1,seeded,loss
+REINFORCE + baseline,mbp,266,000005247,p1,seeded,loss
+REINFORCE + baseline,mbp,267,000000989,p2,seeded,win
+REINFORCE + baseline,mbp,268,000002336,p2,seeded,loss
+REINFORCE + baseline,mbp,269,000005724,p1,seeded,win
+REINFORCE + baseline,mbp,270,000001078,p1,seeded,win
+REINFORCE + baseline,mbp,271,000006439,p2,seeded,loss
+REINFORCE + baseline,mbp,272,000001261,p1,seeded,win
+REINFORCE + baseline,mbp,273,000001672,p1,seeded,loss
+REINFORCE + baseline,mbp,274,000000413,p2,seeded,loss
+REINFORCE + baseline,mbp,275,000002869,p2,seeded,win
+REINFORCE + baseline,mbp,276,000001935,p2,seeded,loss
+REINFORCE + baseline,mbp,277,000001317,p2,seeded,win
+REINFORCE + baseline,mbp,278,000000451,p2,seeded,win
+REINFORCE + baseline,mbp,279,000000999,p1,seeded,loss
+REINFORCE + baseline,mbp,280,000005128,p2,seeded,win
+REINFORCE + baseline,mbp,281,000000209,p1,seeded,win
+REINFORCE + baseline,mbp,282,000003597,p2,seeded,win
+REINFORCE + baseline,mbp,283,000001661,p2,seeded,win
+REINFORCE + baseline,mbp,284,000003213,p2,seeded,win
+REINFORCE + baseline,mbp,285,000003143,p1,seeded,win
+REINFORCE + baseline,mbp,286,000003943,p1,seeded,win
+REINFORCE + baseline,mbp,287,000005708,p2,seeded,loss
+REINFORCE + baseline,mbp,288,000002963,p2,seeded,win
+REINFORCE + baseline,mbp,289,000002238,p2,seeded,loss
+REINFORCE + baseline,mbp,290,000003502,p1,seeded,loss
+REINFORCE + baseline,mbp,291,000000631,p1,seeded,win
+REINFORCE + baseline,mbp,292,000006552,p2,seeded,win
+REINFORCE + baseline,mbp,293,000001162,p2,seeded,win
+REINFORCE + baseline,mbp,294,000001400,p2,seeded,loss
+REINFORCE + baseline,mbp,295,000002219,p1,seeded,loss
+REINFORCE + baseline,mbp,296,000001015,p2,seeded,loss
+REINFORCE + baseline,mbp,297,000002457,p1,seeded,loss
+REINFORCE + baseline,mbp,298,000006526,p2,seeded,loss
+REINFORCE + baseline,mbp,299,000004084,p2,seeded,win
+REINFORCE + baseline,mbp,300,000000567,p2,seeded,win
+REINFORCE + baseline,mbp,301,000003123,p1,seeded,loss
+REINFORCE + baseline,mbp,302,000003973,p2,seeded,loss
+REINFORCE + baseline,mbp,303,000005433,p1,seeded,win
+REINFORCE + baseline,mbp,304,000003534,p2,seeded,win
+REINFORCE + baseline,mbp,305,000004213,p2,seeded,loss
+REINFORCE + baseline,mbp,306,000004099,p1,seeded,win
+REINFORCE + baseline,mbp,307,000006220,p2,seeded,win
+REINFORCE + baseline,mbp,308,000001729,p2,seeded,loss
+REINFORCE + baseline,mbp,309,000001278,p1,seeded,win
+REINFORCE + baseline,mbp,310,000001616,p2,seeded,win
+REINFORCE + baseline,mbp,311,000004574,p1,seeded,loss
+REINFORCE + baseline,mbp,312,000000195,p2,seeded,loss
+REINFORCE + baseline,mbp,313,000004153,p2,seeded,loss
+REINFORCE + baseline,mbp,314,000006140,p2,seeded,win
+REINFORCE + baseline,mbp,315,000001890,p2,seeded,loss
+REINFORCE + baseline,mbp,316,000000110,p2,seeded,win
+REINFORCE + baseline,mbp,317,000002569,p2,seeded,loss
+REINFORCE + baseline,mbp,318,000001408,p2,seeded,win
+REINFORCE + baseline,mbp,319,000005413,p1,seeded,loss
+REINFORCE + baseline,mbp,320,000003886,p2,seeded,win
+REINFORCE + baseline,mbp,321,000004990,p2,seeded,loss
+REINFORCE + baseline,mbp,322,000001155,p1,seeded,win
+REINFORCE + baseline,mbp,323,000004199,p1,seeded,win
+REINFORCE + baseline,mbp,324,000006416,p1,seeded,win
+REINFORCE + baseline,mbp,325,000000180,p1,seeded,loss
+REINFORCE + baseline,mbp,326,000002864,p1,seeded,loss
+REINFORCE + baseline,mbp,327,000005127,p2,seeded,win
+REINFORCE + baseline,mbp,328,000003610,p2,seeded,win
+REINFORCE + baseline,mbp,329,000002396,p1,seeded,loss
+REINFORCE + baseline,mbp,330,000000262,p2,seeded,win
+REINFORCE + baseline,mbp,331,000001209,p1,seeded,win
+REINFORCE + baseline,mbp,332,000005590,p1,seeded,win
+REINFORCE + baseline,mbp,333,000003891,p2,seeded,win
+REINFORCE + baseline,mbp,334,000001741,p1,seeded,loss
+REINFORCE + baseline,mbp,335,000001522,p1,seeded,win
+REINFORCE + baseline,mbp,336,000004996,p2,seeded,win
+REINFORCE + baseline,mbp,337,000004306,p1,seeded,win
+REINFORCE + baseline,mbp,338,000000593,p2,seeded,win
+REINFORCE + baseline,mbp,339,000000297,p1,seeded,win
+REINFORCE + baseline,mbp,340,000000687,p2,seeded,win
+REINFORCE + baseline,mbp,341,000005918,p2,seeded,win
+REINFORCE + baseline,mbp,342,000003769,p2,seeded,loss
+REINFORCE + baseline,mbp,343,000000277,p2,seeded,loss
+REINFORCE + baseline,mbp,344,000002261,p2,seeded,win
+REINFORCE + baseline,mbp,345,000003849,p2,seeded,loss
+REINFORCE + baseline,mbp,346,000000776,p1,seeded,win
+REINFORCE + baseline,mbp,347,000002532,p1,seeded,win
+REINFORCE + baseline,mbp,348,000003263,p1,seeded,loss
+REINFORCE + baseline,mbp,349,000003646,p1,seeded,win
+REINFORCE + baseline,mbp,350,000004462,p2,seeded,win
+REINFORCE + baseline,mbp,351,000001297,p2,seeded,win
+REINFORCE + baseline,mbp,352,000003524,p1,seeded,loss
+REINFORCE + baseline,mbp,353,000001900,p2,seeded,win
+REINFORCE + baseline,mbp,354,000002843,p2,seeded,win
+REINFORCE + baseline,mbp,355,000006546,p1,seeded,loss
+REINFORCE + baseline,mbp,356,000000292,p1,seeded,loss
+REINFORCE + baseline,mbp,357,000001698,p1,seeded,loss
+REINFORCE + baseline,mbp,358,000003195,p2,seeded,loss
+REINFORCE + baseline,mbp,359,000000135,p1,seeded,loss
+REINFORCE + baseline,mbp,360,000005124,p2,seeded,win
+REINFORCE + baseline,mbp,361,000002936,p1,seeded,loss
+REINFORCE + baseline,mbp,362,000003238,p1,seeded,loss
+REINFORCE + baseline,mbp,363,000001018,p2,seeded,win
+REINFORCE + baseline,mbp,364,000000814,p1,seeded,win
+REINFORCE + baseline,mbp,365,000001116,p2,seeded,win
+REINFORCE + baseline,mbp,366,000000384,p1,seeded,loss
+REINFORCE + baseline,mbp,367,000003143,p1,seeded,win
+REINFORCE + baseline,mbp,368,000006515,p1,seeded,win
+REINFORCE + baseline,mbp,369,000003543,p2,seeded,win
+REINFORCE + baseline,mbp,370,000004562,p2,seeded,win
+REINFORCE + baseline,mbp,371,000005903,p1,seeded,win
+REINFORCE + baseline,mbp,372,000001392,p2,seeded,win
+REINFORCE + baseline,mbp,373,000001099,p2,seeded,win
+REINFORCE + baseline,mbp,374,000003343,p1,seeded,loss
+REINFORCE + baseline,mbp,375,000003693,p2,seeded,win
+REINFORCE + baseline,mbp,376,000004825,p1,seeded,loss
+REINFORCE + baseline,mbp,377,000004018,p1,seeded,win
+REINFORCE + baseline,mbp,378,000002125,p2,seeded,win
+REINFORCE + baseline,mbp,379,000002547,p2,seeded,win
+REINFORCE + baseline,mbp,380,000000811,p1,seeded,win
+REINFORCE + baseline,mbp,381,000003766,p2,seeded,loss
+REINFORCE + baseline,mbp,382,000000297,p1,seeded,win
+REINFORCE + baseline,mbp,383,000003556,p1,seeded,loss
+REINFORCE + baseline,mbp,384,000002062,p1,seeded,win
+REINFORCE + baseline,mbp,385,000005774,p1,seeded,loss
+REINFORCE + baseline,mbp,386,000004450,p1,seeded,loss
+REINFORCE + baseline,mbp,387,000004780,p1,seeded,win
+REINFORCE + baseline,mbp,388,000000073,p1,seeded,loss
+REINFORCE + baseline,mbp,389,000002152,p1,seeded,win
+REINFORCE + baseline,mbp,390,000001931,p2,seeded,loss
+REINFORCE + baseline,mbp,391,000002154,p1,seeded,win
+REINFORCE + baseline,mbp,392,000005621,p1,seeded,win
+REINFORCE + baseline,mbp,393,000002526,p1,seeded,loss
+REINFORCE + baseline,mbp,394,000003557,p2,seeded,win
+REINFORCE + baseline,mbp,395,000006037,p1,seeded,win
+REINFORCE + baseline,mbp,396,000001847,p1,seeded,win
+REINFORCE + baseline,mbp,397,000005571,p1,seeded,loss
+REINFORCE + baseline,mbp,398,000005524,p2,seeded,win
+REINFORCE + baseline,mbp,399,000006082,p2,seeded,win
+REINFORCE + baseline,mbp,400,000003872,p1,seeded,loss
+REINFORCE + baseline,mbp,401,000005684,p2,seeded,win
+REINFORCE + baseline,mbp,402,000002978,p1,seeded,win
+REINFORCE + baseline,mbp,403,000002191,p1,seeded,win
+REINFORCE + baseline,mbp,404,000005664,p1,seeded,win
+REINFORCE + baseline,mbp,405,000004600,p2,seeded,win
+REINFORCE + baseline,mbp,406,000004137,p1,seeded,loss
+REINFORCE + baseline,mbp,407,000002301,p1,seeded,loss
+REINFORCE + baseline,mbp,408,000004626,p2,seeded,win
+REINFORCE + baseline,mbp,409,000001612,p1,seeded,loss
+REINFORCE + baseline,mbp,410,000004780,p1,seeded,win
+REINFORCE + baseline,mbp,411,000002755,p1,seeded,win
+REINFORCE + baseline,mbp,412,000004774,p2,seeded,win
+REINFORCE + baseline,mbp,413,000003653,p1,seeded,win
+REINFORCE + baseline,mbp,414,000006486,p1,seeded,loss
+REINFORCE + baseline,mbp,415,000004679,p2,seeded,win
+REINFORCE + baseline,mbp,416,000001840,p1,seeded,loss
+REINFORCE + baseline,mbp,417,000002106,p2,seeded,loss
+REINFORCE + baseline,mbp,418,000000504,p1,seeded,loss
+REINFORCE + baseline,mbp,419,000003638,p2,seeded,loss
+REINFORCE + baseline,mbp,420,000001629,p2,seeded,loss
+REINFORCE + baseline,mbp,421,000001756,p1,seeded,win
+REINFORCE + baseline,mbp,422,000003356,p2,seeded,win
+REINFORCE + baseline,mbp,423,000000266,p2,seeded,loss
+REINFORCE + baseline,mbp,424,000004216,p2,seeded,win
+REINFORCE + baseline,mbp,425,000002862,p1,seeded,loss
+REINFORCE + baseline,mbp,426,000000952,p2,seeded,win
+REINFORCE + baseline,mbp,427,000006573,p2,seeded,loss
+REINFORCE + baseline,mbp,428,000003653,p2,seeded,loss
+REINFORCE + baseline,mbp,429,000001059,p2,seeded,loss
+REINFORCE + baseline,mbp,430,000001452,p2,seeded,loss
+REINFORCE + baseline,mbp,431,000003635,p1,seeded,win
+REINFORCE + baseline,mbp,432,000003341,p2,seeded,loss
+REINFORCE + baseline,mbp,433,000003563,p1,seeded,win
+REINFORCE + baseline,mbp,434,000005103,p1,seeded,win
+REINFORCE + baseline,mbp,435,000002233,p2,seeded,win
+REINFORCE + baseline,mbp,436,000004082,p1,seeded,win
+REINFORCE + baseline,mbp,437,000001026,p1,seeded,win
+REINFORCE + baseline,mbp,438,000005700,p2,seeded,loss
+REINFORCE + baseline,mbp,439,000006048,p2,seeded,win
+REINFORCE + baseline,mbp,440,000001605,p2,seeded,win
+REINFORCE + baseline,mbp,441,000001279,p1,seeded,loss
+REINFORCE + baseline,mbp,442,000000670,p1,seeded,win
+REINFORCE + baseline,mbp,443,000002154,p1,seeded,win
+REINFORCE + baseline,mbp,444,000002547,p2,seeded,win
+REINFORCE + baseline,mbp,445,000002550,p2,seeded,loss
+REINFORCE + baseline,mbp,446,000000890,p2,seeded,loss
+REINFORCE + baseline,mbp,447,000006463,p2,seeded,win
+REINFORCE + baseline,mbp,448,000003294,p1,seeded,loss
+REINFORCE + baseline,mbp,449,000004666,p2,seeded,loss
+REINFORCE + baseline,mbp,450,000000292,p1,seeded,loss
+REINFORCE + baseline,mbp,451,000003238,p1,seeded,loss
+REINFORCE + baseline,mbp,452,000001583,p2,seeded,loss
+REINFORCE + baseline,mbp,453,000003046,p1,seeded,win
+REINFORCE + baseline,mbp,454,000005241,p1,seeded,win
+REINFORCE + baseline,mbp,455,000003035,p1,seeded,loss
+REINFORCE + baseline,mbp,456,000004620,p1,seeded,loss
+REINFORCE + baseline,mbp,457,000003653,p1,seeded,win
+REINFORCE + baseline,mbp,458,000003692,p2,seeded,win
+REINFORCE + baseline,mbp,459,000004977,p2,seeded,win
+REINFORCE + baseline,mbp,460,000002710,p1,seeded,win
+REINFORCE + baseline,mbp,461,000006508,p2,seeded,win
+REINFORCE + baseline,mbp,462,000002132,p2,seeded,win
+REINFORCE + baseline,mbp,463,000002825,p2,seeded,win
+REINFORCE + baseline,mbp,464,000001771,p2,seeded,loss
+REINFORCE + baseline,mbp,465,000003323,p2,seeded,win
+REINFORCE + baseline,mbp,466,000000154,p1,seeded,win
+REINFORCE + baseline,mbp,467,000002457,p2,seeded,win
+REINFORCE + baseline,mbp,468,000000901,p2,seeded,loss
+REINFORCE + baseline,mbp,469,000000023,p2,seeded,win
+REINFORCE + baseline,mbp,470,000004865,p1,seeded,win
+REINFORCE + baseline,mbp,471,000003674,p1,seeded,win
+REINFORCE + baseline,mbp,472,000003653,p2,seeded,loss
+REINFORCE + baseline,mbp,473,000004306,p2,seeded,loss
+REINFORCE + baseline,mbp,474,000003422,p2,seeded,win
+REINFORCE + baseline,mbp,475,000005595,p1,seeded,loss
+REINFORCE + baseline,mbp,476,000003639,p1,seeded,win
+REINFORCE + baseline,mbp,477,000001688,p2,seeded,win
+REINFORCE + baseline,mbp,478,000002804,p1,seeded,win
+REINFORCE + baseline,mbp,479,000002777,p1,seeded,loss
+REINFORCE + baseline,mbp,480,000003709,p2,seeded,loss
+REINFORCE + baseline,mbp,481,000000818,p2,seeded,loss
+REINFORCE + baseline,mbp,482,000000297,p2,seeded,loss
+REINFORCE + baseline,mbp,483,000002419,p1,seeded,win
+REINFORCE + baseline,mbp,484,000006090,p1,seeded,win
+REINFORCE + baseline,mbp,485,000005802,p2,seeded,win
+REINFORCE + baseline,mbp,486,000004693,p2,seeded,loss
+REINFORCE + baseline,mbp,487,000001133,p2,seeded,loss
+REINFORCE + baseline,mbp,488,000005867,p1,seeded,loss
+REINFORCE + baseline,mbp,489,000006164,p2,seeded,win
+REINFORCE + baseline,mbp,490,000000168,p1,seeded,win
+REINFORCE + baseline,mbp,491,000004628,p2,seeded,loss
+REINFORCE + baseline,mbp,492,000006352,p2,seeded,loss
+REINFORCE + baseline,mbp,493,000006150,p2,seeded,loss
+REINFORCE + baseline,mbp,494,000001046,p2,seeded,win
+REINFORCE + baseline,mbp,495,000000231,p2,seeded,loss
+REINFORCE + baseline,mbp,496,000002065,p2,seeded,win
+REINFORCE + baseline,mbp,497,000002360,p1,seeded,win
+REINFORCE + baseline,mbp,498,000006281,p2,seeded,win
+REINFORCE + baseline,mbp,499,000003860,p2,seeded,win
+REINFORCE + baseline,mbp,500,000002178,p2,seeded,win
+REINFORCE + baseline,random,1,000006343,p2,seeded,win
+REINFORCE + baseline,random,2,000004397,p1,seeded,loss
+REINFORCE + baseline,random,3,000004081,p1,seeded,win
+REINFORCE + baseline,random,4,000003028,p2,seeded,win
+REINFORCE + baseline,random,5,000002328,p2,seeded,win
+REINFORCE + baseline,random,6,000005887,p2,seeded,win
+REINFORCE + baseline,random,7,000005918,p2,seeded,win
+REINFORCE + baseline,random,8,000002942,p1,seeded,win
+REINFORCE + baseline,random,9,000005579,p2,seeded,loss
+REINFORCE + baseline,random,10,000003646,p2,seeded,win
+REINFORCE + baseline,random,11,000001616,p1,seeded,loss
+REINFORCE + baseline,random,12,000001549,p1,seeded,win
+REINFORCE + baseline,random,13,000005256,p2,seeded,win
+REINFORCE + baseline,random,14,000001822,p2,seeded,loss
+REINFORCE + baseline,random,15,000005771,p2,seeded,win
+REINFORCE + baseline,random,16,000000617,p2,seeded,win
+REINFORCE + baseline,random,17,000003178,p2,seeded,win
+REINFORCE + baseline,random,18,000005212,p1,seeded,win
+REINFORCE + baseline,random,19,000001239,p1,seeded,loss
+REINFORCE + baseline,random,20,000005206,p1,seeded,win
+REINFORCE + baseline,random,21,000003896,p2,seeded,win
+REINFORCE + baseline,random,22,000003598,p1,seeded,win
+REINFORCE + baseline,random,23,000000431,p2,seeded,win
+REINFORCE + baseline,random,24,000004999,p1,seeded,win
+REINFORCE + baseline,random,25,000000168,p1,seeded,loss
+REINFORCE + baseline,random,26,000004771,p1,seeded,loss
+REINFORCE + baseline,random,27,000000015,p2,seeded,win
+REINFORCE + baseline,random,28,000002241,p2,seeded,win
+REINFORCE + baseline,random,29,000005815,p1,seeded,win
+REINFORCE + baseline,random,30,000001270,p1,seeded,loss
+REINFORCE + baseline,random,31,000000776,p2,seeded,win
+REINFORCE + baseline,random,32,000005007,p1,seeded,win
+REINFORCE + baseline,random,33,000005014,p1,seeded,win
+REINFORCE + baseline,random,34,000000772,p1,seeded,win
+REINFORCE + baseline,random,35,000001218,p1,seeded,win
+REINFORCE + baseline,random,36,000005025,p1,seeded,win
+REINFORCE + baseline,random,37,000001962,p2,seeded,loss
+REINFORCE + baseline,random,38,000003301,p1,seeded,win
+REINFORCE + baseline,random,39,000006320,p2,seeded,loss
+REINFORCE + baseline,random,40,000000857,p2,seeded,loss
+REINFORCE + baseline,random,41,000002231,p2,seeded,win
+REINFORCE + baseline,random,42,000001052,p2,seeded,loss
+REINFORCE + baseline,random,43,000000170,p2,seeded,win
+REINFORCE + baseline,random,44,000002247,p1,seeded,loss
+REINFORCE + baseline,random,45,000005667,p2,seeded,loss
+REINFORCE + baseline,random,46,000000163,p2,seeded,win
+REINFORCE + baseline,random,47,000001121,p2,seeded,loss
+REINFORCE + baseline,random,48,000001603,p1,seeded,loss
+REINFORCE + baseline,random,49,000000533,p1,seeded,loss
+REINFORCE + baseline,random,50,000003720,p2,seeded,win
+REINFORCE + baseline,random,51,000005036,p2,seeded,win
+REINFORCE + baseline,random,52,000006158,p2,seeded,win
+REINFORCE + baseline,random,53,000003378,p1,seeded,win
+REINFORCE + baseline,random,54,000004064,p1,seeded,win
+REINFORCE + baseline,random,55,000006150,p2,seeded,win
+REINFORCE + baseline,random,56,000004826,p2,seeded,loss
+REINFORCE + baseline,random,57,000000830,p2,seeded,win
+REINFORCE + baseline,random,58,000000250,p1,seeded,win
+REINFORCE + baseline,random,59,000003860,p2,seeded,win
+REINFORCE + baseline,random,60,000002164,p1,seeded,win
+REINFORCE + baseline,random,61,000005584,p1,seeded,win
+REINFORCE + baseline,random,62,000005932,p2,seeded,win
+REINFORCE + baseline,random,63,000006043,p2,seeded,win
+REINFORCE + baseline,random,64,000000250,p2,seeded,win
+REINFORCE + baseline,random,65,000002200,p1,seeded,win
+REINFORCE + baseline,random,66,000005905,p2,seeded,loss
+REINFORCE + baseline,random,67,000003763,p1,seeded,win
+REINFORCE + baseline,random,68,000006576,p1,seeded,win
+REINFORCE + baseline,random,69,000000679,p2,seeded,win
+REINFORCE + baseline,random,70,000001989,p1,seeded,loss
+REINFORCE + baseline,random,71,000006012,p1,seeded,loss
+REINFORCE + baseline,random,72,000006012,p2,seeded,win
+REINFORCE + baseline,random,73,000004145,p1,seeded,loss
+REINFORCE + baseline,random,74,000002522,p2,seeded,loss
+REINFORCE + baseline,random,75,000002231,p1,seeded,win
+REINFORCE + baseline,random,76,000000929,p2,seeded,win
+REINFORCE + baseline,random,77,000000740,p2,seeded,win
+REINFORCE + baseline,random,78,000003089,p1,seeded,win
+REINFORCE + baseline,random,79,000001303,p2,seeded,loss
+REINFORCE + baseline,random,80,000005474,p2,seeded,win
+REINFORCE + baseline,random,81,000000732,p1,seeded,loss
+REINFORCE + baseline,random,82,000002925,p2,seeded,win
+REINFORCE + baseline,random,83,000003226,p1,seeded,win
+REINFORCE + baseline,random,84,000002092,p2,seeded,win
+REINFORCE + baseline,random,85,000002843,p1,seeded,loss
+REINFORCE + baseline,random,86,000006054,p2,seeded,win
+REINFORCE + baseline,random,87,000001583,p2,seeded,loss
+REINFORCE + baseline,random,88,000000147,p1,seeded,win
+REINFORCE + baseline,random,89,000004720,p2,seeded,loss
+REINFORCE + baseline,random,90,000002097,p1,seeded,win
+REINFORCE + baseline,random,91,000003095,p1,seeded,win
+REINFORCE + baseline,random,92,000005939,p2,seeded,win
+REINFORCE + baseline,random,93,000006050,p2,seeded,loss
+REINFORCE + baseline,random,94,000000546,p1,seeded,win
+REINFORCE + baseline,random,95,000005943,p2,seeded,win
+REINFORCE + baseline,random,96,000004247,p2,seeded,loss
+REINFORCE + baseline,random,97,000001663,p2,seeded,win
+REINFORCE + baseline,random,98,000004415,p2,seeded,win
+REINFORCE + baseline,random,99,000006058,p2,seeded,win
+REINFORCE + baseline,random,100,000003539,p2,seeded,win
+REINFORCE + baseline,random,101,000004064,p2,seeded,win
+REINFORCE + baseline,random,102,000005847,p1,seeded,win
+REINFORCE + baseline,random,103,000000800,p1,seeded,loss
+REINFORCE + baseline,random,104,000002749,p2,seeded,win
+REINFORCE + baseline,random,105,000003624,p2,seeded,win
+REINFORCE + baseline,random,106,000000780,p2,seeded,loss
+REINFORCE + baseline,random,107,000001270,p2,seeded,win
+REINFORCE + baseline,random,108,000000078,p2,seeded,win
+REINFORCE + baseline,random,109,000000810,p2,seeded,win
+REINFORCE + baseline,random,110,000001392,p2,seeded,win
+REINFORCE + baseline,random,111,000006376,p1,seeded,win
+REINFORCE + baseline,random,112,000002424,p1,seeded,loss
+REINFORCE + baseline,random,113,000003748,p1,seeded,win
+REINFORCE + baseline,random,114,000001968,p2,seeded,win
+REINFORCE + baseline,random,115,000001740,p2,seeded,win
+REINFORCE + baseline,random,116,000003116,p1,seeded,loss
+REINFORCE + baseline,random,117,000001614,p2,seeded,loss
+REINFORCE + baseline,random,118,000005139,p2,seeded,loss
+REINFORCE + baseline,random,119,000005644,p2,seeded,win
+REINFORCE + baseline,random,120,000004306,p2,seeded,win
+REINFORCE + baseline,random,121,000003564,p2,seeded,win
+REINFORCE + baseline,random,122,000004814,p2,seeded,win
+REINFORCE + baseline,random,123,000000195,p2,seeded,loss
+REINFORCE + baseline,random,124,000005015,p2,seeded,win
+REINFORCE + baseline,random,125,000005948,p2,seeded,loss
+REINFORCE + baseline,random,126,000003927,p1,seeded,loss
+REINFORCE + baseline,random,127,000000212,p1,seeded,win
+REINFORCE + baseline,random,128,000002826,p2,seeded,loss
+REINFORCE + baseline,random,129,000000808,p1,seeded,win
+REINFORCE + baseline,random,130,000002995,p1,seeded,win
+REINFORCE + baseline,random,131,000006181,p2,seeded,win
+REINFORCE + baseline,random,132,000004666,p1,seeded,win
+REINFORCE + baseline,random,133,000000408,p2,seeded,win
+REINFORCE + baseline,random,134,000003763,p2,seeded,loss
+REINFORCE + baseline,random,135,000006395,p2,seeded,win
+REINFORCE + baseline,random,136,000006486,p1,seeded,loss
+REINFORCE + baseline,random,137,000000028,p2,seeded,win
+REINFORCE + baseline,random,138,000001975,p2,seeded,win
+REINFORCE + baseline,random,139,000005847,p1,seeded,win
+REINFORCE + baseline,random,140,000001732,p2,seeded,win
+REINFORCE + baseline,random,141,000005139,p2,seeded,loss
+REINFORCE + baseline,random,142,000000225,p1,seeded,win
+REINFORCE + baseline,random,143,000005666,p1,seeded,win
+REINFORCE + baseline,random,144,000004112,p2,seeded,loss
+REINFORCE + baseline,random,145,000000411,p2,seeded,win
+REINFORCE + baseline,random,146,000004924,p2,seeded,win
+REINFORCE + baseline,random,147,000000725,p2,seeded,win
+REINFORCE + baseline,random,148,000001114,p2,seeded,win
+REINFORCE + baseline,random,149,000004056,p1,seeded,win
+REINFORCE + baseline,random,150,000000408,p1,seeded,win
+REINFORCE + baseline,random,151,000003035,p1,seeded,loss
+REINFORCE + baseline,random,152,000002531,p1,seeded,win
+REINFORCE + baseline,random,153,000002687,p2,seeded,win
+REINFORCE + baseline,random,154,000003933,p2,seeded,win
+REINFORCE + baseline,random,155,000001404,p1,seeded,win
+REINFORCE + baseline,random,156,000006312,p1,seeded,win
+REINFORCE + baseline,random,157,000000481,p1,seeded,loss
+REINFORCE + baseline,random,158,000005537,p2,seeded,win
+REINFORCE + baseline,random,159,000005008,p2,seeded,win
+REINFORCE + baseline,random,160,000000762,p2,seeded,win
+REINFORCE + baseline,random,161,000006495,p1,seeded,win
+REINFORCE + baseline,random,162,000000516,p1,seeded,win
+REINFORCE + baseline,random,163,000005929,p2,seeded,loss
+REINFORCE + baseline,random,164,000000823,p1,seeded,win
+REINFORCE + baseline,random,165,000001193,p1,seeded,win
+REINFORCE + baseline,random,166,000005718,p2,seeded,win
+REINFORCE + baseline,random,167,000003539,p1,seeded,win
+REINFORCE + baseline,random,168,000005125,p1,seeded,loss
+REINFORCE + baseline,random,169,000005372,p1,seeded,win
+REINFORCE + baseline,random,170,000003957,p2,seeded,win
+REINFORCE + baseline,random,171,000003964,p1,seeded,win
+REINFORCE + baseline,random,172,000004414,p1,seeded,win
+REINFORCE + baseline,random,173,000004375,p1,seeded,win
+REINFORCE + baseline,random,174,000004639,p2,seeded,loss
+REINFORCE + baseline,random,175,000003240,p2,seeded,win
+REINFORCE + baseline,random,176,000002918,p2,seeded,win
+REINFORCE + baseline,random,177,000002587,p1,seeded,win
+REINFORCE + baseline,random,178,000000857,p2,seeded,loss
+REINFORCE + baseline,random,179,000006370,p2,seeded,win
+REINFORCE + baseline,random,180,000003166,p2,seeded,loss
+REINFORCE + baseline,random,181,000002682,p2,seeded,loss
+REINFORCE + baseline,random,182,000003812,p1,seeded,win
+REINFORCE + baseline,random,183,000006251,p2,seeded,loss
+REINFORCE + baseline,random,184,000004737,p1,seeded,win
+REINFORCE + baseline,random,185,000003690,p1,seeded,win
+REINFORCE + baseline,random,186,000000105,p2,seeded,loss
+REINFORCE + baseline,random,187,000000994,p1,seeded,win
+REINFORCE + baseline,random,188,000005642,p1,seeded,win
+REINFORCE + baseline,random,189,000005245,p1,seeded,loss
+REINFORCE + baseline,random,190,000003896,p2,seeded,win
+REINFORCE + baseline,random,191,000001273,p2,seeded,loss
+REINFORCE + baseline,random,192,000004228,p2,seeded,win
+REINFORCE + baseline,random,193,000001836,p2,seeded,loss
+REINFORCE + baseline,random,194,000005852,p2,seeded,win
+REINFORCE + baseline,random,195,000003452,p1,seeded,win
+REINFORCE + baseline,random,196,000003362,p2,seeded,win
+REINFORCE + baseline,random,197,000005816,p2,seeded,win
+REINFORCE + baseline,random,198,000005275,p2,seeded,win
+REINFORCE + baseline,random,199,000005595,p2,seeded,win
+REINFORCE + baseline,random,200,000000483,p2,seeded,win
+REINFORCE + baseline,random,201,000003887,p2,seeded,win
+REINFORCE + baseline,random,202,000002360,p1,seeded,win
+REINFORCE + baseline,random,203,000004213,p2,seeded,win
+REINFORCE + baseline,random,204,000003180,p2,seeded,win
+REINFORCE + baseline,random,205,000000618,p2,seeded,loss
+REINFORCE + baseline,random,206,000000593,p2,seeded,win
+REINFORCE + baseline,random,207,000001300,p1,seeded,win
+REINFORCE + baseline,random,208,000005164,p2,seeded,loss
+REINFORCE + baseline,random,209,000002739,p1,seeded,win
+REINFORCE + baseline,random,210,000003554,p2,seeded,win
+REINFORCE + baseline,random,211,000001960,p1,seeded,win
+REINFORCE + baseline,random,212,000000080,p2,seeded,win
+REINFORCE + baseline,random,213,000002164,p2,seeded,loss
+REINFORCE + baseline,random,214,000000011,p1,seeded,win
+REINFORCE + baseline,random,215,000004859,p2,seeded,win
+REINFORCE + baseline,random,216,000006357,p2,seeded,win
+REINFORCE + baseline,random,217,000003145,p2,seeded,loss
+REINFORCE + baseline,random,218,000001192,p2,seeded,win
+REINFORCE + baseline,random,219,000001818,p2,seeded,loss
+REINFORCE + baseline,random,220,000003861,p2,seeded,win
+REINFORCE + baseline,random,221,000004686,p1,seeded,loss
+REINFORCE + baseline,random,222,000005347,p1,seeded,win
+REINFORCE + baseline,random,223,000004472,p2,seeded,win
+REINFORCE + baseline,random,224,000004249,p2,seeded,win
+REINFORCE + baseline,random,225,000004766,p2,seeded,win
+REINFORCE + baseline,random,226,000005208,p2,seeded,win
+REINFORCE + baseline,random,227,000005339,p1,seeded,win
+REINFORCE + baseline,random,228,000002140,p2,seeded,win
+REINFORCE + baseline,random,229,000000603,p2,seeded,win
+REINFORCE + baseline,random,230,000001297,p1,seeded,win
+REINFORCE + baseline,random,231,000002615,p2,seeded,loss
+REINFORCE + baseline,random,232,000002045,p2,seeded,loss
+REINFORCE + baseline,random,233,000001157,p1,seeded,loss
+REINFORCE + baseline,random,234,000006026,p2,seeded,loss
+REINFORCE + baseline,random,235,000002384,p1,seeded,win
+REINFORCE + baseline,random,236,000000595,p2,seeded,win
+REINFORCE + baseline,random,237,000003769,p1,seeded,win
+REINFORCE + baseline,random,238,000002048,p1,seeded,loss
+REINFORCE + baseline,random,239,000004330,p1,seeded,loss
+REINFORCE + baseline,random,240,000005156,p2,seeded,win
+REINFORCE + baseline,random,241,000005939,p1,seeded,loss
+REINFORCE + baseline,random,242,000003136,p1,seeded,loss
+REINFORCE + baseline,random,243,000005316,p1,seeded,loss
+REINFORCE + baseline,random,244,000006370,p1,seeded,loss
+REINFORCE + baseline,random,245,000006475,p1,seeded,loss
+REINFORCE + baseline,random,246,000002834,p1,seeded,win
+REINFORCE + baseline,random,247,000004071,p2,seeded,win
+REINFORCE + baseline,random,248,000000423,p2,seeded,win
+REINFORCE + baseline,random,249,000002792,p2,seeded,win
+REINFORCE + baseline,random,250,000005241,p1,seeded,win
+REINFORCE + baseline,random,251,000001121,p2,seeded,loss
+REINFORCE + baseline,random,252,000004543,p2,seeded,loss
+REINFORCE + baseline,random,253,000001198,p1,seeded,loss
+REINFORCE + baseline,random,254,000003784,p1,seeded,loss
+REINFORCE + baseline,random,255,000002215,p2,seeded,loss
+REINFORCE + baseline,random,256,000005843,p2,seeded,win
+REINFORCE + baseline,random,257,000003343,p2,seeded,win
+REINFORCE + baseline,random,258,000000167,p1,seeded,win
+REINFORCE + baseline,random,259,000002572,p2,seeded,loss
+REINFORCE + baseline,random,260,000005924,p2,seeded,win
+REINFORCE + baseline,random,261,000006423,p1,seeded,win
+REINFORCE + baseline,random,262,000003227,p2,seeded,win
+REINFORCE + baseline,random,263,000004437,p1,seeded,win
+REINFORCE + baseline,random,264,000001408,p1,seeded,loss
+REINFORCE + baseline,random,265,000003236,p1,seeded,loss
+REINFORCE + baseline,random,266,000005247,p1,seeded,win
+REINFORCE + baseline,random,267,000000989,p2,seeded,win
+REINFORCE + baseline,random,268,000002336,p2,seeded,loss
+REINFORCE + baseline,random,269,000005724,p1,seeded,win
+REINFORCE + baseline,random,270,000001078,p1,seeded,win
+REINFORCE + baseline,random,271,000006439,p2,seeded,loss
+REINFORCE + baseline,random,272,000001261,p1,seeded,win
+REINFORCE + baseline,random,273,000001672,p1,seeded,win
+REINFORCE + baseline,random,274,000000413,p2,seeded,loss
+REINFORCE + baseline,random,275,000002869,p2,seeded,win
+REINFORCE + baseline,random,276,000001935,p2,seeded,win
+REINFORCE + baseline,random,277,000001317,p2,seeded,win
+REINFORCE + baseline,random,278,000000451,p2,seeded,win
+REINFORCE + baseline,random,279,000000999,p1,seeded,win
+REINFORCE + baseline,random,280,000005128,p2,seeded,win
+REINFORCE + baseline,random,281,000000209,p1,seeded,win
+REINFORCE + baseline,random,282,000003597,p2,seeded,win
+REINFORCE + baseline,random,283,000001661,p2,seeded,win
+REINFORCE + baseline,random,284,000003213,p2,seeded,win
+REINFORCE + baseline,random,285,000003143,p1,seeded,win
+REINFORCE + baseline,random,286,000003943,p1,seeded,win
+REINFORCE + baseline,random,287,000005708,p2,seeded,win
+REINFORCE + baseline,random,288,000002963,p2,seeded,win
+REINFORCE + baseline,random,289,000002238,p2,seeded,loss
+REINFORCE + baseline,random,290,000003502,p1,seeded,win
+REINFORCE + baseline,random,291,000000631,p1,seeded,win
+REINFORCE + baseline,random,292,000006552,p2,seeded,loss
+REINFORCE + baseline,random,293,000001162,p2,seeded,loss
+REINFORCE + baseline,random,294,000001400,p2,seeded,loss
+REINFORCE + baseline,random,295,000002219,p1,seeded,loss
+REINFORCE + baseline,random,296,000001015,p2,seeded,win
+REINFORCE + baseline,random,297,000002457,p1,seeded,loss
+REINFORCE + baseline,random,298,000006526,p2,seeded,loss
+REINFORCE + baseline,random,299,000004084,p2,seeded,win
+REINFORCE + baseline,random,300,000000567,p2,seeded,win
+REINFORCE + baseline,random,301,000003123,p1,seeded,win
+REINFORCE + baseline,random,302,000003973,p2,seeded,loss
+REINFORCE + baseline,random,303,000005433,p1,seeded,loss
+REINFORCE + baseline,random,304,000003534,p2,seeded,win
+REINFORCE + baseline,random,305,000004213,p2,seeded,win
+REINFORCE + baseline,random,306,000004099,p1,seeded,win
+REINFORCE + baseline,random,307,000006220,p2,seeded,win
+REINFORCE + baseline,random,308,000001729,p2,seeded,loss
+REINFORCE + baseline,random,309,000001278,p1,seeded,win
+REINFORCE + baseline,random,310,000001616,p2,seeded,win
+REINFORCE + baseline,random,311,000004574,p1,seeded,loss
+REINFORCE + baseline,random,312,000000195,p2,seeded,loss
+REINFORCE + baseline,random,313,000004153,p2,seeded,win
+REINFORCE + baseline,random,314,000006140,p2,seeded,win
+REINFORCE + baseline,random,315,000001890,p2,seeded,loss
+REINFORCE + baseline,random,316,000000110,p2,seeded,win
+REINFORCE + baseline,random,317,000002569,p2,seeded,loss
+REINFORCE + baseline,random,318,000001408,p2,seeded,win
+REINFORCE + baseline,random,319,000005413,p1,seeded,loss
+REINFORCE + baseline,random,320,000003886,p2,seeded,win
+REINFORCE + baseline,random,321,000004990,p2,seeded,win
+REINFORCE + baseline,random,322,000001155,p1,seeded,win
+REINFORCE + baseline,random,323,000004199,p1,seeded,win
+REINFORCE + baseline,random,324,000006416,p1,seeded,win
+REINFORCE + baseline,random,325,000000180,p1,seeded,loss
+REINFORCE + baseline,random,326,000002864,p1,seeded,win
+REINFORCE + baseline,random,327,000005127,p2,seeded,win
+REINFORCE + baseline,random,328,000003610,p2,seeded,win
+REINFORCE + baseline,random,329,000002396,p1,seeded,win
+REINFORCE + baseline,random,330,000000262,p2,seeded,win
+REINFORCE + baseline,random,331,000001209,p1,seeded,win
+REINFORCE + baseline,random,332,000005590,p1,seeded,win
+REINFORCE + baseline,random,333,000003891,p2,seeded,win
+REINFORCE + baseline,random,334,000001741,p1,seeded,win
+REINFORCE + baseline,random,335,000001522,p1,seeded,win
+REINFORCE + baseline,random,336,000004996,p2,seeded,win
+REINFORCE + baseline,random,337,000004306,p1,seeded,win
+REINFORCE + baseline,random,338,000000593,p2,seeded,win
+REINFORCE + baseline,random,339,000000297,p1,seeded,win
+REINFORCE + baseline,random,340,000000687,p2,seeded,win
+REINFORCE + baseline,random,341,000005918,p2,seeded,win
+REINFORCE + baseline,random,342,000003769,p2,seeded,loss
+REINFORCE + baseline,random,343,000000277,p2,seeded,win
+REINFORCE + baseline,random,344,000002261,p2,seeded,win
+REINFORCE + baseline,random,345,000003849,p2,seeded,loss
+REINFORCE + baseline,random,346,000000776,p1,seeded,win
+REINFORCE + baseline,random,347,000002532,p1,seeded,win
+REINFORCE + baseline,random,348,000003263,p1,seeded,loss
+REINFORCE + baseline,random,349,000003646,p1,seeded,win
+REINFORCE + baseline,random,350,000004462,p2,seeded,win
+REINFORCE + baseline,random,351,000001297,p2,seeded,win
+REINFORCE + baseline,random,352,000003524,p1,seeded,loss
+REINFORCE + baseline,random,353,000001900,p2,seeded,win
+REINFORCE + baseline,random,354,000002843,p2,seeded,loss
+REINFORCE + baseline,random,355,000006546,p1,seeded,win
+REINFORCE + baseline,random,356,000000292,p1,seeded,win
+REINFORCE + baseline,random,357,000001698,p1,seeded,win
+REINFORCE + baseline,random,358,000003195,p2,seeded,loss
+REINFORCE + baseline,random,359,000000135,p1,seeded,win
+REINFORCE + baseline,random,360,000005124,p2,seeded,win
+REINFORCE + baseline,random,361,000002936,p1,seeded,win
+REINFORCE + baseline,random,362,000003238,p1,seeded,loss
+REINFORCE + baseline,random,363,000001018,p2,seeded,win
+REINFORCE + baseline,random,364,000000814,p1,seeded,win
+REINFORCE + baseline,random,365,000001116,p2,seeded,win
+REINFORCE + baseline,random,366,000000384,p1,seeded,loss
+REINFORCE + baseline,random,367,000003143,p1,seeded,win
+REINFORCE + baseline,random,368,000006515,p1,seeded,win
+REINFORCE + baseline,random,369,000003543,p2,seeded,win
+REINFORCE + baseline,random,370,000004562,p2,seeded,win
+REINFORCE + baseline,random,371,000005903,p1,seeded,win
+REINFORCE + baseline,random,372,000001392,p2,seeded,win
+REINFORCE + baseline,random,373,000001099,p2,seeded,win
+REINFORCE + baseline,random,374,000003343,p1,seeded,loss
+REINFORCE + baseline,random,375,000003693,p2,seeded,win
+REINFORCE + baseline,random,376,000004825,p1,seeded,win
+REINFORCE + baseline,random,377,000004018,p1,seeded,win
+REINFORCE + baseline,random,378,000002125,p2,seeded,win
+REINFORCE + baseline,random,379,000002547,p2,seeded,loss
+REINFORCE + baseline,random,380,000000811,p1,seeded,win
+REINFORCE + baseline,random,381,000003766,p2,seeded,loss
+REINFORCE + baseline,random,382,000000297,p1,seeded,win
+REINFORCE + baseline,random,383,000003556,p1,seeded,win
+REINFORCE + baseline,random,384,000002062,p1,seeded,win
+REINFORCE + baseline,random,385,000005774,p1,seeded,loss
+REINFORCE + baseline,random,386,000004450,p1,seeded,win
+REINFORCE + baseline,random,387,000004780,p1,seeded,loss
+REINFORCE + baseline,random,388,000000073,p1,seeded,win
+REINFORCE + baseline,random,389,000002152,p1,seeded,win
+REINFORCE + baseline,random,390,000001931,p2,seeded,win
+REINFORCE + baseline,random,391,000002154,p1,seeded,win
+REINFORCE + baseline,random,392,000005621,p1,seeded,loss
+REINFORCE + baseline,random,393,000002526,p1,seeded,loss
+REINFORCE + baseline,random,394,000003557,p2,seeded,win
+REINFORCE + baseline,random,395,000006037,p1,seeded,win
+REINFORCE + baseline,random,396,000001847,p1,seeded,win
+REINFORCE + baseline,random,397,000005571,p1,seeded,loss
+REINFORCE + baseline,random,398,000005524,p2,seeded,win
+REINFORCE + baseline,random,399,000006082,p2,seeded,win
+REINFORCE + baseline,random,400,000003872,p1,seeded,win
+REINFORCE + baseline,random,401,000005684,p2,seeded,win
+REINFORCE + baseline,random,402,000002978,p1,seeded,win
+REINFORCE + baseline,random,403,000002191,p1,seeded,win
+REINFORCE + baseline,random,404,000005664,p1,seeded,win
+REINFORCE + baseline,random,405,000004600,p2,seeded,loss
+REINFORCE + baseline,random,406,000004137,p1,seeded,loss
+REINFORCE + baseline,random,407,000002301,p1,seeded,win
+REINFORCE + baseline,random,408,000004626,p2,seeded,win
+REINFORCE + baseline,random,409,000001612,p1,seeded,loss
+REINFORCE + baseline,random,410,000004780,p1,seeded,loss
+REINFORCE + baseline,random,411,000002755,p1,seeded,win
+REINFORCE + baseline,random,412,000004774,p2,seeded,win
+REINFORCE + baseline,random,413,000003653,p1,seeded,win
+REINFORCE + baseline,random,414,000006486,p1,seeded,win
+REINFORCE + baseline,random,415,000004679,p2,seeded,win
+REINFORCE + baseline,random,416,000001840,p1,seeded,loss
+REINFORCE + baseline,random,417,000002106,p2,seeded,loss
+REINFORCE + baseline,random,418,000000504,p1,seeded,loss
+REINFORCE + baseline,random,419,000003638,p2,seeded,win
+REINFORCE + baseline,random,420,000001629,p2,seeded,loss
+REINFORCE + baseline,random,421,000001756,p1,seeded,win
+REINFORCE + baseline,random,422,000003356,p2,seeded,win
+REINFORCE + baseline,random,423,000000266,p2,seeded,loss
+REINFORCE + baseline,random,424,000004216,p2,seeded,win
+REINFORCE + baseline,random,425,000002862,p1,seeded,loss
+REINFORCE + baseline,random,426,000000952,p2,seeded,win
+REINFORCE + baseline,random,427,000006573,p2,seeded,loss
+REINFORCE + baseline,random,428,000003653,p2,seeded,win
+REINFORCE + baseline,random,429,000001059,p2,seeded,win
+REINFORCE + baseline,random,430,000001452,p2,seeded,loss
+REINFORCE + baseline,random,431,000003635,p1,seeded,win
+REINFORCE + baseline,random,432,000003341,p2,seeded,loss
+REINFORCE + baseline,random,433,000003563,p1,seeded,win
+REINFORCE + baseline,random,434,000005103,p1,seeded,win
+REINFORCE + baseline,random,435,000002233,p2,seeded,win
+REINFORCE + baseline,random,436,000004082,p1,seeded,win
+REINFORCE + baseline,random,437,000001026,p1,seeded,win
+REINFORCE + baseline,random,438,000005700,p2,seeded,win
+REINFORCE + baseline,random,439,000006048,p2,seeded,win
+REINFORCE + baseline,random,440,000001605,p2,seeded,win
+REINFORCE + baseline,random,441,000001279,p1,seeded,win
+REINFORCE + baseline,random,442,000000670,p1,seeded,win
+REINFORCE + baseline,random,443,000002154,p1,seeded,win
+REINFORCE + baseline,random,444,000002547,p2,seeded,win
+REINFORCE + baseline,random,445,000002550,p2,seeded,loss
+REINFORCE + baseline,random,446,000000890,p2,seeded,loss
+REINFORCE + baseline,random,447,000006463,p2,seeded,win
+REINFORCE + baseline,random,448,000003294,p1,seeded,loss
+REINFORCE + baseline,random,449,000004666,p2,seeded,win
+REINFORCE + baseline,random,450,000000292,p1,seeded,win
+REINFORCE + baseline,random,451,000003238,p1,seeded,loss
+REINFORCE + baseline,random,452,000001583,p2,seeded,loss
+REINFORCE + baseline,random,453,000003046,p1,seeded,win
+REINFORCE + baseline,random,454,000005241,p1,seeded,loss
+REINFORCE + baseline,random,455,000003035,p1,seeded,loss
+REINFORCE + baseline,random,456,000004620,p1,seeded,win
+REINFORCE + baseline,random,457,000003653,p1,seeded,win
+REINFORCE + baseline,random,458,000003692,p2,seeded,win
+REINFORCE + baseline,random,459,000004977,p2,seeded,win
+REINFORCE + baseline,random,460,000002710,p1,seeded,win
+REINFORCE + baseline,random,461,000006508,p2,seeded,win
+REINFORCE + baseline,random,462,000002132,p2,seeded,win
+REINFORCE + baseline,random,463,000002825,p2,seeded,win
+REINFORCE + baseline,random,464,000001771,p2,seeded,win
+REINFORCE + baseline,random,465,000003323,p2,seeded,win
+REINFORCE + baseline,random,466,000000154,p1,seeded,win
+REINFORCE + baseline,random,467,000002457,p2,seeded,win
+REINFORCE + baseline,random,468,000000901,p2,seeded,win
+REINFORCE + baseline,random,469,000000023,p2,seeded,win
+REINFORCE + baseline,random,470,000004865,p1,seeded,win
+REINFORCE + baseline,random,471,000003674,p1,seeded,loss
+REINFORCE + baseline,random,472,000003653,p2,seeded,loss
+REINFORCE + baseline,random,473,000004306,p2,seeded,win
+REINFORCE + baseline,random,474,000003422,p2,seeded,win
+REINFORCE + baseline,random,475,000005595,p1,seeded,loss
+REINFORCE + baseline,random,476,000003639,p1,seeded,win
+REINFORCE + baseline,random,477,000001688,p2,seeded,loss
+REINFORCE + baseline,random,478,000002804,p1,seeded,win
+REINFORCE + baseline,random,479,000002777,p1,seeded,win
+REINFORCE + baseline,random,480,000003709,p2,seeded,win
+REINFORCE + baseline,random,481,000000818,p2,seeded,win
+REINFORCE + baseline,random,482,000000297,p2,seeded,loss
+REINFORCE + baseline,random,483,000002419,p1,seeded,win
+REINFORCE + baseline,random,484,000006090,p1,seeded,win
+REINFORCE + baseline,random,485,000005802,p2,seeded,win
+REINFORCE + baseline,random,486,000004693,p2,seeded,win
+REINFORCE + baseline,random,487,000001133,p2,seeded,win
+REINFORCE + baseline,random,488,000005867,p1,seeded,win
+REINFORCE + baseline,random,489,000006164,p2,seeded,win
+REINFORCE + baseline,random,490,000000168,p1,seeded,loss
+REINFORCE + baseline,random,491,000004628,p2,seeded,win
+REINFORCE + baseline,random,492,000006352,p2,seeded,win
+REINFORCE + baseline,random,493,000006150,p2,seeded,win
+REINFORCE + baseline,random,494,000001046,p2,seeded,win
+REINFORCE + baseline,random,495,000000231,p2,seeded,loss
+REINFORCE + baseline,random,496,000002065,p2,seeded,loss
+REINFORCE + baseline,random,497,000002360,p1,seeded,win
+REINFORCE + baseline,random,498,000006281,p2,seeded,win
+REINFORCE + baseline,random,499,000003860,p2,seeded,win
+REINFORCE + baseline,random,500,000002178,p2,seeded,win
+A2C,bc,1,000006343,p2,seeded,win
+A2C,bc,2,000004397,p1,seeded,loss
+A2C,bc,3,000004081,p1,seeded,win
+A2C,bc,4,000003028,p2,seeded,win
+A2C,bc,5,000002328,p2,seeded,win
+A2C,bc,6,000005887,p2,seeded,loss
+A2C,bc,7,000005918,p2,seeded,loss
+A2C,bc,8,000002942,p1,seeded,loss
+A2C,bc,9,000005579,p2,seeded,loss
+A2C,bc,10,000003646,p2,seeded,win
+A2C,bc,11,000001616,p1,seeded,loss
+A2C,bc,12,000001549,p1,seeded,loss
+A2C,bc,13,000005256,p2,seeded,loss
+A2C,bc,14,000001822,p2,seeded,loss
+A2C,bc,15,000005771,p2,seeded,loss
+A2C,bc,16,000000617,p2,seeded,win
+A2C,bc,17,000003178,p2,seeded,loss
+A2C,bc,18,000005212,p1,seeded,win
+A2C,bc,19,000001239,p1,seeded,loss
+A2C,bc,20,000005206,p1,seeded,win
+A2C,bc,21,000003896,p2,seeded,win
+A2C,bc,22,000003598,p1,seeded,loss
+A2C,bc,23,000000431,p2,seeded,win
+A2C,bc,24,000004999,p1,seeded,win
+A2C,bc,25,000000168,p1,seeded,win
+A2C,bc,26,000004771,p1,seeded,loss
+A2C,bc,27,000000015,p2,seeded,loss
+A2C,bc,28,000002241,p2,seeded,win
+A2C,bc,29,000005815,p1,seeded,loss
+A2C,bc,30,000001270,p1,seeded,loss
+A2C,bc,31,000000776,p2,seeded,loss
+A2C,bc,32,000005007,p1,seeded,win
+A2C,bc,33,000005014,p1,seeded,loss
+A2C,bc,34,000000772,p1,seeded,win
+A2C,bc,35,000001218,p1,seeded,win
+A2C,bc,36,000005025,p1,seeded,win
+A2C,bc,37,000001962,p2,seeded,win
+A2C,bc,38,000003301,p1,seeded,loss
+A2C,bc,39,000006320,p2,seeded,win
+A2C,bc,40,000000857,p2,seeded,loss
+A2C,bc,41,000002231,p2,seeded,loss
+A2C,bc,42,000001052,p2,seeded,loss
+A2C,bc,43,000000170,p2,seeded,win
+A2C,bc,44,000002247,p1,seeded,loss
+A2C,bc,45,000005667,p2,seeded,loss
+A2C,bc,46,000000163,p2,seeded,loss
+A2C,bc,47,000001121,p2,seeded,loss
+A2C,bc,48,000001603,p1,seeded,loss
+A2C,bc,49,000000533,p1,seeded,loss
+A2C,bc,50,000003720,p2,seeded,loss
+A2C,bc,51,000005036,p2,seeded,win
+A2C,bc,52,000006158,p2,seeded,loss
+A2C,bc,53,000003378,p1,seeded,win
+A2C,bc,54,000004064,p1,seeded,win
+A2C,bc,55,000006150,p2,seeded,loss
+A2C,bc,56,000004826,p2,seeded,loss
+A2C,bc,57,000000830,p2,seeded,loss
+A2C,bc,58,000000250,p1,seeded,loss
+A2C,bc,59,000003860,p2,seeded,loss
+A2C,bc,60,000002164,p1,seeded,win
+A2C,bc,61,000005584,p1,seeded,loss
+A2C,bc,62,000005932,p2,seeded,loss
+A2C,bc,63,000006043,p2,seeded,win
+A2C,bc,64,000000250,p2,seeded,loss
+A2C,bc,65,000002200,p1,seeded,win
+A2C,bc,66,000005905,p2,seeded,loss
+A2C,bc,67,000003763,p1,seeded,loss
+A2C,bc,68,000006576,p1,seeded,win
+A2C,bc,69,000000679,p2,seeded,loss
+A2C,bc,70,000001989,p1,seeded,loss
+A2C,bc,71,000006012,p1,seeded,loss
+A2C,bc,72,000006012,p2,seeded,win
+A2C,bc,73,000004145,p1,seeded,loss
+A2C,bc,74,000002522,p2,seeded,loss
+A2C,bc,75,000002231,p1,seeded,loss
+A2C,bc,76,000000929,p2,seeded,win
+A2C,bc,77,000000740,p2,seeded,win
+A2C,bc,78,000003089,p1,seeded,win
+A2C,bc,79,000001303,p2,seeded,loss
+A2C,bc,80,000005474,p2,seeded,loss
+A2C,bc,81,000000732,p1,seeded,loss
+A2C,bc,82,000002925,p2,seeded,win
+A2C,bc,83,000003226,p1,seeded,win
+A2C,bc,84,000002092,p2,seeded,win
+A2C,bc,85,000002843,p1,seeded,win
+A2C,bc,86,000006054,p2,seeded,win
+A2C,bc,87,000001583,p2,seeded,loss
+A2C,bc,88,000000147,p1,seeded,loss
+A2C,bc,89,000004720,p2,seeded,loss
+A2C,bc,90,000002097,p1,seeded,win
+A2C,bc,91,000003095,p1,seeded,loss
+A2C,bc,92,000005939,p2,seeded,win
+A2C,bc,93,000006050,p2,seeded,loss
+A2C,bc,94,000000546,p1,seeded,win
+A2C,bc,95,000005943,p2,seeded,win
+A2C,bc,96,000004247,p2,seeded,loss
+A2C,bc,97,000001663,p2,seeded,win
+A2C,bc,98,000004415,p2,seeded,win
+A2C,bc,99,000006058,p2,seeded,loss
+A2C,bc,100,000003539,p2,seeded,win
+A2C,bc,101,000004064,p2,seeded,loss
+A2C,bc,102,000005847,p1,seeded,win
+A2C,bc,103,000000800,p1,seeded,win
+A2C,bc,104,000002749,p2,seeded,loss
+A2C,bc,105,000003624,p2,seeded,win
+A2C,bc,106,000000780,p2,seeded,loss
+A2C,bc,107,000001270,p2,seeded,loss
+A2C,bc,108,000000078,p2,seeded,loss
+A2C,bc,109,000000810,p2,seeded,loss
+A2C,bc,110,000001392,p2,seeded,win
+A2C,bc,111,000006376,p1,seeded,win
+A2C,bc,112,000002424,p1,seeded,loss
+A2C,bc,113,000003748,p1,seeded,loss
+A2C,bc,114,000001968,p2,seeded,loss
+A2C,bc,115,000001740,p2,seeded,loss
+A2C,bc,116,000003116,p1,seeded,loss
+A2C,bc,117,000001614,p2,seeded,loss
+A2C,bc,118,000005139,p2,seeded,loss
+A2C,bc,119,000005644,p2,seeded,loss
+A2C,bc,120,000004306,p2,seeded,loss
+A2C,bc,121,000003564,p2,seeded,win
+A2C,bc,122,000004814,p2,seeded,win
+A2C,bc,123,000000195,p2,seeded,loss
+A2C,bc,124,000005015,p2,seeded,loss
+A2C,bc,125,000005948,p2,seeded,loss
+A2C,bc,126,000003927,p1,seeded,win
+A2C,bc,127,000000212,p1,seeded,win
+A2C,bc,128,000002826,p2,seeded,loss
+A2C,bc,129,000000808,p1,seeded,win
+A2C,bc,130,000002995,p1,seeded,loss
+A2C,bc,131,000006181,p2,seeded,win
+A2C,bc,132,000004666,p1,seeded,win
+A2C,bc,133,000000408,p2,seeded,win
+A2C,bc,134,000003763,p2,seeded,loss
+A2C,bc,135,000006395,p2,seeded,win
+A2C,bc,136,000006486,p1,seeded,loss
+A2C,bc,137,000000028,p2,seeded,loss
+A2C,bc,138,000001975,p2,seeded,loss
+A2C,bc,139,000005847,p1,seeded,loss
+A2C,bc,140,000001732,p2,seeded,loss
+A2C,bc,141,000005139,p2,seeded,loss
+A2C,bc,142,000000225,p1,seeded,loss
+A2C,bc,143,000005666,p1,seeded,win
+A2C,bc,144,000004112,p2,seeded,loss
+A2C,bc,145,000000411,p2,seeded,loss
+A2C,bc,146,000004924,p2,seeded,win
+A2C,bc,147,000000725,p2,seeded,win
+A2C,bc,148,000001114,p2,seeded,loss
+A2C,bc,149,000004056,p1,seeded,win
+A2C,bc,150,000000408,p1,seeded,loss
+A2C,bc,151,000003035,p1,seeded,loss
+A2C,bc,152,000002531,p1,seeded,loss
+A2C,bc,153,000002687,p2,seeded,loss
+A2C,bc,154,000003933,p2,seeded,win
+A2C,bc,155,000001404,p1,seeded,loss
+A2C,bc,156,000006312,p1,seeded,loss
+A2C,bc,157,000000481,p1,seeded,loss
+A2C,bc,158,000005537,p2,seeded,win
+A2C,bc,159,000005008,p2,seeded,win
+A2C,bc,160,000000762,p2,seeded,loss
+A2C,bc,161,000006495,p1,seeded,win
+A2C,bc,162,000000516,p1,seeded,loss
+A2C,bc,163,000005929,p2,seeded,loss
+A2C,bc,164,000000823,p1,seeded,win
+A2C,bc,165,000001193,p1,seeded,loss
+A2C,bc,166,000005718,p2,seeded,win
+A2C,bc,167,000003539,p1,seeded,loss
+A2C,bc,168,000005125,p1,seeded,win
+A2C,bc,169,000005372,p1,seeded,loss
+A2C,bc,170,000003957,p2,seeded,win
+A2C,bc,171,000003964,p1,seeded,win
+A2C,bc,172,000004414,p1,seeded,loss
+A2C,bc,173,000004375,p1,seeded,win
+A2C,bc,174,000004639,p2,seeded,loss
+A2C,bc,175,000003240,p2,seeded,win
+A2C,bc,176,000002918,p2,seeded,loss
+A2C,bc,177,000002587,p1,seeded,loss
+A2C,bc,178,000000857,p2,seeded,loss
+A2C,bc,179,000006370,p2,seeded,win
+A2C,bc,180,000003166,p2,seeded,loss
+A2C,bc,181,000002682,p2,seeded,loss
+A2C,bc,182,000003812,p1,seeded,loss
+A2C,bc,183,000006251,p2,seeded,loss
+A2C,bc,184,000004737,p1,seeded,win
+A2C,bc,185,000003690,p1,seeded,loss
+A2C,bc,186,000000105,p2,seeded,win
+A2C,bc,187,000000994,p1,seeded,win
+A2C,bc,188,000005642,p1,seeded,loss
+A2C,bc,189,000005245,p1,seeded,win
+A2C,bc,190,000003896,p2,seeded,loss
+A2C,bc,191,000001273,p2,seeded,loss
+A2C,bc,192,000004228,p2,seeded,loss
+A2C,bc,193,000001836,p2,seeded,loss
+A2C,bc,194,000005852,p2,seeded,win
+A2C,bc,195,000003452,p1,seeded,loss
+A2C,bc,196,000003362,p2,seeded,win
+A2C,bc,197,000005816,p2,seeded,loss
+A2C,bc,198,000005275,p2,seeded,loss
+A2C,bc,199,000005595,p2,seeded,win
+A2C,bc,200,000000483,p2,seeded,loss
+A2C,bc,201,000003887,p2,seeded,win
+A2C,bc,202,000002360,p1,seeded,win
+A2C,bc,203,000004213,p2,seeded,win
+A2C,bc,204,000003180,p2,seeded,win
+A2C,bc,205,000000618,p2,seeded,loss
+A2C,bc,206,000000593,p2,seeded,win
+A2C,bc,207,000001300,p1,seeded,loss
+A2C,bc,208,000005164,p2,seeded,loss
+A2C,bc,209,000002739,p1,seeded,loss
+A2C,bc,210,000003554,p2,seeded,win
+A2C,bc,211,000001960,p1,seeded,win
+A2C,bc,212,000000080,p2,seeded,win
+A2C,bc,213,000002164,p2,seeded,loss
+A2C,bc,214,000000011,p1,seeded,win
+A2C,bc,215,000004859,p2,seeded,win
+A2C,bc,216,000006357,p2,seeded,loss
+A2C,bc,217,000003145,p2,seeded,loss
+A2C,bc,218,000001192,p2,seeded,win
+A2C,bc,219,000001818,p2,seeded,loss
+A2C,bc,220,000003861,p2,seeded,win
+A2C,bc,221,000004686,p1,seeded,loss
+A2C,bc,222,000005347,p1,seeded,loss
+A2C,bc,223,000004472,p2,seeded,win
+A2C,bc,224,000004249,p2,seeded,loss
+A2C,bc,225,000004766,p2,seeded,win
+A2C,bc,226,000005208,p2,seeded,win
+A2C,bc,227,000005339,p1,seeded,win
+A2C,bc,228,000002140,p2,seeded,win
+A2C,bc,229,000000603,p2,seeded,loss
+A2C,bc,230,000001297,p1,seeded,win
+A2C,bc,231,000002615,p2,seeded,loss
+A2C,bc,232,000002045,p2,seeded,loss
+A2C,bc,233,000001157,p1,seeded,loss
+A2C,bc,234,000006026,p2,seeded,win
+A2C,bc,235,000002384,p1,seeded,win
+A2C,bc,236,000000595,p2,seeded,win
+A2C,bc,237,000003769,p1,seeded,win
+A2C,bc,238,000002048,p1,seeded,loss
+A2C,bc,239,000004330,p1,seeded,loss
+A2C,bc,240,000005156,p2,seeded,win
+A2C,bc,241,000005939,p1,seeded,loss
+A2C,bc,242,000003136,p1,seeded,win
+A2C,bc,243,000005316,p1,seeded,loss
+A2C,bc,244,000006370,p1,seeded,loss
+A2C,bc,245,000006475,p1,seeded,loss
+A2C,bc,246,000002834,p1,seeded,win
+A2C,bc,247,000004071,p2,seeded,win
+A2C,bc,248,000000423,p2,seeded,win
+A2C,bc,249,000002792,p2,seeded,loss
+A2C,bc,250,000005241,p1,seeded,loss
+A2C,bc,251,000001121,p2,seeded,loss
+A2C,bc,252,000004543,p2,seeded,loss
+A2C,bc,253,000001198,p1,seeded,loss
+A2C,bc,254,000003784,p1,seeded,loss
+A2C,bc,255,000002215,p2,seeded,loss
+A2C,bc,256,000005843,p2,seeded,loss
+A2C,bc,257,000003343,p2,seeded,loss
+A2C,bc,258,000000167,p1,seeded,win
+A2C,bc,259,000002572,p2,seeded,win
+A2C,bc,260,000005924,p2,seeded,loss
+A2C,bc,261,000006423,p1,seeded,loss
+A2C,bc,262,000003227,p2,seeded,win
+A2C,bc,263,000004437,p1,seeded,loss
+A2C,bc,264,000001408,p1,seeded,loss
+A2C,bc,265,000003236,p1,seeded,loss
+A2C,bc,266,000005247,p1,seeded,win
+A2C,bc,267,000000989,p2,seeded,loss
+A2C,bc,268,000002336,p2,seeded,win
+A2C,bc,269,000005724,p1,seeded,loss
+A2C,bc,270,000001078,p1,seeded,loss
+A2C,bc,271,000006439,p2,seeded,loss
+A2C,bc,272,000001261,p1,seeded,win
+A2C,bc,273,000001672,p1,seeded,loss
+A2C,bc,274,000000413,p2,seeded,loss
+A2C,bc,275,000002869,p2,seeded,win
+A2C,bc,276,000001935,p2,seeded,loss
+A2C,bc,277,000001317,p2,seeded,win
+A2C,bc,278,000000451,p2,seeded,loss
+A2C,bc,279,000000999,p1,seeded,win
+A2C,bc,280,000005128,p2,seeded,loss
+A2C,bc,281,000000209,p1,seeded,win
+A2C,bc,282,000003597,p2,seeded,win
+A2C,bc,283,000001661,p2,seeded,win
+A2C,bc,284,000003213,p2,seeded,loss
+A2C,bc,285,000003143,p1,seeded,win
+A2C,bc,286,000003943,p1,seeded,loss
+A2C,bc,287,000005708,p2,seeded,loss
+A2C,bc,288,000002963,p2,seeded,loss
+A2C,bc,289,000002238,p2,seeded,loss
+A2C,bc,290,000003502,p1,seeded,win
+A2C,bc,291,000000631,p1,seeded,win
+A2C,bc,292,000006552,p2,seeded,loss
+A2C,bc,293,000001162,p2,seeded,loss
+A2C,bc,294,000001400,p2,seeded,win
+A2C,bc,295,000002219,p1,seeded,loss
+A2C,bc,296,000001015,p2,seeded,loss
+A2C,bc,297,000002457,p1,seeded,win
+A2C,bc,298,000006526,p2,seeded,loss
+A2C,bc,299,000004084,p2,seeded,win
+A2C,bc,300,000000567,p2,seeded,loss
+A2C,bc,301,000003123,p1,seeded,loss
+A2C,bc,302,000003973,p2,seeded,loss
+A2C,bc,303,000005433,p1,seeded,loss
+A2C,bc,304,000003534,p2,seeded,win
+A2C,bc,305,000004213,p2,seeded,loss
+A2C,bc,306,000004099,p1,seeded,win
+A2C,bc,307,000006220,p2,seeded,win
+A2C,bc,308,000001729,p2,seeded,loss
+A2C,bc,309,000001278,p1,seeded,win
+A2C,bc,310,000001616,p2,seeded,win
+A2C,bc,311,000004574,p1,seeded,loss
+A2C,bc,312,000000195,p2,seeded,win
+A2C,bc,313,000004153,p2,seeded,loss
+A2C,bc,314,000006140,p2,seeded,win
+A2C,bc,315,000001890,p2,seeded,loss
+A2C,bc,316,000000110,p2,seeded,win
+A2C,bc,317,000002569,p2,seeded,loss
+A2C,bc,318,000001408,p2,seeded,win
+A2C,bc,319,000005413,p1,seeded,loss
+A2C,bc,320,000003886,p2,seeded,loss
+A2C,bc,321,000004990,p2,seeded,win
+A2C,bc,322,000001155,p1,seeded,win
+A2C,bc,323,000004199,p1,seeded,win
+A2C,bc,324,000006416,p1,seeded,win
+A2C,bc,325,000000180,p1,seeded,loss
+A2C,bc,326,000002864,p1,seeded,win
+A2C,bc,327,000005127,p2,seeded,win
+A2C,bc,328,000003610,p2,seeded,loss
+A2C,bc,329,000002396,p1,seeded,loss
+A2C,bc,330,000000262,p2,seeded,loss
+A2C,bc,331,000001209,p1,seeded,win
+A2C,bc,332,000005590,p1,seeded,win
+A2C,bc,333,000003891,p2,seeded,loss
+A2C,bc,334,000001741,p1,seeded,loss
+A2C,bc,335,000001522,p1,seeded,win
+A2C,bc,336,000004996,p2,seeded,win
+A2C,bc,337,000004306,p1,seeded,win
+A2C,bc,338,000000593,p2,seeded,loss
+A2C,bc,339,000000297,p1,seeded,win
+A2C,bc,340,000000687,p2,seeded,loss
+A2C,bc,341,000005918,p2,seeded,loss
+A2C,bc,342,000003769,p2,seeded,loss
+A2C,bc,343,000000277,p2,seeded,loss
+A2C,bc,344,000002261,p2,seeded,win
+A2C,bc,345,000003849,p2,seeded,win
+A2C,bc,346,000000776,p1,seeded,loss
+A2C,bc,347,000002532,p1,seeded,loss
+A2C,bc,348,000003263,p1,seeded,loss
+A2C,bc,349,000003646,p1,seeded,win
+A2C,bc,350,000004462,p2,seeded,win
+A2C,bc,351,000001297,p2,seeded,win
+A2C,bc,352,000003524,p1,seeded,loss
+A2C,bc,353,000001900,p2,seeded,win
+A2C,bc,354,000002843,p2,seeded,loss
+A2C,bc,355,000006546,p1,seeded,loss
+A2C,bc,356,000000292,p1,seeded,loss
+A2C,bc,357,000001698,p1,seeded,loss
+A2C,bc,358,000003195,p2,seeded,loss
+A2C,bc,359,000000135,p1,seeded,loss
+A2C,bc,360,000005124,p2,seeded,win
+A2C,bc,361,000002936,p1,seeded,loss
+A2C,bc,362,000003238,p1,seeded,loss
+A2C,bc,363,000001018,p2,seeded,win
+A2C,bc,364,000000814,p1,seeded,win
+A2C,bc,365,000001116,p2,seeded,win
+A2C,bc,366,000000384,p1,seeded,loss
+A2C,bc,367,000003143,p1,seeded,win
+A2C,bc,368,000006515,p1,seeded,win
+A2C,bc,369,000003543,p2,seeded,win
+A2C,bc,370,000004562,p2,seeded,win
+A2C,bc,371,000005903,p1,seeded,win
+A2C,bc,372,000001392,p2,seeded,loss
+A2C,bc,373,000001099,p2,seeded,win
+A2C,bc,374,000003343,p1,seeded,loss
+A2C,bc,375,000003693,p2,seeded,win
+A2C,bc,376,000004825,p1,seeded,loss
+A2C,bc,377,000004018,p1,seeded,win
+A2C,bc,378,000002125,p2,seeded,win
+A2C,bc,379,000002547,p2,seeded,loss
+A2C,bc,380,000000811,p1,seeded,win
+A2C,bc,381,000003766,p2,seeded,loss
+A2C,bc,382,000000297,p1,seeded,win
+A2C,bc,383,000003556,p1,seeded,loss
+A2C,bc,384,000002062,p1,seeded,win
+A2C,bc,385,000005774,p1,seeded,loss
+A2C,bc,386,000004450,p1,seeded,loss
+A2C,bc,387,000004780,p1,seeded,loss
+A2C,bc,388,000000073,p1,seeded,win
+A2C,bc,389,000002152,p1,seeded,win
+A2C,bc,390,000001931,p2,seeded,loss
+A2C,bc,391,000002154,p1,seeded,win
+A2C,bc,392,000005621,p1,seeded,win
+A2C,bc,393,000002526,p1,seeded,loss
+A2C,bc,394,000003557,p2,seeded,win
+A2C,bc,395,000006037,p1,seeded,win
+A2C,bc,396,000001847,p1,seeded,loss
+A2C,bc,397,000005571,p1,seeded,loss
+A2C,bc,398,000005524,p2,seeded,win
+A2C,bc,399,000006082,p2,seeded,loss
+A2C,bc,400,000003872,p1,seeded,loss
+A2C,bc,401,000005684,p2,seeded,win
+A2C,bc,402,000002978,p1,seeded,win
+A2C,bc,403,000002191,p1,seeded,win
+A2C,bc,404,000005664,p1,seeded,win
+A2C,bc,405,000004600,p2,seeded,loss
+A2C,bc,406,000004137,p1,seeded,loss
+A2C,bc,407,000002301,p1,seeded,loss
+A2C,bc,408,000004626,p2,seeded,win
+A2C,bc,409,000001612,p1,seeded,loss
+A2C,bc,410,000004780,p1,seeded,loss
+A2C,bc,411,000002755,p1,seeded,loss
+A2C,bc,412,000004774,p2,seeded,win
+A2C,bc,413,000003653,p1,seeded,win
+A2C,bc,414,000006486,p1,seeded,win
+A2C,bc,415,000004679,p2,seeded,win
+A2C,bc,416,000001840,p1,seeded,win
+A2C,bc,417,000002106,p2,seeded,loss
+A2C,bc,418,000000504,p1,seeded,win
+A2C,bc,419,000003638,p2,seeded,loss
+A2C,bc,420,000001629,p2,seeded,loss
+A2C,bc,421,000001756,p1,seeded,loss
+A2C,bc,422,000003356,p2,seeded,win
+A2C,bc,423,000000266,p2,seeded,loss
+A2C,bc,424,000004216,p2,seeded,loss
+A2C,bc,425,000002862,p1,seeded,loss
+A2C,bc,426,000000952,p2,seeded,loss
+A2C,bc,427,000006573,p2,seeded,loss
+A2C,bc,428,000003653,p2,seeded,loss
+A2C,bc,429,000001059,p2,seeded,win
+A2C,bc,430,000001452,p2,seeded,loss
+A2C,bc,431,000003635,p1,seeded,loss
+A2C,bc,432,000003341,p2,seeded,win
+A2C,bc,433,000003563,p1,seeded,win
+A2C,bc,434,000005103,p1,seeded,win
+A2C,bc,435,000002233,p2,seeded,loss
+A2C,bc,436,000004082,p1,seeded,loss
+A2C,bc,437,000001026,p1,seeded,win
+A2C,bc,438,000005700,p2,seeded,loss
+A2C,bc,439,000006048,p2,seeded,win
+A2C,bc,440,000001605,p2,seeded,win
+A2C,bc,441,000001279,p1,seeded,win
+A2C,bc,442,000000670,p1,seeded,win
+A2C,bc,443,000002154,p1,seeded,win
+A2C,bc,444,000002547,p2,seeded,win
+A2C,bc,445,000002550,p2,seeded,loss
+A2C,bc,446,000000890,p2,seeded,loss
+A2C,bc,447,000006463,p2,seeded,win
+A2C,bc,448,000003294,p1,seeded,win
+A2C,bc,449,000004666,p2,seeded,loss
+A2C,bc,450,000000292,p1,seeded,loss
+A2C,bc,451,000003238,p1,seeded,loss
+A2C,bc,452,000001583,p2,seeded,loss
+A2C,bc,453,000003046,p1,seeded,win
+A2C,bc,454,000005241,p1,seeded,loss
+A2C,bc,455,000003035,p1,seeded,loss
+A2C,bc,456,000004620,p1,seeded,loss
+A2C,bc,457,000003653,p1,seeded,win
+A2C,bc,458,000003692,p2,seeded,loss
+A2C,bc,459,000004977,p2,seeded,win
+A2C,bc,460,000002710,p1,seeded,win
+A2C,bc,461,000006508,p2,seeded,loss
+A2C,bc,462,000002132,p2,seeded,win
+A2C,bc,463,000002825,p2,seeded,win
+A2C,bc,464,000001771,p2,seeded,loss
+A2C,bc,465,000003323,p2,seeded,win
+A2C,bc,466,000000154,p1,seeded,win
+A2C,bc,467,000002457,p2,seeded,win
+A2C,bc,468,000000901,p2,seeded,win
+A2C,bc,469,000000023,p2,seeded,loss
+A2C,bc,470,000004865,p1,seeded,loss
+A2C,bc,471,000003674,p1,seeded,loss
+A2C,bc,472,000003653,p2,seeded,loss
+A2C,bc,473,000004306,p2,seeded,loss
+A2C,bc,474,000003422,p2,seeded,win
+A2C,bc,475,000005595,p1,seeded,loss
+A2C,bc,476,000003639,p1,seeded,win
+A2C,bc,477,000001688,p2,seeded,loss
+A2C,bc,478,000002804,p1,seeded,win
+A2C,bc,479,000002777,p1,seeded,loss
+A2C,bc,480,000003709,p2,seeded,loss
+A2C,bc,481,000000818,p2,seeded,loss
+A2C,bc,482,000000297,p2,seeded,loss
+A2C,bc,483,000002419,p1,seeded,loss
+A2C,bc,484,000006090,p1,seeded,win
+A2C,bc,485,000005802,p2,seeded,loss
+A2C,bc,486,000004693,p2,seeded,loss
+A2C,bc,487,000001133,p2,seeded,win
+A2C,bc,488,000005867,p1,seeded,win
+A2C,bc,489,000006164,p2,seeded,win
+A2C,bc,490,000000168,p1,seeded,win
+A2C,bc,491,000004628,p2,seeded,loss
+A2C,bc,492,000006352,p2,seeded,loss
+A2C,bc,493,000006150,p2,seeded,loss
+A2C,bc,494,000001046,p2,seeded,loss
+A2C,bc,495,000000231,p2,seeded,loss
+A2C,bc,496,000002065,p2,seeded,win
+A2C,bc,497,000002360,p1,seeded,win
+A2C,bc,498,000006281,p2,seeded,loss
+A2C,bc,499,000003860,p2,seeded,loss
+A2C,bc,500,000002178,p2,seeded,loss
+A2C,sh,1,000006343,p2,seeded,win
+A2C,sh,2,000004397,p1,seeded,loss
+A2C,sh,3,000004081,p1,seeded,win
+A2C,sh,4,000003028,p2,seeded,win
+A2C,sh,5,000002328,p2,seeded,loss
+A2C,sh,6,000005887,p2,seeded,loss
+A2C,sh,7,000005918,p2,seeded,win
+A2C,sh,8,000002942,p1,seeded,loss
+A2C,sh,9,000005579,p2,seeded,loss
+A2C,sh,10,000003646,p2,seeded,loss
+A2C,sh,11,000001616,p1,seeded,loss
+A2C,sh,12,000001549,p1,seeded,loss
+A2C,sh,13,000005256,p2,seeded,loss
+A2C,sh,14,000001822,p2,seeded,loss
+A2C,sh,15,000005771,p2,seeded,loss
+A2C,sh,16,000000617,p2,seeded,win
+A2C,sh,17,000003178,p2,seeded,win
+A2C,sh,18,000005212,p1,seeded,win
+A2C,sh,19,000001239,p1,seeded,loss
+A2C,sh,20,000005206,p1,seeded,win
+A2C,sh,21,000003896,p2,seeded,loss
+A2C,sh,22,000003598,p1,seeded,win
+A2C,sh,23,000000431,p2,seeded,win
+A2C,sh,24,000004999,p1,seeded,win
+A2C,sh,25,000000168,p1,seeded,loss
+A2C,sh,26,000004771,p1,seeded,loss
+A2C,sh,27,000000015,p2,seeded,loss
+A2C,sh,28,000002241,p2,seeded,loss
+A2C,sh,29,000005815,p1,seeded,win
+A2C,sh,30,000001270,p1,seeded,loss
+A2C,sh,31,000000776,p2,seeded,win
+A2C,sh,32,000005007,p1,seeded,win
+A2C,sh,33,000005014,p1,seeded,loss
+A2C,sh,34,000000772,p1,seeded,win
+A2C,sh,35,000001218,p1,seeded,win
+A2C,sh,36,000005025,p1,seeded,win
+A2C,sh,37,000001962,p2,seeded,loss
+A2C,sh,38,000003301,p1,seeded,loss
+A2C,sh,39,000006320,p2,seeded,loss
+A2C,sh,40,000000857,p2,seeded,loss
+A2C,sh,41,000002231,p2,seeded,win
+A2C,sh,42,000001052,p2,seeded,loss
+A2C,sh,43,000000170,p2,seeded,win
+A2C,sh,44,000002247,p1,seeded,win
+A2C,sh,45,000005667,p2,seeded,loss
+A2C,sh,46,000000163,p2,seeded,win
+A2C,sh,47,000001121,p2,seeded,loss
+A2C,sh,48,000001603,p1,seeded,loss
+A2C,sh,49,000000533,p1,seeded,loss
+A2C,sh,50,000003720,p2,seeded,loss
+A2C,sh,51,000005036,p2,seeded,win
+A2C,sh,52,000006158,p2,seeded,loss
+A2C,sh,53,000003378,p1,seeded,loss
+A2C,sh,54,000004064,p1,seeded,win
+A2C,sh,55,000006150,p2,seeded,loss
+A2C,sh,56,000004826,p2,seeded,loss
+A2C,sh,57,000000830,p2,seeded,loss
+A2C,sh,58,000000250,p1,seeded,loss
+A2C,sh,59,000003860,p2,seeded,win
+A2C,sh,60,000002164,p1,seeded,win
+A2C,sh,61,000005584,p1,seeded,loss
+A2C,sh,62,000005932,p2,seeded,loss
+A2C,sh,63,000006043,p2,seeded,win
+A2C,sh,64,000000250,p2,seeded,loss
+A2C,sh,65,000002200,p1,seeded,win
+A2C,sh,66,000005905,p2,seeded,loss
+A2C,sh,67,000003763,p1,seeded,win
+A2C,sh,68,000006576,p1,seeded,loss
+A2C,sh,69,000000679,p2,seeded,win
+A2C,sh,70,000001989,p1,seeded,loss
+A2C,sh,71,000006012,p1,seeded,loss
+A2C,sh,72,000006012,p2,seeded,win
+A2C,sh,73,000004145,p1,seeded,win
+A2C,sh,74,000002522,p2,seeded,loss
+A2C,sh,75,000002231,p1,seeded,loss
+A2C,sh,76,000000929,p2,seeded,win
+A2C,sh,77,000000740,p2,seeded,win
+A2C,sh,78,000003089,p1,seeded,loss
+A2C,sh,79,000001303,p2,seeded,loss
+A2C,sh,80,000005474,p2,seeded,win
+A2C,sh,81,000000732,p1,seeded,loss
+A2C,sh,82,000002925,p2,seeded,win
+A2C,sh,83,000003226,p1,seeded,win
+A2C,sh,84,000002092,p2,seeded,win
+A2C,sh,85,000002843,p1,seeded,loss
+A2C,sh,86,000006054,p2,seeded,win
+A2C,sh,87,000001583,p2,seeded,loss
+A2C,sh,88,000000147,p1,seeded,loss
+A2C,sh,89,000004720,p2,seeded,win
+A2C,sh,90,000002097,p1,seeded,win
+A2C,sh,91,000003095,p1,seeded,loss
+A2C,sh,92,000005939,p2,seeded,win
+A2C,sh,93,000006050,p2,seeded,loss
+A2C,sh,94,000000546,p1,seeded,win
+A2C,sh,95,000005943,p2,seeded,win
+A2C,sh,96,000004247,p2,seeded,win
+A2C,sh,97,000001663,p2,seeded,win
+A2C,sh,98,000004415,p2,seeded,loss
+A2C,sh,99,000006058,p2,seeded,loss
+A2C,sh,100,000003539,p2,seeded,loss
+A2C,sh,101,000004064,p2,seeded,loss
+A2C,sh,102,000005847,p1,seeded,loss
+A2C,sh,103,000000800,p1,seeded,loss
+A2C,sh,104,000002749,p2,seeded,win
+A2C,sh,105,000003624,p2,seeded,win
+A2C,sh,106,000000780,p2,seeded,loss
+A2C,sh,107,000001270,p2,seeded,win
+A2C,sh,108,000000078,p2,seeded,loss
+A2C,sh,109,000000810,p2,seeded,win
+A2C,sh,110,000001392,p2,seeded,win
+A2C,sh,111,000006376,p1,seeded,win
+A2C,sh,112,000002424,p1,seeded,loss
+A2C,sh,113,000003748,p1,seeded,loss
+A2C,sh,114,000001968,p2,seeded,loss
+A2C,sh,115,000001740,p2,seeded,loss
+A2C,sh,116,000003116,p1,seeded,loss
+A2C,sh,117,000001614,p2,seeded,loss
+A2C,sh,118,000005139,p2,seeded,loss
+A2C,sh,119,000005644,p2,seeded,loss
+A2C,sh,120,000004306,p2,seeded,loss
+A2C,sh,121,000003564,p2,seeded,win
+A2C,sh,122,000004814,p2,seeded,loss
+A2C,sh,123,000000195,p2,seeded,loss
+A2C,sh,124,000005015,p2,seeded,win
+A2C,sh,125,000005948,p2,seeded,win
+A2C,sh,126,000003927,p1,seeded,win
+A2C,sh,127,000000212,p1,seeded,win
+A2C,sh,128,000002826,p2,seeded,loss
+A2C,sh,129,000000808,p1,seeded,win
+A2C,sh,130,000002995,p1,seeded,win
+A2C,sh,131,000006181,p2,seeded,win
+A2C,sh,132,000004666,p1,seeded,win
+A2C,sh,133,000000408,p2,seeded,win
+A2C,sh,134,000003763,p2,seeded,win
+A2C,sh,135,000006395,p2,seeded,loss
+A2C,sh,136,000006486,p1,seeded,win
+A2C,sh,137,000000028,p2,seeded,loss
+A2C,sh,138,000001975,p2,seeded,win
+A2C,sh,139,000005847,p1,seeded,win
+A2C,sh,140,000001732,p2,seeded,loss
+A2C,sh,141,000005139,p2,seeded,loss
+A2C,sh,142,000000225,p1,seeded,loss
+A2C,sh,143,000005666,p1,seeded,loss
+A2C,sh,144,000004112,p2,seeded,loss
+A2C,sh,145,000000411,p2,seeded,win
+A2C,sh,146,000004924,p2,seeded,loss
+A2C,sh,147,000000725,p2,seeded,win
+A2C,sh,148,000001114,p2,seeded,loss
+A2C,sh,149,000004056,p1,seeded,win
+A2C,sh,150,000000408,p1,seeded,loss
+A2C,sh,151,000003035,p1,seeded,loss
+A2C,sh,152,000002531,p1,seeded,loss
+A2C,sh,153,000002687,p2,seeded,win
+A2C,sh,154,000003933,p2,seeded,win
+A2C,sh,155,000001404,p1,seeded,loss
+A2C,sh,156,000006312,p1,seeded,loss
+A2C,sh,157,000000481,p1,seeded,loss
+A2C,sh,158,000005537,p2,seeded,win
+A2C,sh,159,000005008,p2,seeded,loss
+A2C,sh,160,000000762,p2,seeded,loss
+A2C,sh,161,000006495,p1,seeded,loss
+A2C,sh,162,000000516,p1,seeded,loss
+A2C,sh,163,000005929,p2,seeded,loss
+A2C,sh,164,000000823,p1,seeded,win
+A2C,sh,165,000001193,p1,seeded,loss
+A2C,sh,166,000005718,p2,seeded,win
+A2C,sh,167,000003539,p1,seeded,loss
+A2C,sh,168,000005125,p1,seeded,win
+A2C,sh,169,000005372,p1,seeded,loss
+A2C,sh,170,000003957,p2,seeded,win
+A2C,sh,171,000003964,p1,seeded,win
+A2C,sh,172,000004414,p1,seeded,loss
+A2C,sh,173,000004375,p1,seeded,loss
+A2C,sh,174,000004639,p2,seeded,win
+A2C,sh,175,000003240,p2,seeded,win
+A2C,sh,176,000002918,p2,seeded,loss
+A2C,sh,177,000002587,p1,seeded,win
+A2C,sh,178,000000857,p2,seeded,loss
+A2C,sh,179,000006370,p2,seeded,win
+A2C,sh,180,000003166,p2,seeded,loss
+A2C,sh,181,000002682,p2,seeded,loss
+A2C,sh,182,000003812,p1,seeded,loss
+A2C,sh,183,000006251,p2,seeded,loss
+A2C,sh,184,000004737,p1,seeded,win
+A2C,sh,185,000003690,p1,seeded,win
+A2C,sh,186,000000105,p2,seeded,win
+A2C,sh,187,000000994,p1,seeded,win
+A2C,sh,188,000005642,p1,seeded,loss
+A2C,sh,189,000005245,p1,seeded,loss
+A2C,sh,190,000003896,p2,seeded,loss
+A2C,sh,191,000001273,p2,seeded,loss
+A2C,sh,192,000004228,p2,seeded,loss
+A2C,sh,193,000001836,p2,seeded,loss
+A2C,sh,194,000005852,p2,seeded,loss
+A2C,sh,195,000003452,p1,seeded,loss
+A2C,sh,196,000003362,p2,seeded,loss
+A2C,sh,197,000005816,p2,seeded,loss
+A2C,sh,198,000005275,p2,seeded,loss
+A2C,sh,199,000005595,p2,seeded,win
+A2C,sh,200,000000483,p2,seeded,loss
+A2C,sh,201,000003887,p2,seeded,loss
+A2C,sh,202,000002360,p1,seeded,win
+A2C,sh,203,000004213,p2,seeded,loss
+A2C,sh,204,000003180,p2,seeded,win
+A2C,sh,205,000000618,p2,seeded,win
+A2C,sh,206,000000593,p2,seeded,loss
+A2C,sh,207,000001300,p1,seeded,win
+A2C,sh,208,000005164,p2,seeded,loss
+A2C,sh,209,000002739,p1,seeded,loss
+A2C,sh,210,000003554,p2,seeded,win
+A2C,sh,211,000001960,p1,seeded,win
+A2C,sh,212,000000080,p2,seeded,win
+A2C,sh,213,000002164,p2,seeded,loss
+A2C,sh,214,000000011,p1,seeded,win
+A2C,sh,215,000004859,p2,seeded,win
+A2C,sh,216,000006357,p2,seeded,loss
+A2C,sh,217,000003145,p2,seeded,loss
+A2C,sh,218,000001192,p2,seeded,win
+A2C,sh,219,000001818,p2,seeded,loss
+A2C,sh,220,000003861,p2,seeded,win
+A2C,sh,221,000004686,p1,seeded,loss
+A2C,sh,222,000005347,p1,seeded,loss
+A2C,sh,223,000004472,p2,seeded,win
+A2C,sh,224,000004249,p2,seeded,win
+A2C,sh,225,000004766,p2,seeded,win
+A2C,sh,226,000005208,p2,seeded,win
+A2C,sh,227,000005339,p1,seeded,win
+A2C,sh,228,000002140,p2,seeded,win
+A2C,sh,229,000000603,p2,seeded,loss
+A2C,sh,230,000001297,p1,seeded,win
+A2C,sh,231,000002615,p2,seeded,loss
+A2C,sh,232,000002045,p2,seeded,loss
+A2C,sh,233,000001157,p1,seeded,loss
+A2C,sh,234,000006026,p2,seeded,loss
+A2C,sh,235,000002384,p1,seeded,win
+A2C,sh,236,000000595,p2,seeded,win
+A2C,sh,237,000003769,p1,seeded,win
+A2C,sh,238,000002048,p1,seeded,loss
+A2C,sh,239,000004330,p1,seeded,loss
+A2C,sh,240,000005156,p2,seeded,win
+A2C,sh,241,000005939,p1,seeded,loss
+A2C,sh,242,000003136,p1,seeded,win
+A2C,sh,243,000005316,p1,seeded,loss
+A2C,sh,244,000006370,p1,seeded,loss
+A2C,sh,245,000006475,p1,seeded,loss
+A2C,sh,246,000002834,p1,seeded,win
+A2C,sh,247,000004071,p2,seeded,win
+A2C,sh,248,000000423,p2,seeded,win
+A2C,sh,249,000002792,p2,seeded,loss
+A2C,sh,250,000005241,p1,seeded,loss
+A2C,sh,251,000001121,p2,seeded,loss
+A2C,sh,252,000004543,p2,seeded,loss
+A2C,sh,253,000001198,p1,seeded,loss
+A2C,sh,254,000003784,p1,seeded,loss
+A2C,sh,255,000002215,p2,seeded,loss
+A2C,sh,256,000005843,p2,seeded,loss
+A2C,sh,257,000003343,p2,seeded,win
+A2C,sh,258,000000167,p1,seeded,win
+A2C,sh,259,000002572,p2,seeded,win
+A2C,sh,260,000005924,p2,seeded,loss
+A2C,sh,261,000006423,p1,seeded,win
+A2C,sh,262,000003227,p2,seeded,win
+A2C,sh,263,000004437,p1,seeded,win
+A2C,sh,264,000001408,p1,seeded,loss
+A2C,sh,265,000003236,p1,seeded,loss
+A2C,sh,266,000005247,p1,seeded,loss
+A2C,sh,267,000000989,p2,seeded,win
+A2C,sh,268,000002336,p2,seeded,win
+A2C,sh,269,000005724,p1,seeded,loss
+A2C,sh,270,000001078,p1,seeded,loss
+A2C,sh,271,000006439,p2,seeded,loss
+A2C,sh,272,000001261,p1,seeded,win
+A2C,sh,273,000001672,p1,seeded,loss
+A2C,sh,274,000000413,p2,seeded,loss
+A2C,sh,275,000002869,p2,seeded,win
+A2C,sh,276,000001935,p2,seeded,loss
+A2C,sh,277,000001317,p2,seeded,win
+A2C,sh,278,000000451,p2,seeded,loss
+A2C,sh,279,000000999,p1,seeded,win
+A2C,sh,280,000005128,p2,seeded,loss
+A2C,sh,281,000000209,p1,seeded,win
+A2C,sh,282,000003597,p2,seeded,win
+A2C,sh,283,000001661,p2,seeded,win
+A2C,sh,284,000003213,p2,seeded,win
+A2C,sh,285,000003143,p1,seeded,loss
+A2C,sh,286,000003943,p1,seeded,loss
+A2C,sh,287,000005708,p2,seeded,loss
+A2C,sh,288,000002963,p2,seeded,win
+A2C,sh,289,000002238,p2,seeded,loss
+A2C,sh,290,000003502,p1,seeded,loss
+A2C,sh,291,000000631,p1,seeded,win
+A2C,sh,292,000006552,p2,seeded,loss
+A2C,sh,293,000001162,p2,seeded,loss
+A2C,sh,294,000001400,p2,seeded,win
+A2C,sh,295,000002219,p1,seeded,loss
+A2C,sh,296,000001015,p2,seeded,loss
+A2C,sh,297,000002457,p1,seeded,loss
+A2C,sh,298,000006526,p2,seeded,loss
+A2C,sh,299,000004084,p2,seeded,win
+A2C,sh,300,000000567,p2,seeded,win
+A2C,sh,301,000003123,p1,seeded,loss
+A2C,sh,302,000003973,p2,seeded,loss
+A2C,sh,303,000005433,p1,seeded,loss
+A2C,sh,304,000003534,p2,seeded,win
+A2C,sh,305,000004213,p2,seeded,loss
+A2C,sh,306,000004099,p1,seeded,win
+A2C,sh,307,000006220,p2,seeded,win
+A2C,sh,308,000001729,p2,seeded,loss
+A2C,sh,309,000001278,p1,seeded,loss
+A2C,sh,310,000001616,p2,seeded,win
+A2C,sh,311,000004574,p1,seeded,loss
+A2C,sh,312,000000195,p2,seeded,loss
+A2C,sh,313,000004153,p2,seeded,loss
+A2C,sh,314,000006140,p2,seeded,loss
+A2C,sh,315,000001890,p2,seeded,loss
+A2C,sh,316,000000110,p2,seeded,win
+A2C,sh,317,000002569,p2,seeded,loss
+A2C,sh,318,000001408,p2,seeded,loss
+A2C,sh,319,000005413,p1,seeded,win
+A2C,sh,320,000003886,p2,seeded,loss
+A2C,sh,321,000004990,p2,seeded,loss
+A2C,sh,322,000001155,p1,seeded,loss
+A2C,sh,323,000004199,p1,seeded,loss
+A2C,sh,324,000006416,p1,seeded,win
+A2C,sh,325,000000180,p1,seeded,win
+A2C,sh,326,000002864,p1,seeded,win
+A2C,sh,327,000005127,p2,seeded,win
+A2C,sh,328,000003610,p2,seeded,loss
+A2C,sh,329,000002396,p1,seeded,loss
+A2C,sh,330,000000262,p2,seeded,win
+A2C,sh,331,000001209,p1,seeded,win
+A2C,sh,332,000005590,p1,seeded,win
+A2C,sh,333,000003891,p2,seeded,win
+A2C,sh,334,000001741,p1,seeded,loss
+A2C,sh,335,000001522,p1,seeded,win
+A2C,sh,336,000004996,p2,seeded,win
+A2C,sh,337,000004306,p1,seeded,win
+A2C,sh,338,000000593,p2,seeded,loss
+A2C,sh,339,000000297,p1,seeded,win
+A2C,sh,340,000000687,p2,seeded,loss
+A2C,sh,341,000005918,p2,seeded,win
+A2C,sh,342,000003769,p2,seeded,loss
+A2C,sh,343,000000277,p2,seeded,loss
+A2C,sh,344,000002261,p2,seeded,win
+A2C,sh,345,000003849,p2,seeded,loss
+A2C,sh,346,000000776,p1,seeded,loss
+A2C,sh,347,000002532,p1,seeded,loss
+A2C,sh,348,000003263,p1,seeded,loss
+A2C,sh,349,000003646,p1,seeded,win
+A2C,sh,350,000004462,p2,seeded,loss
+A2C,sh,351,000001297,p2,seeded,loss
+A2C,sh,352,000003524,p1,seeded,loss
+A2C,sh,353,000001900,p2,seeded,win
+A2C,sh,354,000002843,p2,seeded,loss
+A2C,sh,355,000006546,p1,seeded,loss
+A2C,sh,356,000000292,p1,seeded,loss
+A2C,sh,357,000001698,p1,seeded,loss
+A2C,sh,358,000003195,p2,seeded,loss
+A2C,sh,359,000000135,p1,seeded,loss
+A2C,sh,360,000005124,p2,seeded,loss
+A2C,sh,361,000002936,p1,seeded,loss
+A2C,sh,362,000003238,p1,seeded,loss
+A2C,sh,363,000001018,p2,seeded,loss
+A2C,sh,364,000000814,p1,seeded,win
+A2C,sh,365,000001116,p2,seeded,loss
+A2C,sh,366,000000384,p1,seeded,loss
+A2C,sh,367,000003143,p1,seeded,loss
+A2C,sh,368,000006515,p1,seeded,win
+A2C,sh,369,000003543,p2,seeded,loss
+A2C,sh,370,000004562,p2,seeded,win
+A2C,sh,371,000005903,p1,seeded,win
+A2C,sh,372,000001392,p2,seeded,win
+A2C,sh,373,000001099,p2,seeded,loss
+A2C,sh,374,000003343,p1,seeded,loss
+A2C,sh,375,000003693,p2,seeded,loss
+A2C,sh,376,000004825,p1,seeded,loss
+A2C,sh,377,000004018,p1,seeded,win
+A2C,sh,378,000002125,p2,seeded,win
+A2C,sh,379,000002547,p2,seeded,win
+A2C,sh,380,000000811,p1,seeded,loss
+A2C,sh,381,000003766,p2,seeded,loss
+A2C,sh,382,000000297,p1,seeded,win
+A2C,sh,383,000003556,p1,seeded,loss
+A2C,sh,384,000002062,p1,seeded,win
+A2C,sh,385,000005774,p1,seeded,loss
+A2C,sh,386,000004450,p1,seeded,loss
+A2C,sh,387,000004780,p1,seeded,loss
+A2C,sh,388,000000073,p1,seeded,win
+A2C,sh,389,000002152,p1,seeded,win
+A2C,sh,390,000001931,p2,seeded,loss
+A2C,sh,391,000002154,p1,seeded,win
+A2C,sh,392,000005621,p1,seeded,loss
+A2C,sh,393,000002526,p1,seeded,loss
+A2C,sh,394,000003557,p2,seeded,win
+A2C,sh,395,000006037,p1,seeded,win
+A2C,sh,396,000001847,p1,seeded,loss
+A2C,sh,397,000005571,p1,seeded,loss
+A2C,sh,398,000005524,p2,seeded,win
+A2C,sh,399,000006082,p2,seeded,win
+A2C,sh,400,000003872,p1,seeded,loss
+A2C,sh,401,000005684,p2,seeded,win
+A2C,sh,402,000002978,p1,seeded,win
+A2C,sh,403,000002191,p1,seeded,win
+A2C,sh,404,000005664,p1,seeded,win
+A2C,sh,405,000004600,p2,seeded,win
+A2C,sh,406,000004137,p1,seeded,loss
+A2C,sh,407,000002301,p1,seeded,loss
+A2C,sh,408,000004626,p2,seeded,win
+A2C,sh,409,000001612,p1,seeded,loss
+A2C,sh,410,000004780,p1,seeded,loss
+A2C,sh,411,000002755,p1,seeded,loss
+A2C,sh,412,000004774,p2,seeded,loss
+A2C,sh,413,000003653,p1,seeded,win
+A2C,sh,414,000006486,p1,seeded,win
+A2C,sh,415,000004679,p2,seeded,win
+A2C,sh,416,000001840,p1,seeded,loss
+A2C,sh,417,000002106,p2,seeded,loss
+A2C,sh,418,000000504,p1,seeded,win
+A2C,sh,419,000003638,p2,seeded,loss
+A2C,sh,420,000001629,p2,seeded,loss
+A2C,sh,421,000001756,p1,seeded,win
+A2C,sh,422,000003356,p2,seeded,win
+A2C,sh,423,000000266,p2,seeded,loss
+A2C,sh,424,000004216,p2,seeded,win
+A2C,sh,425,000002862,p1,seeded,loss
+A2C,sh,426,000000952,p2,seeded,loss
+A2C,sh,427,000006573,p2,seeded,loss
+A2C,sh,428,000003653,p2,seeded,loss
+A2C,sh,429,000001059,p2,seeded,win
+A2C,sh,430,000001452,p2,seeded,loss
+A2C,sh,431,000003635,p1,seeded,loss
+A2C,sh,432,000003341,p2,seeded,win
+A2C,sh,433,000003563,p1,seeded,win
+A2C,sh,434,000005103,p1,seeded,win
+A2C,sh,435,000002233,p2,seeded,win
+A2C,sh,436,000004082,p1,seeded,loss
+A2C,sh,437,000001026,p1,seeded,win
+A2C,sh,438,000005700,p2,seeded,loss
+A2C,sh,439,000006048,p2,seeded,win
+A2C,sh,440,000001605,p2,seeded,loss
+A2C,sh,441,000001279,p1,seeded,loss
+A2C,sh,442,000000670,p1,seeded,win
+A2C,sh,443,000002154,p1,seeded,win
+A2C,sh,444,000002547,p2,seeded,win
+A2C,sh,445,000002550,p2,seeded,loss
+A2C,sh,446,000000890,p2,seeded,loss
+A2C,sh,447,000006463,p2,seeded,win
+A2C,sh,448,000003294,p1,seeded,loss
+A2C,sh,449,000004666,p2,seeded,loss
+A2C,sh,450,000000292,p1,seeded,loss
+A2C,sh,451,000003238,p1,seeded,loss
+A2C,sh,452,000001583,p2,seeded,loss
+A2C,sh,453,000003046,p1,seeded,win
+A2C,sh,454,000005241,p1,seeded,loss
+A2C,sh,455,000003035,p1,seeded,loss
+A2C,sh,456,000004620,p1,seeded,win
+A2C,sh,457,000003653,p1,seeded,win
+A2C,sh,458,000003692,p2,seeded,win
+A2C,sh,459,000004977,p2,seeded,loss
+A2C,sh,460,000002710,p1,seeded,win
+A2C,sh,461,000006508,p2,seeded,loss
+A2C,sh,462,000002132,p2,seeded,win
+A2C,sh,463,000002825,p2,seeded,win
+A2C,sh,464,000001771,p2,seeded,loss
+A2C,sh,465,000003323,p2,seeded,win
+A2C,sh,466,000000154,p1,seeded,win
+A2C,sh,467,000002457,p2,seeded,win
+A2C,sh,468,000000901,p2,seeded,loss
+A2C,sh,469,000000023,p2,seeded,win
+A2C,sh,470,000004865,p1,seeded,loss
+A2C,sh,471,000003674,p1,seeded,loss
+A2C,sh,472,000003653,p2,seeded,loss
+A2C,sh,473,000004306,p2,seeded,loss
+A2C,sh,474,000003422,p2,seeded,win
+A2C,sh,475,000005595,p1,seeded,loss
+A2C,sh,476,000003639,p1,seeded,win
+A2C,sh,477,000001688,p2,seeded,loss
+A2C,sh,478,000002804,p1,seeded,win
+A2C,sh,479,000002777,p1,seeded,loss
+A2C,sh,480,000003709,p2,seeded,loss
+A2C,sh,481,000000818,p2,seeded,win
+A2C,sh,482,000000297,p2,seeded,loss
+A2C,sh,483,000002419,p1,seeded,win
+A2C,sh,484,000006090,p1,seeded,win
+A2C,sh,485,000005802,p2,seeded,loss
+A2C,sh,486,000004693,p2,seeded,loss
+A2C,sh,487,000001133,p2,seeded,win
+A2C,sh,488,000005867,p1,seeded,win
+A2C,sh,489,000006164,p2,seeded,win
+A2C,sh,490,000000168,p1,seeded,loss
+A2C,sh,491,000004628,p2,seeded,loss
+A2C,sh,492,000006352,p2,seeded,win
+A2C,sh,493,000006150,p2,seeded,loss
+A2C,sh,494,000001046,p2,seeded,loss
+A2C,sh,495,000000231,p2,seeded,loss
+A2C,sh,496,000002065,p2,seeded,win
+A2C,sh,497,000002360,p1,seeded,win
+A2C,sh,498,000006281,p2,seeded,win
+A2C,sh,499,000003860,p2,seeded,win
+A2C,sh,500,000002178,p2,seeded,loss
+A2C,mbp,1,000006343,p2,seeded,win
+A2C,mbp,2,000004397,p1,seeded,win
+A2C,mbp,3,000004081,p1,seeded,win
+A2C,mbp,4,000003028,p2,seeded,win
+A2C,mbp,5,000002328,p2,seeded,win
+A2C,mbp,6,000005887,p2,seeded,loss
+A2C,mbp,7,000005918,p2,seeded,win
+A2C,mbp,8,000002942,p1,seeded,loss
+A2C,mbp,9,000005579,p2,seeded,loss
+A2C,mbp,10,000003646,p2,seeded,loss
+A2C,mbp,11,000001616,p1,seeded,loss
+A2C,mbp,12,000001549,p1,seeded,loss
+A2C,mbp,13,000005256,p2,seeded,loss
+A2C,mbp,14,000001822,p2,seeded,loss
+A2C,mbp,15,000005771,p2,seeded,loss
+A2C,mbp,16,000000617,p2,seeded,win
+A2C,mbp,17,000003178,p2,seeded,win
+A2C,mbp,18,000005212,p1,seeded,loss
+A2C,mbp,19,000001239,p1,seeded,loss
+A2C,mbp,20,000005206,p1,seeded,loss
+A2C,mbp,21,000003896,p2,seeded,loss
+A2C,mbp,22,000003598,p1,seeded,win
+A2C,mbp,23,000000431,p2,seeded,win
+A2C,mbp,24,000004999,p1,seeded,win
+A2C,mbp,25,000000168,p1,seeded,win
+A2C,mbp,26,000004771,p1,seeded,loss
+A2C,mbp,27,000000015,p2,seeded,loss
+A2C,mbp,28,000002241,p2,seeded,win
+A2C,mbp,29,000005815,p1,seeded,win
+A2C,mbp,30,000001270,p1,seeded,loss
+A2C,mbp,31,000000776,p2,seeded,win
+A2C,mbp,32,000005007,p1,seeded,win
+A2C,mbp,33,000005014,p1,seeded,loss
+A2C,mbp,34,000000772,p1,seeded,win
+A2C,mbp,35,000001218,p1,seeded,win
+A2C,mbp,36,000005025,p1,seeded,win
+A2C,mbp,37,000001962,p2,seeded,loss
+A2C,mbp,38,000003301,p1,seeded,loss
+A2C,mbp,39,000006320,p2,seeded,loss
+A2C,mbp,40,000000857,p2,seeded,win
+A2C,mbp,41,000002231,p2,seeded,win
+A2C,mbp,42,000001052,p2,seeded,loss
+A2C,mbp,43,000000170,p2,seeded,win
+A2C,mbp,44,000002247,p1,seeded,loss
+A2C,mbp,45,000005667,p2,seeded,loss
+A2C,mbp,46,000000163,p2,seeded,win
+A2C,mbp,47,000001121,p2,seeded,loss
+A2C,mbp,48,000001603,p1,seeded,loss
+A2C,mbp,49,000000533,p1,seeded,loss
+A2C,mbp,50,000003720,p2,seeded,loss
+A2C,mbp,51,000005036,p2,seeded,win
+A2C,mbp,52,000006158,p2,seeded,win
+A2C,mbp,53,000003378,p1,seeded,loss
+A2C,mbp,54,000004064,p1,seeded,win
+A2C,mbp,55,000006150,p2,seeded,loss
+A2C,mbp,56,000004826,p2,seeded,loss
+A2C,mbp,57,000000830,p2,seeded,loss
+A2C,mbp,58,000000250,p1,seeded,loss
+A2C,mbp,59,000003860,p2,seeded,win
+A2C,mbp,60,000002164,p1,seeded,win
+A2C,mbp,61,000005584,p1,seeded,win
+A2C,mbp,62,000005932,p2,seeded,loss
+A2C,mbp,63,000006043,p2,seeded,win
+A2C,mbp,64,000000250,p2,seeded,loss
+A2C,mbp,65,000002200,p1,seeded,win
+A2C,mbp,66,000005905,p2,seeded,loss
+A2C,mbp,67,000003763,p1,seeded,win
+A2C,mbp,68,000006576,p1,seeded,win
+A2C,mbp,69,000000679,p2,seeded,win
+A2C,mbp,70,000001989,p1,seeded,win
+A2C,mbp,71,000006012,p1,seeded,loss
+A2C,mbp,72,000006012,p2,seeded,loss
+A2C,mbp,73,000004145,p1,seeded,win
+A2C,mbp,74,000002522,p2,seeded,loss
+A2C,mbp,75,000002231,p1,seeded,win
+A2C,mbp,76,000000929,p2,seeded,win
+A2C,mbp,77,000000740,p2,seeded,win
+A2C,mbp,78,000003089,p1,seeded,win
+A2C,mbp,79,000001303,p2,seeded,loss
+A2C,mbp,80,000005474,p2,seeded,win
+A2C,mbp,81,000000732,p1,seeded,loss
+A2C,mbp,82,000002925,p2,seeded,win
+A2C,mbp,83,000003226,p1,seeded,win
+A2C,mbp,84,000002092,p2,seeded,win
+A2C,mbp,85,000002843,p1,seeded,win
+A2C,mbp,86,000006054,p2,seeded,win
+A2C,mbp,87,000001583,p2,seeded,loss
+A2C,mbp,88,000000147,p1,seeded,loss
+A2C,mbp,89,000004720,p2,seeded,win
+A2C,mbp,90,000002097,p1,seeded,win
+A2C,mbp,91,000003095,p1,seeded,win
+A2C,mbp,92,000005939,p2,seeded,win
+A2C,mbp,93,000006050,p2,seeded,loss
+A2C,mbp,94,000000546,p1,seeded,win
+A2C,mbp,95,000005943,p2,seeded,win
+A2C,mbp,96,000004247,p2,seeded,win
+A2C,mbp,97,000001663,p2,seeded,loss
+A2C,mbp,98,000004415,p2,seeded,loss
+A2C,mbp,99,000006058,p2,seeded,loss
+A2C,mbp,100,000003539,p2,seeded,loss
+A2C,mbp,101,000004064,p2,seeded,loss
+A2C,mbp,102,000005847,p1,seeded,loss
+A2C,mbp,103,000000800,p1,seeded,loss
+A2C,mbp,104,000002749,p2,seeded,win
+A2C,mbp,105,000003624,p2,seeded,win
+A2C,mbp,106,000000780,p2,seeded,loss
+A2C,mbp,107,000001270,p2,seeded,win
+A2C,mbp,108,000000078,p2,seeded,win
+A2C,mbp,109,000000810,p2,seeded,win
+A2C,mbp,110,000001392,p2,seeded,win
+A2C,mbp,111,000006376,p1,seeded,win
+A2C,mbp,112,000002424,p1,seeded,loss
+A2C,mbp,113,000003748,p1,seeded,loss
+A2C,mbp,114,000001968,p2,seeded,win
+A2C,mbp,115,000001740,p2,seeded,loss
+A2C,mbp,116,000003116,p1,seeded,loss
+A2C,mbp,117,000001614,p2,seeded,loss
+A2C,mbp,118,000005139,p2,seeded,loss
+A2C,mbp,119,000005644,p2,seeded,win
+A2C,mbp,120,000004306,p2,seeded,loss
+A2C,mbp,121,000003564,p2,seeded,win
+A2C,mbp,122,000004814,p2,seeded,loss
+A2C,mbp,123,000000195,p2,seeded,loss
+A2C,mbp,124,000005015,p2,seeded,loss
+A2C,mbp,125,000005948,p2,seeded,win
+A2C,mbp,126,000003927,p1,seeded,win
+A2C,mbp,127,000000212,p1,seeded,win
+A2C,mbp,128,000002826,p2,seeded,loss
+A2C,mbp,129,000000808,p1,seeded,win
+A2C,mbp,130,000002995,p1,seeded,win
+A2C,mbp,131,000006181,p2,seeded,win
+A2C,mbp,132,000004666,p1,seeded,win
+A2C,mbp,133,000000408,p2,seeded,win
+A2C,mbp,134,000003763,p2,seeded,win
+A2C,mbp,135,000006395,p2,seeded,win
+A2C,mbp,136,000006486,p1,seeded,loss
+A2C,mbp,137,000000028,p2,seeded,loss
+A2C,mbp,138,000001975,p2,seeded,win
+A2C,mbp,139,000005847,p1,seeded,win
+A2C,mbp,140,000001732,p2,seeded,loss
+A2C,mbp,141,000005139,p2,seeded,loss
+A2C,mbp,142,000000225,p1,seeded,loss
+A2C,mbp,143,000005666,p1,seeded,win
+A2C,mbp,144,000004112,p2,seeded,loss
+A2C,mbp,145,000000411,p2,seeded,win
+A2C,mbp,146,000004924,p2,seeded,win
+A2C,mbp,147,000000725,p2,seeded,win
+A2C,mbp,148,000001114,p2,seeded,win
+A2C,mbp,149,000004056,p1,seeded,win
+A2C,mbp,150,000000408,p1,seeded,loss
+A2C,mbp,151,000003035,p1,seeded,loss
+A2C,mbp,152,000002531,p1,seeded,win
+A2C,mbp,153,000002687,p2,seeded,win
+A2C,mbp,154,000003933,p2,seeded,win
+A2C,mbp,155,000001404,p1,seeded,loss
+A2C,mbp,156,000006312,p1,seeded,win
+A2C,mbp,157,000000481,p1,seeded,win
+A2C,mbp,158,000005537,p2,seeded,win
+A2C,mbp,159,000005008,p2,seeded,win
+A2C,mbp,160,000000762,p2,seeded,win
+A2C,mbp,161,000006495,p1,seeded,loss
+A2C,mbp,162,000000516,p1,seeded,win
+A2C,mbp,163,000005929,p2,seeded,loss
+A2C,mbp,164,000000823,p1,seeded,win
+A2C,mbp,165,000001193,p1,seeded,loss
+A2C,mbp,166,000005718,p2,seeded,win
+A2C,mbp,167,000003539,p1,seeded,loss
+A2C,mbp,168,000005125,p1,seeded,win
+A2C,mbp,169,000005372,p1,seeded,loss
+A2C,mbp,170,000003957,p2,seeded,win
+A2C,mbp,171,000003964,p1,seeded,win
+A2C,mbp,172,000004414,p1,seeded,loss
+A2C,mbp,173,000004375,p1,seeded,win
+A2C,mbp,174,000004639,p2,seeded,loss
+A2C,mbp,175,000003240,p2,seeded,win
+A2C,mbp,176,000002918,p2,seeded,loss
+A2C,mbp,177,000002587,p1,seeded,loss
+A2C,mbp,178,000000857,p2,seeded,win
+A2C,mbp,179,000006370,p2,seeded,win
+A2C,mbp,180,000003166,p2,seeded,loss
+A2C,mbp,181,000002682,p2,seeded,loss
+A2C,mbp,182,000003812,p1,seeded,loss
+A2C,mbp,183,000006251,p2,seeded,loss
+A2C,mbp,184,000004737,p1,seeded,win
+A2C,mbp,185,000003690,p1,seeded,win
+A2C,mbp,186,000000105,p2,seeded,loss
+A2C,mbp,187,000000994,p1,seeded,loss
+A2C,mbp,188,000005642,p1,seeded,loss
+A2C,mbp,189,000005245,p1,seeded,loss
+A2C,mbp,190,000003896,p2,seeded,win
+A2C,mbp,191,000001273,p2,seeded,loss
+A2C,mbp,192,000004228,p2,seeded,win
+A2C,mbp,193,000001836,p2,seeded,loss
+A2C,mbp,194,000005852,p2,seeded,loss
+A2C,mbp,195,000003452,p1,seeded,loss
+A2C,mbp,196,000003362,p2,seeded,loss
+A2C,mbp,197,000005816,p2,seeded,win
+A2C,mbp,198,000005275,p2,seeded,loss
+A2C,mbp,199,000005595,p2,seeded,loss
+A2C,mbp,200,000000483,p2,seeded,loss
+A2C,mbp,201,000003887,p2,seeded,loss
+A2C,mbp,202,000002360,p1,seeded,win
+A2C,mbp,203,000004213,p2,seeded,win
+A2C,mbp,204,000003180,p2,seeded,win
+A2C,mbp,205,000000618,p2,seeded,win
+A2C,mbp,206,000000593,p2,seeded,win
+A2C,mbp,207,000001300,p1,seeded,win
+A2C,mbp,208,000005164,p2,seeded,win
+A2C,mbp,209,000002739,p1,seeded,loss
+A2C,mbp,210,000003554,p2,seeded,win
+A2C,mbp,211,000001960,p1,seeded,win
+A2C,mbp,212,000000080,p2,seeded,win
+A2C,mbp,213,000002164,p2,seeded,win
+A2C,mbp,214,000000011,p1,seeded,win
+A2C,mbp,215,000004859,p2,seeded,win
+A2C,mbp,216,000006357,p2,seeded,loss
+A2C,mbp,217,000003145,p2,seeded,loss
+A2C,mbp,218,000001192,p2,seeded,win
+A2C,mbp,219,000001818,p2,seeded,loss
+A2C,mbp,220,000003861,p2,seeded,win
+A2C,mbp,221,000004686,p1,seeded,loss
+A2C,mbp,222,000005347,p1,seeded,loss
+A2C,mbp,223,000004472,p2,seeded,win
+A2C,mbp,224,000004249,p2,seeded,loss
+A2C,mbp,225,000004766,p2,seeded,win
+A2C,mbp,226,000005208,p2,seeded,loss
+A2C,mbp,227,000005339,p1,seeded,win
+A2C,mbp,228,000002140,p2,seeded,win
+A2C,mbp,229,000000603,p2,seeded,win
+A2C,mbp,230,000001297,p1,seeded,win
+A2C,mbp,231,000002615,p2,seeded,loss
+A2C,mbp,232,000002045,p2,seeded,loss
+A2C,mbp,233,000001157,p1,seeded,loss
+A2C,mbp,234,000006026,p2,seeded,loss
+A2C,mbp,235,000002384,p1,seeded,win
+A2C,mbp,236,000000595,p2,seeded,win
+A2C,mbp,237,000003769,p1,seeded,win
+A2C,mbp,238,000002048,p1,seeded,loss
+A2C,mbp,239,000004330,p1,seeded,win
+A2C,mbp,240,000005156,p2,seeded,win
+A2C,mbp,241,000005939,p1,seeded,loss
+A2C,mbp,242,000003136,p1,seeded,win
+A2C,mbp,243,000005316,p1,seeded,loss
+A2C,mbp,244,000006370,p1,seeded,loss
+A2C,mbp,245,000006475,p1,seeded,loss
+A2C,mbp,246,000002834,p1,seeded,win
+A2C,mbp,247,000004071,p2,seeded,loss
+A2C,mbp,248,000000423,p2,seeded,win
+A2C,mbp,249,000002792,p2,seeded,loss
+A2C,mbp,250,000005241,p1,seeded,win
+A2C,mbp,251,000001121,p2,seeded,loss
+A2C,mbp,252,000004543,p2,seeded,loss
+A2C,mbp,253,000001198,p1,seeded,loss
+A2C,mbp,254,000003784,p1,seeded,loss
+A2C,mbp,255,000002215,p2,seeded,loss
+A2C,mbp,256,000005843,p2,seeded,win
+A2C,mbp,257,000003343,p2,seeded,win
+A2C,mbp,258,000000167,p1,seeded,win
+A2C,mbp,259,000002572,p2,seeded,win
+A2C,mbp,260,000005924,p2,seeded,loss
+A2C,mbp,261,000006423,p1,seeded,win
+A2C,mbp,262,000003227,p2,seeded,win
+A2C,mbp,263,000004437,p1,seeded,win
+A2C,mbp,264,000001408,p1,seeded,loss
+A2C,mbp,265,000003236,p1,seeded,loss
+A2C,mbp,266,000005247,p1,seeded,win
+A2C,mbp,267,000000989,p2,seeded,win
+A2C,mbp,268,000002336,p2,seeded,win
+A2C,mbp,269,000005724,p1,seeded,win
+A2C,mbp,270,000001078,p1,seeded,loss
+A2C,mbp,271,000006439,p2,seeded,loss
+A2C,mbp,272,000001261,p1,seeded,win
+A2C,mbp,273,000001672,p1,seeded,loss
+A2C,mbp,274,000000413,p2,seeded,loss
+A2C,mbp,275,000002869,p2,seeded,win
+A2C,mbp,276,000001935,p2,seeded,loss
+A2C,mbp,277,000001317,p2,seeded,win
+A2C,mbp,278,000000451,p2,seeded,loss
+A2C,mbp,279,000000999,p1,seeded,win
+A2C,mbp,280,000005128,p2,seeded,loss
+A2C,mbp,281,000000209,p1,seeded,win
+A2C,mbp,282,000003597,p2,seeded,win
+A2C,mbp,283,000001661,p2,seeded,win
+A2C,mbp,284,000003213,p2,seeded,win
+A2C,mbp,285,000003143,p1,seeded,win
+A2C,mbp,286,000003943,p1,seeded,win
+A2C,mbp,287,000005708,p2,seeded,loss
+A2C,mbp,288,000002963,p2,seeded,win
+A2C,mbp,289,000002238,p2,seeded,loss
+A2C,mbp,290,000003502,p1,seeded,loss
+A2C,mbp,291,000000631,p1,seeded,win
+A2C,mbp,292,000006552,p2,seeded,win
+A2C,mbp,293,000001162,p2,seeded,win
+A2C,mbp,294,000001400,p2,seeded,win
+A2C,mbp,295,000002219,p1,seeded,loss
+A2C,mbp,296,000001015,p2,seeded,loss
+A2C,mbp,297,000002457,p1,seeded,loss
+A2C,mbp,298,000006526,p2,seeded,loss
+A2C,mbp,299,000004084,p2,seeded,win
+A2C,mbp,300,000000567,p2,seeded,win
+A2C,mbp,301,000003123,p1,seeded,loss
+A2C,mbp,302,000003973,p2,seeded,loss
+A2C,mbp,303,000005433,p1,seeded,loss
+A2C,mbp,304,000003534,p2,seeded,win
+A2C,mbp,305,000004213,p2,seeded,win
+A2C,mbp,306,000004099,p1,seeded,win
+A2C,mbp,307,000006220,p2,seeded,win
+A2C,mbp,308,000001729,p2,seeded,loss
+A2C,mbp,309,000001278,p1,seeded,loss
+A2C,mbp,310,000001616,p2,seeded,win
+A2C,mbp,311,000004574,p1,seeded,loss
+A2C,mbp,312,000000195,p2,seeded,loss
+A2C,mbp,313,000004153,p2,seeded,loss
+A2C,mbp,314,000006140,p2,seeded,win
+A2C,mbp,315,000001890,p2,seeded,loss
+A2C,mbp,316,000000110,p2,seeded,win
+A2C,mbp,317,000002569,p2,seeded,loss
+A2C,mbp,318,000001408,p2,seeded,win
+A2C,mbp,319,000005413,p1,seeded,loss
+A2C,mbp,320,000003886,p2,seeded,loss
+A2C,mbp,321,000004990,p2,seeded,loss
+A2C,mbp,322,000001155,p1,seeded,win
+A2C,mbp,323,000004199,p1,seeded,win
+A2C,mbp,324,000006416,p1,seeded,win
+A2C,mbp,325,000000180,p1,seeded,loss
+A2C,mbp,326,000002864,p1,seeded,win
+A2C,mbp,327,000005127,p2,seeded,win
+A2C,mbp,328,000003610,p2,seeded,loss
+A2C,mbp,329,000002396,p1,seeded,loss
+A2C,mbp,330,000000262,p2,seeded,win
+A2C,mbp,331,000001209,p1,seeded,win
+A2C,mbp,332,000005590,p1,seeded,win
+A2C,mbp,333,000003891,p2,seeded,win
+A2C,mbp,334,000001741,p1,seeded,loss
+A2C,mbp,335,000001522,p1,seeded,win
+A2C,mbp,336,000004996,p2,seeded,win
+A2C,mbp,337,000004306,p1,seeded,win
+A2C,mbp,338,000000593,p2,seeded,win
+A2C,mbp,339,000000297,p1,seeded,win
+A2C,mbp,340,000000687,p2,seeded,loss
+A2C,mbp,341,000005918,p2,seeded,win
+A2C,mbp,342,000003769,p2,seeded,loss
+A2C,mbp,343,000000277,p2,seeded,loss
+A2C,mbp,344,000002261,p2,seeded,win
+A2C,mbp,345,000003849,p2,seeded,loss
+A2C,mbp,346,000000776,p1,seeded,win
+A2C,mbp,347,000002532,p1,seeded,loss
+A2C,mbp,348,000003263,p1,seeded,loss
+A2C,mbp,349,000003646,p1,seeded,win
+A2C,mbp,350,000004462,p2,seeded,loss
+A2C,mbp,351,000001297,p2,seeded,win
+A2C,mbp,352,000003524,p1,seeded,loss
+A2C,mbp,353,000001900,p2,seeded,win
+A2C,mbp,354,000002843,p2,seeded,win
+A2C,mbp,355,000006546,p1,seeded,loss
+A2C,mbp,356,000000292,p1,seeded,loss
+A2C,mbp,357,000001698,p1,seeded,loss
+A2C,mbp,358,000003195,p2,seeded,loss
+A2C,mbp,359,000000135,p1,seeded,loss
+A2C,mbp,360,000005124,p2,seeded,loss
+A2C,mbp,361,000002936,p1,seeded,loss
+A2C,mbp,362,000003238,p1,seeded,loss
+A2C,mbp,363,000001018,p2,seeded,loss
+A2C,mbp,364,000000814,p1,seeded,win
+A2C,mbp,365,000001116,p2,seeded,win
+A2C,mbp,366,000000384,p1,seeded,loss
+A2C,mbp,367,000003143,p1,seeded,loss
+A2C,mbp,368,000006515,p1,seeded,win
+A2C,mbp,369,000003543,p2,seeded,win
+A2C,mbp,370,000004562,p2,seeded,win
+A2C,mbp,371,000005903,p1,seeded,win
+A2C,mbp,372,000001392,p2,seeded,win
+A2C,mbp,373,000001099,p2,seeded,win
+A2C,mbp,374,000003343,p1,seeded,loss
+A2C,mbp,375,000003693,p2,seeded,win
+A2C,mbp,376,000004825,p1,seeded,loss
+A2C,mbp,377,000004018,p1,seeded,win
+A2C,mbp,378,000002125,p2,seeded,win
+A2C,mbp,379,000002547,p2,seeded,win
+A2C,mbp,380,000000811,p1,seeded,loss
+A2C,mbp,381,000003766,p2,seeded,loss
+A2C,mbp,382,000000297,p1,seeded,win
+A2C,mbp,383,000003556,p1,seeded,loss
+A2C,mbp,384,000002062,p1,seeded,win
+A2C,mbp,385,000005774,p1,seeded,loss
+A2C,mbp,386,000004450,p1,seeded,loss
+A2C,mbp,387,000004780,p1,seeded,loss
+A2C,mbp,388,000000073,p1,seeded,win
+A2C,mbp,389,000002152,p1,seeded,win
+A2C,mbp,390,000001931,p2,seeded,loss
+A2C,mbp,391,000002154,p1,seeded,win
+A2C,mbp,392,000005621,p1,seeded,win
+A2C,mbp,393,000002526,p1,seeded,loss
+A2C,mbp,394,000003557,p2,seeded,win
+A2C,mbp,395,000006037,p1,seeded,win
+A2C,mbp,396,000001847,p1,seeded,win
+A2C,mbp,397,000005571,p1,seeded,loss
+A2C,mbp,398,000005524,p2,seeded,win
+A2C,mbp,399,000006082,p2,seeded,win
+A2C,mbp,400,000003872,p1,seeded,loss
+A2C,mbp,401,000005684,p2,seeded,win
+A2C,mbp,402,000002978,p1,seeded,win
+A2C,mbp,403,000002191,p1,seeded,win
+A2C,mbp,404,000005664,p1,seeded,win
+A2C,mbp,405,000004600,p2,seeded,win
+A2C,mbp,406,000004137,p1,seeded,loss
+A2C,mbp,407,000002301,p1,seeded,loss
+A2C,mbp,408,000004626,p2,seeded,win
+A2C,mbp,409,000001612,p1,seeded,loss
+A2C,mbp,410,000004780,p1,seeded,loss
+A2C,mbp,411,000002755,p1,seeded,loss
+A2C,mbp,412,000004774,p2,seeded,win
+A2C,mbp,413,000003653,p1,seeded,win
+A2C,mbp,414,000006486,p1,seeded,win
+A2C,mbp,415,000004679,p2,seeded,win
+A2C,mbp,416,000001840,p1,seeded,loss
+A2C,mbp,417,000002106,p2,seeded,loss
+A2C,mbp,418,000000504,p1,seeded,win
+A2C,mbp,419,000003638,p2,seeded,loss
+A2C,mbp,420,000001629,p2,seeded,loss
+A2C,mbp,421,000001756,p1,seeded,win
+A2C,mbp,422,000003356,p2,seeded,win
+A2C,mbp,423,000000266,p2,seeded,loss
+A2C,mbp,424,000004216,p2,seeded,win
+A2C,mbp,425,000002862,p1,seeded,loss
+A2C,mbp,426,000000952,p2,seeded,win
+A2C,mbp,427,000006573,p2,seeded,loss
+A2C,mbp,428,000003653,p2,seeded,loss
+A2C,mbp,429,000001059,p2,seeded,loss
+A2C,mbp,430,000001452,p2,seeded,loss
+A2C,mbp,431,000003635,p1,seeded,win
+A2C,mbp,432,000003341,p2,seeded,win
+A2C,mbp,433,000003563,p1,seeded,win
+A2C,mbp,434,000005103,p1,seeded,win
+A2C,mbp,435,000002233,p2,seeded,win
+A2C,mbp,436,000004082,p1,seeded,loss
+A2C,mbp,437,000001026,p1,seeded,win
+A2C,mbp,438,000005700,p2,seeded,loss
+A2C,mbp,439,000006048,p2,seeded,win
+A2C,mbp,440,000001605,p2,seeded,loss
+A2C,mbp,441,000001279,p1,seeded,loss
+A2C,mbp,442,000000670,p1,seeded,win
+A2C,mbp,443,000002154,p1,seeded,win
+A2C,mbp,444,000002547,p2,seeded,win
+A2C,mbp,445,000002550,p2,seeded,loss
+A2C,mbp,446,000000890,p2,seeded,loss
+A2C,mbp,447,000006463,p2,seeded,win
+A2C,mbp,448,000003294,p1,seeded,loss
+A2C,mbp,449,000004666,p2,seeded,loss
+A2C,mbp,450,000000292,p1,seeded,loss
+A2C,mbp,451,000003238,p1,seeded,loss
+A2C,mbp,452,000001583,p2,seeded,loss
+A2C,mbp,453,000003046,p1,seeded,win
+A2C,mbp,454,000005241,p1,seeded,win
+A2C,mbp,455,000003035,p1,seeded,win
+A2C,mbp,456,000004620,p1,seeded,win
+A2C,mbp,457,000003653,p1,seeded,win
+A2C,mbp,458,000003692,p2,seeded,win
+A2C,mbp,459,000004977,p2,seeded,win
+A2C,mbp,460,000002710,p1,seeded,win
+A2C,mbp,461,000006508,p2,seeded,win
+A2C,mbp,462,000002132,p2,seeded,win
+A2C,mbp,463,000002825,p2,seeded,win
+A2C,mbp,464,000001771,p2,seeded,win
+A2C,mbp,465,000003323,p2,seeded,win
+A2C,mbp,466,000000154,p1,seeded,win
+A2C,mbp,467,000002457,p2,seeded,win
+A2C,mbp,468,000000901,p2,seeded,win
+A2C,mbp,469,000000023,p2,seeded,win
+A2C,mbp,470,000004865,p1,seeded,win
+A2C,mbp,471,000003674,p1,seeded,loss
+A2C,mbp,472,000003653,p2,seeded,loss
+A2C,mbp,473,000004306,p2,seeded,loss
+A2C,mbp,474,000003422,p2,seeded,win
+A2C,mbp,475,000005595,p1,seeded,loss
+A2C,mbp,476,000003639,p1,seeded,win
+A2C,mbp,477,000001688,p2,seeded,loss
+A2C,mbp,478,000002804,p1,seeded,win
+A2C,mbp,479,000002777,p1,seeded,loss
+A2C,mbp,480,000003709,p2,seeded,loss
+A2C,mbp,481,000000818,p2,seeded,loss
+A2C,mbp,482,000000297,p2,seeded,loss
+A2C,mbp,483,000002419,p1,seeded,win
+A2C,mbp,484,000006090,p1,seeded,win
+A2C,mbp,485,000005802,p2,seeded,loss
+A2C,mbp,486,000004693,p2,seeded,loss
+A2C,mbp,487,000001133,p2,seeded,loss
+A2C,mbp,488,000005867,p1,seeded,win
+A2C,mbp,489,000006164,p2,seeded,win
+A2C,mbp,490,000000168,p1,seeded,win
+A2C,mbp,491,000004628,p2,seeded,loss
+A2C,mbp,492,000006352,p2,seeded,win
+A2C,mbp,493,000006150,p2,seeded,loss
+A2C,mbp,494,000001046,p2,seeded,win
+A2C,mbp,495,000000231,p2,seeded,loss
+A2C,mbp,496,000002065,p2,seeded,win
+A2C,mbp,497,000002360,p1,seeded,win
+A2C,mbp,498,000006281,p2,seeded,win
+A2C,mbp,499,000003860,p2,seeded,win
+A2C,mbp,500,000002178,p2,seeded,loss
+A2C,random,1,000006343,p2,seeded,win
+A2C,random,2,000004397,p1,seeded,win
+A2C,random,3,000004081,p1,seeded,win
+A2C,random,4,000003028,p2,seeded,win
+A2C,random,5,000002328,p2,seeded,win
+A2C,random,6,000005887,p2,seeded,loss
+A2C,random,7,000005918,p2,seeded,win
+A2C,random,8,000002942,p1,seeded,win
+A2C,random,9,000005579,p2,seeded,win
+A2C,random,10,000003646,p2,seeded,win
+A2C,random,11,000001616,p1,seeded,loss
+A2C,random,12,000001549,p1,seeded,win
+A2C,random,13,000005256,p2,seeded,win
+A2C,random,14,000001822,p2,seeded,win
+A2C,random,15,000005771,p2,seeded,loss
+A2C,random,16,000000617,p2,seeded,win
+A2C,random,17,000003178,p2,seeded,win
+A2C,random,18,000005212,p1,seeded,win
+A2C,random,19,000001239,p1,seeded,loss
+A2C,random,20,000005206,p1,seeded,win
+A2C,random,21,000003896,p2,seeded,win
+A2C,random,22,000003598,p1,seeded,win
+A2C,random,23,000000431,p2,seeded,win
+A2C,random,24,000004999,p1,seeded,win
+A2C,random,25,000000168,p1,seeded,win
+A2C,random,26,000004771,p1,seeded,win
+A2C,random,27,000000015,p2,seeded,win
+A2C,random,28,000002241,p2,seeded,win
+A2C,random,29,000005815,p1,seeded,win
+A2C,random,30,000001270,p1,seeded,loss
+A2C,random,31,000000776,p2,seeded,win
+A2C,random,32,000005007,p1,seeded,win
+A2C,random,33,000005014,p1,seeded,win
+A2C,random,34,000000772,p1,seeded,win
+A2C,random,35,000001218,p1,seeded,win
+A2C,random,36,000005025,p1,seeded,win
+A2C,random,37,000001962,p2,seeded,loss
+A2C,random,38,000003301,p1,seeded,win
+A2C,random,39,000006320,p2,seeded,loss
+A2C,random,40,000000857,p2,seeded,win
+A2C,random,41,000002231,p2,seeded,loss
+A2C,random,42,000001052,p2,seeded,loss
+A2C,random,43,000000170,p2,seeded,win
+A2C,random,44,000002247,p1,seeded,win
+A2C,random,45,000005667,p2,seeded,loss
+A2C,random,46,000000163,p2,seeded,win
+A2C,random,47,000001121,p2,seeded,loss
+A2C,random,48,000001603,p1,seeded,loss
+A2C,random,49,000000533,p1,seeded,win
+A2C,random,50,000003720,p2,seeded,win
+A2C,random,51,000005036,p2,seeded,win
+A2C,random,52,000006158,p2,seeded,win
+A2C,random,53,000003378,p1,seeded,win
+A2C,random,54,000004064,p1,seeded,win
+A2C,random,55,000006150,p2,seeded,win
+A2C,random,56,000004826,p2,seeded,loss
+A2C,random,57,000000830,p2,seeded,win
+A2C,random,58,000000250,p1,seeded,win
+A2C,random,59,000003860,p2,seeded,win
+A2C,random,60,000002164,p1,seeded,win
+A2C,random,61,000005584,p1,seeded,win
+A2C,random,62,000005932,p2,seeded,loss
+A2C,random,63,000006043,p2,seeded,win
+A2C,random,64,000000250,p2,seeded,win
+A2C,random,65,000002200,p1,seeded,win
+A2C,random,66,000005905,p2,seeded,loss
+A2C,random,67,000003763,p1,seeded,win
+A2C,random,68,000006576,p1,seeded,win
+A2C,random,69,000000679,p2,seeded,win
+A2C,random,70,000001989,p1,seeded,loss
+A2C,random,71,000006012,p1,seeded,loss
+A2C,random,72,000006012,p2,seeded,win
+A2C,random,73,000004145,p1,seeded,win
+A2C,random,74,000002522,p2,seeded,loss
+A2C,random,75,000002231,p1,seeded,win
+A2C,random,76,000000929,p2,seeded,win
+A2C,random,77,000000740,p2,seeded,win
+A2C,random,78,000003089,p1,seeded,win
+A2C,random,79,000001303,p2,seeded,win
+A2C,random,80,000005474,p2,seeded,win
+A2C,random,81,000000732,p1,seeded,loss
+A2C,random,82,000002925,p2,seeded,win
+A2C,random,83,000003226,p1,seeded,win
+A2C,random,84,000002092,p2,seeded,win
+A2C,random,85,000002843,p1,seeded,win
+A2C,random,86,000006054,p2,seeded,win
+A2C,random,87,000001583,p2,seeded,loss
+A2C,random,88,000000147,p1,seeded,win
+A2C,random,89,000004720,p2,seeded,win
+A2C,random,90,000002097,p1,seeded,win
+A2C,random,91,000003095,p1,seeded,win
+A2C,random,92,000005939,p2,seeded,win
+A2C,random,93,000006050,p2,seeded,win
+A2C,random,94,000000546,p1,seeded,win
+A2C,random,95,000005943,p2,seeded,win
+A2C,random,96,000004247,p2,seeded,win
+A2C,random,97,000001663,p2,seeded,win
+A2C,random,98,000004415,p2,seeded,win
+A2C,random,99,000006058,p2,seeded,loss
+A2C,random,100,000003539,p2,seeded,win
+A2C,random,101,000004064,p2,seeded,loss
+A2C,random,102,000005847,p1,seeded,win
+A2C,random,103,000000800,p1,seeded,win
+A2C,random,104,000002749,p2,seeded,win
+A2C,random,105,000003624,p2,seeded,win
+A2C,random,106,000000780,p2,seeded,loss
+A2C,random,107,000001270,p2,seeded,win
+A2C,random,108,000000078,p2,seeded,win
+A2C,random,109,000000810,p2,seeded,win
+A2C,random,110,000001392,p2,seeded,win
+A2C,random,111,000006376,p1,seeded,win
+A2C,random,112,000002424,p1,seeded,win
+A2C,random,113,000003748,p1,seeded,win
+A2C,random,114,000001968,p2,seeded,win
+A2C,random,115,000001740,p2,seeded,loss
+A2C,random,116,000003116,p1,seeded,win
+A2C,random,117,000001614,p2,seeded,loss
+A2C,random,118,000005139,p2,seeded,loss
+A2C,random,119,000005644,p2,seeded,win
+A2C,random,120,000004306,p2,seeded,loss
+A2C,random,121,000003564,p2,seeded,win
+A2C,random,122,000004814,p2,seeded,win
+A2C,random,123,000000195,p2,seeded,win
+A2C,random,124,000005015,p2,seeded,win
+A2C,random,125,000005948,p2,seeded,win
+A2C,random,126,000003927,p1,seeded,win
+A2C,random,127,000000212,p1,seeded,win
+A2C,random,128,000002826,p2,seeded,loss
+A2C,random,129,000000808,p1,seeded,win
+A2C,random,130,000002995,p1,seeded,win
+A2C,random,131,000006181,p2,seeded,win
+A2C,random,132,000004666,p1,seeded,win
+A2C,random,133,000000408,p2,seeded,win
+A2C,random,134,000003763,p2,seeded,win
+A2C,random,135,000006395,p2,seeded,win
+A2C,random,136,000006486,p1,seeded,win
+A2C,random,137,000000028,p2,seeded,win
+A2C,random,138,000001975,p2,seeded,win
+A2C,random,139,000005847,p1,seeded,win
+A2C,random,140,000001732,p2,seeded,win
+A2C,random,141,000005139,p2,seeded,loss
+A2C,random,142,000000225,p1,seeded,win
+A2C,random,143,000005666,p1,seeded,win
+A2C,random,144,000004112,p2,seeded,loss
+A2C,random,145,000000411,p2,seeded,win
+A2C,random,146,000004924,p2,seeded,win
+A2C,random,147,000000725,p2,seeded,win
+A2C,random,148,000001114,p2,seeded,win
+A2C,random,149,000004056,p1,seeded,win
+A2C,random,150,000000408,p1,seeded,loss
+A2C,random,151,000003035,p1,seeded,win
+A2C,random,152,000002531,p1,seeded,win
+A2C,random,153,000002687,p2,seeded,win
+A2C,random,154,000003933,p2,seeded,win
+A2C,random,155,000001404,p1,seeded,win
+A2C,random,156,000006312,p1,seeded,win
+A2C,random,157,000000481,p1,seeded,win
+A2C,random,158,000005537,p2,seeded,win
+A2C,random,159,000005008,p2,seeded,loss
+A2C,random,160,000000762,p2,seeded,win
+A2C,random,161,000006495,p1,seeded,win
+A2C,random,162,000000516,p1,seeded,loss
+A2C,random,163,000005929,p2,seeded,loss
+A2C,random,164,000000823,p1,seeded,win
+A2C,random,165,000001193,p1,seeded,loss
+A2C,random,166,000005718,p2,seeded,win
+A2C,random,167,000003539,p1,seeded,win
+A2C,random,168,000005125,p1,seeded,loss
+A2C,random,169,000005372,p1,seeded,win
+A2C,random,170,000003957,p2,seeded,win
+A2C,random,171,000003964,p1,seeded,win
+A2C,random,172,000004414,p1,seeded,win
+A2C,random,173,000004375,p1,seeded,win
+A2C,random,174,000004639,p2,seeded,loss
+A2C,random,175,000003240,p2,seeded,win
+A2C,random,176,000002918,p2,seeded,win
+A2C,random,177,000002587,p1,seeded,win
+A2C,random,178,000000857,p2,seeded,loss
+A2C,random,179,000006370,p2,seeded,win
+A2C,random,180,000003166,p2,seeded,loss
+A2C,random,181,000002682,p2,seeded,win
+A2C,random,182,000003812,p1,seeded,loss
+A2C,random,183,000006251,p2,seeded,win
+A2C,random,184,000004737,p1,seeded,win
+A2C,random,185,000003690,p1,seeded,win
+A2C,random,186,000000105,p2,seeded,loss
+A2C,random,187,000000994,p1,seeded,win
+A2C,random,188,000005642,p1,seeded,win
+A2C,random,189,000005245,p1,seeded,win
+A2C,random,190,000003896,p2,seeded,win
+A2C,random,191,000001273,p2,seeded,loss
+A2C,random,192,000004228,p2,seeded,win
+A2C,random,193,000001836,p2,seeded,loss
+A2C,random,194,000005852,p2,seeded,win
+A2C,random,195,000003452,p1,seeded,loss
+A2C,random,196,000003362,p2,seeded,win
+A2C,random,197,000005816,p2,seeded,loss
+A2C,random,198,000005275,p2,seeded,win
+A2C,random,199,000005595,p2,seeded,win
+A2C,random,200,000000483,p2,seeded,win
+A2C,random,201,000003887,p2,seeded,win
+A2C,random,202,000002360,p1,seeded,win
+A2C,random,203,000004213,p2,seeded,win
+A2C,random,204,000003180,p2,seeded,win
+A2C,random,205,000000618,p2,seeded,win
+A2C,random,206,000000593,p2,seeded,win
+A2C,random,207,000001300,p1,seeded,win
+A2C,random,208,000005164,p2,seeded,win
+A2C,random,209,000002739,p1,seeded,win
+A2C,random,210,000003554,p2,seeded,win
+A2C,random,211,000001960,p1,seeded,win
+A2C,random,212,000000080,p2,seeded,win
+A2C,random,213,000002164,p2,seeded,win
+A2C,random,214,000000011,p1,seeded,loss
+A2C,random,215,000004859,p2,seeded,win
+A2C,random,216,000006357,p2,seeded,loss
+A2C,random,217,000003145,p2,seeded,loss
+A2C,random,218,000001192,p2,seeded,win
+A2C,random,219,000001818,p2,seeded,loss
+A2C,random,220,000003861,p2,seeded,win
+A2C,random,221,000004686,p1,seeded,win
+A2C,random,222,000005347,p1,seeded,win
+A2C,random,223,000004472,p2,seeded,win
+A2C,random,224,000004249,p2,seeded,loss
+A2C,random,225,000004766,p2,seeded,win
+A2C,random,226,000005208,p2,seeded,win
+A2C,random,227,000005339,p1,seeded,win
+A2C,random,228,000002140,p2,seeded,win
+A2C,random,229,000000603,p2,seeded,win
+A2C,random,230,000001297,p1,seeded,win
+A2C,random,231,000002615,p2,seeded,loss
+A2C,random,232,000002045,p2,seeded,loss
+A2C,random,233,000001157,p1,seeded,loss
+A2C,random,234,000006026,p2,seeded,win
+A2C,random,235,000002384,p1,seeded,win
+A2C,random,236,000000595,p2,seeded,win
+A2C,random,237,000003769,p1,seeded,win
+A2C,random,238,000002048,p1,seeded,win
+A2C,random,239,000004330,p1,seeded,win
+A2C,random,240,000005156,p2,seeded,win
+A2C,random,241,000005939,p1,seeded,loss
+A2C,random,242,000003136,p1,seeded,loss
+A2C,random,243,000005316,p1,seeded,win
+A2C,random,244,000006370,p1,seeded,win
+A2C,random,245,000006475,p1,seeded,win
+A2C,random,246,000002834,p1,seeded,win
+A2C,random,247,000004071,p2,seeded,win
+A2C,random,248,000000423,p2,seeded,win
+A2C,random,249,000002792,p2,seeded,loss
+A2C,random,250,000005241,p1,seeded,win
+A2C,random,251,000001121,p2,seeded,loss
+A2C,random,252,000004543,p2,seeded,loss
+A2C,random,253,000001198,p1,seeded,loss
+A2C,random,254,000003784,p1,seeded,loss
+A2C,random,255,000002215,p2,seeded,loss
+A2C,random,256,000005843,p2,seeded,win
+A2C,random,257,000003343,p2,seeded,win
+A2C,random,258,000000167,p1,seeded,win
+A2C,random,259,000002572,p2,seeded,win
+A2C,random,260,000005924,p2,seeded,win
+A2C,random,261,000006423,p1,seeded,win
+A2C,random,262,000003227,p2,seeded,win
+A2C,random,263,000004437,p1,seeded,win
+A2C,random,264,000001408,p1,seeded,loss
+A2C,random,265,000003236,p1,seeded,loss
+A2C,random,266,000005247,p1,seeded,win
+A2C,random,267,000000989,p2,seeded,win
+A2C,random,268,000002336,p2,seeded,win
+A2C,random,269,000005724,p1,seeded,win
+A2C,random,270,000001078,p1,seeded,win
+A2C,random,271,000006439,p2,seeded,loss
+A2C,random,272,000001261,p1,seeded,win
+A2C,random,273,000001672,p1,seeded,win
+A2C,random,274,000000413,p2,seeded,loss
+A2C,random,275,000002869,p2,seeded,win
+A2C,random,276,000001935,p2,seeded,loss
+A2C,random,277,000001317,p2,seeded,win
+A2C,random,278,000000451,p2,seeded,win
+A2C,random,279,000000999,p1,seeded,win
+A2C,random,280,000005128,p2,seeded,win
+A2C,random,281,000000209,p1,seeded,win
+A2C,random,282,000003597,p2,seeded,win
+A2C,random,283,000001661,p2,seeded,win
+A2C,random,284,000003213,p2,seeded,win
+A2C,random,285,000003143,p1,seeded,loss
+A2C,random,286,000003943,p1,seeded,win
+A2C,random,287,000005708,p2,seeded,win
+A2C,random,288,000002963,p2,seeded,win
+A2C,random,289,000002238,p2,seeded,loss
+A2C,random,290,000003502,p1,seeded,loss
+A2C,random,291,000000631,p1,seeded,win
+A2C,random,292,000006552,p2,seeded,win
+A2C,random,293,000001162,p2,seeded,win
+A2C,random,294,000001400,p2,seeded,win
+A2C,random,295,000002219,p1,seeded,loss
+A2C,random,296,000001015,p2,seeded,win
+A2C,random,297,000002457,p1,seeded,win
+A2C,random,298,000006526,p2,seeded,loss
+A2C,random,299,000004084,p2,seeded,win
+A2C,random,300,000000567,p2,seeded,win
+A2C,random,301,000003123,p1,seeded,loss
+A2C,random,302,000003973,p2,seeded,loss
+A2C,random,303,000005433,p1,seeded,win
+A2C,random,304,000003534,p2,seeded,win
+A2C,random,305,000004213,p2,seeded,win
+A2C,random,306,000004099,p1,seeded,win
+A2C,random,307,000006220,p2,seeded,win
+A2C,random,308,000001729,p2,seeded,win
+A2C,random,309,000001278,p1,seeded,loss
+A2C,random,310,000001616,p2,seeded,win
+A2C,random,311,000004574,p1,seeded,loss
+A2C,random,312,000000195,p2,seeded,win
+A2C,random,313,000004153,p2,seeded,win
+A2C,random,314,000006140,p2,seeded,win
+A2C,random,315,000001890,p2,seeded,loss
+A2C,random,316,000000110,p2,seeded,win
+A2C,random,317,000002569,p2,seeded,loss
+A2C,random,318,000001408,p2,seeded,win
+A2C,random,319,000005413,p1,seeded,win
+A2C,random,320,000003886,p2,seeded,win
+A2C,random,321,000004990,p2,seeded,win
+A2C,random,322,000001155,p1,seeded,win
+A2C,random,323,000004199,p1,seeded,win
+A2C,random,324,000006416,p1,seeded,win
+A2C,random,325,000000180,p1,seeded,win
+A2C,random,326,000002864,p1,seeded,win
+A2C,random,327,000005127,p2,seeded,win
+A2C,random,328,000003610,p2,seeded,win
+A2C,random,329,000002396,p1,seeded,win
+A2C,random,330,000000262,p2,seeded,win
+A2C,random,331,000001209,p1,seeded,win
+A2C,random,332,000005590,p1,seeded,win
+A2C,random,333,000003891,p2,seeded,win
+A2C,random,334,000001741,p1,seeded,win
+A2C,random,335,000001522,p1,seeded,win
+A2C,random,336,000004996,p2,seeded,win
+A2C,random,337,000004306,p1,seeded,win
+A2C,random,338,000000593,p2,seeded,win
+A2C,random,339,000000297,p1,seeded,win
+A2C,random,340,000000687,p2,seeded,loss
+A2C,random,341,000005918,p2,seeded,win
+A2C,random,342,000003769,p2,seeded,loss
+A2C,random,343,000000277,p2,seeded,loss
+A2C,random,344,000002261,p2,seeded,win
+A2C,random,345,000003849,p2,seeded,win
+A2C,random,346,000000776,p1,seeded,loss
+A2C,random,347,000002532,p1,seeded,loss
+A2C,random,348,000003263,p1,seeded,loss
+A2C,random,349,000003646,p1,seeded,loss
+A2C,random,350,000004462,p2,seeded,win
+A2C,random,351,000001297,p2,seeded,win
+A2C,random,352,000003524,p1,seeded,loss
+A2C,random,353,000001900,p2,seeded,win
+A2C,random,354,000002843,p2,seeded,win
+A2C,random,355,000006546,p1,seeded,win
+A2C,random,356,000000292,p1,seeded,win
+A2C,random,357,000001698,p1,seeded,loss
+A2C,random,358,000003195,p2,seeded,loss
+A2C,random,359,000000135,p1,seeded,win
+A2C,random,360,000005124,p2,seeded,win
+A2C,random,361,000002936,p1,seeded,loss
+A2C,random,362,000003238,p1,seeded,loss
+A2C,random,363,000001018,p2,seeded,win
+A2C,random,364,000000814,p1,seeded,win
+A2C,random,365,000001116,p2,seeded,win
+A2C,random,366,000000384,p1,seeded,win
+A2C,random,367,000003143,p1,seeded,win
+A2C,random,368,000006515,p1,seeded,win
+A2C,random,369,000003543,p2,seeded,win
+A2C,random,370,000004562,p2,seeded,win
+A2C,random,371,000005903,p1,seeded,win
+A2C,random,372,000001392,p2,seeded,win
+A2C,random,373,000001099,p2,seeded,win
+A2C,random,374,000003343,p1,seeded,loss
+A2C,random,375,000003693,p2,seeded,loss
+A2C,random,376,000004825,p1,seeded,loss
+A2C,random,377,000004018,p1,seeded,win
+A2C,random,378,000002125,p2,seeded,win
+A2C,random,379,000002547,p2,seeded,win
+A2C,random,380,000000811,p1,seeded,win
+A2C,random,381,000003766,p2,seeded,win
+A2C,random,382,000000297,p1,seeded,win
+A2C,random,383,000003556,p1,seeded,win
+A2C,random,384,000002062,p1,seeded,win
+A2C,random,385,000005774,p1,seeded,win
+A2C,random,386,000004450,p1,seeded,win
+A2C,random,387,000004780,p1,seeded,loss
+A2C,random,388,000000073,p1,seeded,win
+A2C,random,389,000002152,p1,seeded,win
+A2C,random,390,000001931,p2,seeded,win
+A2C,random,391,000002154,p1,seeded,win
+A2C,random,392,000005621,p1,seeded,win
+A2C,random,393,000002526,p1,seeded,loss
+A2C,random,394,000003557,p2,seeded,win
+A2C,random,395,000006037,p1,seeded,win
+A2C,random,396,000001847,p1,seeded,loss
+A2C,random,397,000005571,p1,seeded,loss
+A2C,random,398,000005524,p2,seeded,win
+A2C,random,399,000006082,p2,seeded,win
+A2C,random,400,000003872,p1,seeded,win
+A2C,random,401,000005684,p2,seeded,win
+A2C,random,402,000002978,p1,seeded,win
+A2C,random,403,000002191,p1,seeded,win
+A2C,random,404,000005664,p1,seeded,win
+A2C,random,405,000004600,p2,seeded,win
+A2C,random,406,000004137,p1,seeded,win
+A2C,random,407,000002301,p1,seeded,win
+A2C,random,408,000004626,p2,seeded,win
+A2C,random,409,000001612,p1,seeded,win
+A2C,random,410,000004780,p1,seeded,win
+A2C,random,411,000002755,p1,seeded,win
+A2C,random,412,000004774,p2,seeded,win
+A2C,random,413,000003653,p1,seeded,win
+A2C,random,414,000006486,p1,seeded,win
+A2C,random,415,000004679,p2,seeded,win
+A2C,random,416,000001840,p1,seeded,win
+A2C,random,417,000002106,p2,seeded,loss
+A2C,random,418,000000504,p1,seeded,win
+A2C,random,419,000003638,p2,seeded,loss
+A2C,random,420,000001629,p2,seeded,win
+A2C,random,421,000001756,p1,seeded,win
+A2C,random,422,000003356,p2,seeded,win
+A2C,random,423,000000266,p2,seeded,win
+A2C,random,424,000004216,p2,seeded,win
+A2C,random,425,000002862,p1,seeded,loss
+A2C,random,426,000000952,p2,seeded,loss
+A2C,random,427,000006573,p2,seeded,loss
+A2C,random,428,000003653,p2,seeded,loss
+A2C,random,429,000001059,p2,seeded,win
+A2C,random,430,000001452,p2,seeded,loss
+A2C,random,431,000003635,p1,seeded,win
+A2C,random,432,000003341,p2,seeded,win
+A2C,random,433,000003563,p1,seeded,win
+A2C,random,434,000005103,p1,seeded,win
+A2C,random,435,000002233,p2,seeded,win
+A2C,random,436,000004082,p1,seeded,win
+A2C,random,437,000001026,p1,seeded,win
+A2C,random,438,000005700,p2,seeded,win
+A2C,random,439,000006048,p2,seeded,win
+A2C,random,440,000001605,p2,seeded,win
+A2C,random,441,000001279,p1,seeded,win
+A2C,random,442,000000670,p1,seeded,win
+A2C,random,443,000002154,p1,seeded,win
+A2C,random,444,000002547,p2,seeded,win
+A2C,random,445,000002550,p2,seeded,loss
+A2C,random,446,000000890,p2,seeded,loss
+A2C,random,447,000006463,p2,seeded,win
+A2C,random,448,000003294,p1,seeded,win
+A2C,random,449,000004666,p2,seeded,win
+A2C,random,450,000000292,p1,seeded,win
+A2C,random,451,000003238,p1,seeded,loss
+A2C,random,452,000001583,p2,seeded,loss
+A2C,random,453,000003046,p1,seeded,win
+A2C,random,454,000005241,p1,seeded,loss
+A2C,random,455,000003035,p1,seeded,loss
+A2C,random,456,000004620,p1,seeded,win
+A2C,random,457,000003653,p1,seeded,win
+A2C,random,458,000003692,p2,seeded,win
+A2C,random,459,000004977,p2,seeded,win
+A2C,random,460,000002710,p1,seeded,win
+A2C,random,461,000006508,p2,seeded,win
+A2C,random,462,000002132,p2,seeded,win
+A2C,random,463,000002825,p2,seeded,win
+A2C,random,464,000001771,p2,seeded,win
+A2C,random,465,000003323,p2,seeded,win
+A2C,random,466,000000154,p1,seeded,win
+A2C,random,467,000002457,p2,seeded,win
+A2C,random,468,000000901,p2,seeded,win
+A2C,random,469,000000023,p2,seeded,win
+A2C,random,470,000004865,p1,seeded,win
+A2C,random,471,000003674,p1,seeded,win
+A2C,random,472,000003653,p2,seeded,win
+A2C,random,473,000004306,p2,seeded,loss
+A2C,random,474,000003422,p2,seeded,win
+A2C,random,475,000005595,p1,seeded,loss
+A2C,random,476,000003639,p1,seeded,win
+A2C,random,477,000001688,p2,seeded,win
+A2C,random,478,000002804,p1,seeded,win
+A2C,random,479,000002777,p1,seeded,win
+A2C,random,480,000003709,p2,seeded,loss
+A2C,random,481,000000818,p2,seeded,win
+A2C,random,482,000000297,p2,seeded,win
+A2C,random,483,000002419,p1,seeded,win
+A2C,random,484,000006090,p1,seeded,win
+A2C,random,485,000005802,p2,seeded,loss
+A2C,random,486,000004693,p2,seeded,win
+A2C,random,487,000001133,p2,seeded,win
+A2C,random,488,000005867,p1,seeded,win
+A2C,random,489,000006164,p2,seeded,win
+A2C,random,490,000000168,p1,seeded,win
+A2C,random,491,000004628,p2,seeded,win
+A2C,random,492,000006352,p2,seeded,win
+A2C,random,493,000006150,p2,seeded,loss
+A2C,random,494,000001046,p2,seeded,win
+A2C,random,495,000000231,p2,seeded,win
+A2C,random,496,000002065,p2,seeded,win
+A2C,random,497,000002360,p1,seeded,win
+A2C,random,498,000006281,p2,seeded,loss
+A2C,random,499,000003860,p2,seeded,win
+A2C,random,500,000002178,p2,seeded,win

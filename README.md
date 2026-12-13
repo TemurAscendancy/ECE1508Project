@@ -28,9 +28,9 @@ A gymnasium env that restores a random checkpoint and lets the learner play it o
 
 DQN variants trained on the endgames, from a plain joint-action DQN to a q(s, a) Double DQN that beats MaxBasePower and nearly matches SimpleHeuristics. Read [docs/dqn.md](docs/dqn.md) for training and evaluation commands, a win-rate comparison of all DQN approaches, and the best model's figures.
 
-### b. Actor-critic
+### b. Policy gradient methods
 
-DOCUMENTATION TODO
+Both policies learn from scratch to choose a legal joint move. REINFORCE with a learned baseline uses the return from each battle. Advantage Actor-Critic (A2C) estimates advantages from short rollouts in four parallel environments and updates the policy synchronously. Across 500 held-out games per opponent, the saved REINFORCE and A2C policies won **50.95%** and **54.85%**, respectively. See [docs/policy_gradient.md](docs/policy_gradient.md) for training, evaluation and the [test heatmap](docs/figures/policy_gradient_test.png).
 
 ### c. Behaviour cloning
 
