@@ -2,7 +2,7 @@
 
 We start from the [BC clone](behaviour_cloning.md) of the vgc-bench BC agent and fine-tune it with PPO in the [endgame env](endgame_env.md), against itself, its older snapshots and the vgc-bench agents. This is the endgame version of the vgc-bench BCSP agent (BC + self-play).
 
-**Best model:** `sp_pool` (opponent pool, 500k episodes). On validation it wins **70.6%** across the 4 vgc-bench opponents, +6.8 pp over its start clone, and 64.2% on the held-out test set (+5.8 pp). The q(s, a) version (`sp_pool_qsa`, 200k episodes) is the same on validation (70.6%) and is the prior of the [world-model planner](world_model_planning.md), 64.7% on test.
+**Best model:** `sp_pool` (opponent pool, 500k episodes). On validation it wins **70.6%** across the 4 vgc-bench opponents, +6.8 pp over its start clone, and 64.2% on the held-out test set (+5.3 pp). The q(s, a) version (`sp_pool_qsa`, 200k episodes) is the same on validation (70.6%) and is the prior of the [world-model planner](world_model_planning.md), 64.7% on test.
 
 ## Method (`train_selfplay.py`)
 
@@ -59,7 +59,7 @@ Each checkpoint plays the same 500 validation endgames per opponent, greedy. The
 
 - **Self-play improves the clone,** by +5.5 to +6.8 pp on validation. It is the first method in this project that beats the clone. The gain is against all 4 agents and largest against SH and MBP, and each final policy wins 57–58% against its own start clone.
 - **The 4 variants end within the noise of each other.** The pool learns fastest (0.699 at 100k vs 0.664 for pure self-play), and most of the gain comes in the first 100k–250k episodes.
-- **On test** the gain holds: +5.8 pp (`sp_pool`) and +8.0 pp (`sp_self_kl`) over the clone of BC (0.584). `sp_self_kl` is above `sp_pool` there, but the 2.2 pp gap is not significant (about 1.5 standard errors), so we keep the validation pick.
+- **On test** the gain holds: +5.3 pp (`sp_pool`) and +7.5 pp (`sp_self_kl`) over the clone of BC (0.589). `sp_self_kl` is above `sp_pool` there, but the 2.2 pp gap is not significant (about 1.5 standard errors), so we keep the validation pick.
 - **Pure self-play did not collapse.** The KL penalty keeps the policy closer to the clone (KL 0.33 vs 1.36) with more entropy, but does not change the final win rate.
 - **Why PPO works where the DQN failed:** it changes the policy directly with a clipped step, so the Q-value scale doesn't matter, and parallel workers allow 25× more episodes (500k vs 20k) in about the same time.
 - **q(s, a):** `sp_pool_qsa` matches the joint `sp_pool` (0.706 at 200k on validation). The run stopped at 244k episodes because the machine ran out of memory, so its 500k result is unknown. Its 200k checkpoint is the BCSP prior of the planner.
