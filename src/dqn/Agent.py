@@ -502,3 +502,24 @@ class Agent:
         This can be used for later test of the trained agent
         """
         torch.save(self.onlineDQN.state_dict(), path)
+
+
+class PolicyValueNetwork(DQN):
+    """Reuse the DQN embeddings and trunk for joint-action logits and V(s)."""
+
+    def __init__(self, num_actions, feature_size):
+        super().__init__(num_actions + 1, feature_size)
+
+    def forward(self, state, *, with_value=False):
+        output = super().forward(state)
+        # Training also uses the last output, the scalar state value.
+        logits = output[..., :-1]
+        return (logits, output[..., -1]) if with_value else logits
+
+    def policy(self, state, mask):
+        logits, value = self(state, with_value=True)
+        legal = torch.as_tensor(mask, dtype=torch.bool, device=logits.device)
+        if not legal.any(dim=-1).all():
+            raise ValueError("No legal action at a learner decision")
+        # illegal move pairs get zero probability
+        return torch.distributions.Categorical(logits=logits.masked_fill(~legal, -torch.inf)), value

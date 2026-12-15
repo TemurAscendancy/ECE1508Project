@@ -52,3 +52,28 @@ class Hyperparameters():
         if "run_dir" in kwargs:
             self.RL_load_path = f'{self.run_dir}/final_weights.pth'
             self.save_path = f'{self.run_dir}/final_weights'
+
+
+class PolicyGradientHyperparameters(Hyperparameters):
+    """Settings for the two on-policy trainers in src/policy_gradient."""
+
+    def __init__(self, algorithm, data_dir="~/vgc_endgames_ma"):
+        super().__init__(data_dir)
+        self.algorithm = algorithm
+        self.weights_name = {"reinforce": "reinforce_with_baseline", "a2c": "a2c"}[algorithm]
+        self.learning_rate = 3e-4
+        self.train_split = "train"
+        self.batch_episodes = 16             # complete battles per REINFORCE update
+        self.workers = 4                     # independent A2C simulators
+        self.steps = 8                       # decisions per worker per rollout
+        self.gae_lambda = 0.95
+        self.value_coef = 0.5
+        self.entropy_coef = 0.01
+        self.max_grad_norm = 0.5
+        self.change(run_dir=str(RUNS_DIR / algorithm))
+
+    def change(self, **kwargs):
+        super().change(**kwargs)
+        if "run_dir" in kwargs:
+            self.save_path = str(Path(self.run_dir) / self.weights_name)
+            self.RL_load_path = self.save_path + ".pth"

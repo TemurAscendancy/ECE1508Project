@@ -13,6 +13,20 @@ from Hyperparameters import Hyperparameters
 from DQL import DQL
 
 if __name__ == '__main__':
+    # Only explicit policy-gradient runs use the separate trainer and its options.
+    import sys
+    if any(arg == "--algorithm" or arg.startswith("--algorithm=") for arg in sys.argv[1:]):
+        from pathlib import Path
+        selector = argparse.ArgumentParser(add_help=False, allow_abbrev=False)
+        selector.add_argument("--algorithm", choices=("dqn", "reinforce", "a2c"))
+        selection, remaining = selector.parse_known_args()
+        if selection.algorithm != "dqn":
+            sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+            from policy_gradient.cli import main
+            main(selection.algorithm, remaining)
+            raise SystemExit
+        sys.argv[1:] = remaining
+
     p = argparse.ArgumentParser()
     p.add_argument("--play", action="store_true", help="evaluate saved weights instead of training")
     p.add_argument("--weights", nargs="+")
