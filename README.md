@@ -30,7 +30,7 @@ DQN variants trained on the endgames, from a plain joint-action DQN to a q(s, a)
 
 ### b. Policy gradient methods
 
-Both policies learn from scratch to choose a legal joint move. REINFORCE with a learned baseline uses the return from each battle. Advantage Actor-Critic (A2C) estimates advantages from short rollouts in four parallel environments and updates the policy synchronously. Across 500 held-out games per opponent, the saved REINFORCE and A2C policies won **50.95%** and **54.85%**, respectively. See [docs/policy_gradient.md](docs/policy_gradient.md) for training, evaluation and the [test heatmap](docs/figures/policy_gradient_test.png).
+Both policies learn from scratch to choose a legal joint move. REINFORCE with a learned baseline uses the return from each battle. Advantage Actor-Critic (A2C) estimates advantages from short rollouts in four parallel environments and updates the policy synchronously. Across 500 held-out games per opponent, the saved REINFORCE and A2C policies won **50.95%** and **54.85%**, respectively. See [docs/policy_gradient.md](docs/policy_gradient.md) for training commands and results.
 
 ### c. Behaviour cloning
 
