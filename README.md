@@ -46,9 +46,8 @@ Decision-time planning on top of the BCSP policy (behaviour cloning + PPO self-p
 
 ## 3. Results
 
-The best method is the world-model planner with the mixture opponent model: it wins **73.9%** of held-out test endgames on average against the 4 vgc-bench opponents, against 64.8% for its prior without planning (BCSP, the best policy on validation).
+We compared 15 policies against four vgc-bench opponents, with 500 held-out test endgames per matchup. The world-model planner with the mixture opponent model had the highest mean win rate (**74%**), followed by the planner with the BCSP self-model (**69%**) and the BCSP prior without planning (**65%**).
 
-- Against BCSP itself, the mixture does worse than the self-model (0.600 vs 0.642), since the self-model's assumption is then exactly right.
+![Test win rates for 15 policies against BC, SimpleHeuristics, MaxBasePower and Random (poke-env), ranked by mean win rate](docs/figures/relative_policy_performance_updated.webp)
 
-
-![Head-to-head win rate on the test set: planners, best BC approach (BCSP), best DQN, baselines](docs/figures/head_to_head_bcsp_planner_test.png)
+In a [separate matchup against BCSP](docs/world_model_planning.md), the self-model planner outperformed the mixture planner (64.2% vs. 60.0%) because its opponent model matched BCSP exactly.
